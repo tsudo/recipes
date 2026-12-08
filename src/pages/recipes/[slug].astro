@@ -1,0 +1,64 @@
+---
+import { existsSync, readdirSync } from "node:fs";
+import { resolve } from "node:path";
+import Base from "../../layouts/Base.astro";
+import { articleHtml, SITE } from "../../lib/recipe-view.mjs";
+import { loadRecipes, facets } from "../../lib/catalog.mjs";
+import { recipeJsonLd, scriptJson } from "../../lib/jsonld.mjs";
+
+export function getStaticPaths() {
+  return loadRecipes().map((r) => ({ params: { slug: r.slug }, props: { r } }));
+}
+
+const { r } = Astro.props;
+const base = `/recipes/${r.slug}`;
+// Rendered files sit in public/recipes/ by the time Astro runs (tools/build.mjs).
+const rendered = resolve(process.cwd(), "public", "recipes");
+const has = (f) => existsSync(resolve(rendered, f));
+const cards = existsSync(rendered)
+  ? readdirSync(rendered)
+      .filter((f) => f.startsWith(`${r.slug}-card-`) && /^\d+\.png$/.test(f.slice(r.slug.length + 6)))
+      .sort((a, b) => parseInt(a.slice(r.slug.length + 6), 10) - parseInt(b.slice(r.slug.length + 6), 10))
+  : [];
+const hasPdf = has(`${r.slug}.pdf`);
+const og = has(`${r.slug}-og.png`) ? `${SITE.url}${base}-og.png` : undefined;
+const f = facets(r);
+
+const tools = `<div class="tools no-print" data-pagefind-ignore role="toolbar" aria-label="Recipe tools">
+${r.serves ? `<div class="scale" aria-label="Servings"><button type="button" data-scale="-1" aria-label="Fewer servings">−</button><output id="serves" aria-live="polite">${Number(r.serves)}</output><span class="l">servings</span><button type="button" data-scale="1" aria-label="More servings">+</button></div>` : ""}
+<button type="button" data-act="cook" aria-pressed="false">Cook mode</button>
+<button type="button" data-act="print">Print</button>
+<button type="button" data-act="share" aria-expanded="false" aria-controls="share">Share</button>
+</div>
+<div id="share" class="share no-print" data-pagefind-ignore hidden>
+<button type="button" data-act="copy-link">Copy link</button>
+<button type="button" data-act="copy-text" data-src="${base}.txt">Copy text</button>
+${hasPdf ? `<a href="${base}.pdf" download>PDF</a>` : ""}
+${cards.map((c, i) => `<a href="/recipes/${c}" download>Card ${i + 1}</a>`).join("")}
+<a href="${base}.md">Markdown</a>
+<a href="${base}.json">JSON</a>
+<a href="/cook/${r.slug}.cook">Cooklang</a>
+<span class="status" role="status" aria-live="polite"></span>
+</div>`;
+---
+<Base
+  title={r.name}
+  description={r.description}
+  path={`${base}/`}
+  image={og}
+  type="article"
+  alternates={[
+    { type: "application/json", href: `${base}.json`, title: "Recipe (JSON)" },
+    { type: "text/markdown", href: `${base}.md`, title: "Recipe (Markdown)" },
+    { type: "text/plain", href: `${base}.txt`, title: "Recipe (plain text)" },
+  ]}
+>
+  <script slot="head" type="application/ld+json" set:html={scriptJson(recipeJsonLd(r))} />
+  <script slot="head" is:inline src="/js/recipe.js" defer></script>
+  <div data-pagefind-body data-pagefind-meta={`total:${r.total_text ?? ""}`}>
+    <Fragment set:html={articleHtml(r, { tools })} />
+    <div hidden data-pagefind-ignore>
+      {Object.entries(f).flatMap(([k, vs]) => vs.map((v) => <span data-pagefind-filter={k}>{v}</span>))}
+    </div>
+  </div>
+</Base>

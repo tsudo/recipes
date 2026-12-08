@@ -1,0 +1,80 @@
+name: Pull request checks
+
+# pull_request only: code from a fork runs with a read-only token and no secrets.
+# Never change this to pull_request_target.
+on:
+  pull_request:
+
+permissions: {}
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      # The base branch's copy of the checker, so a pull request cannot weaken the check that
+      # judges it.
+      - name: Base branch checker
+        run: git show "origin/${BASE_REF}:tools/check-pr.mjs" > "${RUNNER_TEMP}/check-pr.mjs"
+        env:
+          BASE_REF: ${{ github.base_ref }}
+
+      - name: Generated files and checks untouched
+        run: node "${RUNNER_TEMP}/check-pr.mjs" paths "origin/${BASE_REF}"
+        env:
+          CHECK_ROOT: ${{ github.workspace }}
+          BASE_REF: ${{ github.base_ref }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+
+      - name: Contribution format
+        run: node "${RUNNER_TEMP}/check-pr.mjs" contributions
+        env:
+          CHECK_ROOT: ${{ github.workspace }}
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Install
+        run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - name: Test
+        run: pnpm test
+
+  # No household check here: a pull request's own workflow file runs with whatever secrets the
+  # job is given, so RECIPES_HMAC_KEY is never offered to a pull request. The owner runs the check
+  # locally before merging (CONTRIBUTING.md); the deploy runs it on main before and after the build.
+
+  dco:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - name: Base branch checker
+        run: git show "origin/${BASE_REF}:tools/check-pr.mjs" > "${RUNNER_TEMP}/check-pr.mjs"
+        env:
+          BASE_REF: ${{ github.base_ref }}
+
+      - name: Every commit signed off
+        run: node "${RUNNER_TEMP}/check-pr.mjs" dco "origin/${BASE_REF}"
+        env:
+          CHECK_ROOT: ${{ github.workspace }}
+          BASE_REF: ${{ github.base_ref }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}

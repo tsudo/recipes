@@ -1,0 +1,124 @@
+/* recipe.css — one stylesheet for page, print, share cards and link preview (ADR-0037).
+   Tokens follow AIOS printable-web-deliverable: print swaps tokens, never rules.
+   Fonts: Source Serif 4 and Inter, self-hosted from @fontsource (latin subset). The site imports
+   them in the layout; the renderer inlines them as data: URIs (tools/fonts.mjs). */
+
+:root {
+  --ground: #faf6f2; --paper: #ffffff; --panel: #f4ece5;
+  --ink: #2a211d; --soft: #4a3f3a; --mute: #786a62;
+  --rule: #d9cfc8; --hair: #ebe3dc;
+  --accent: #6b2a1a; --gold: #b07f1f;
+  --serif: "Source Serif 4", Georgia, Cambria, "Times New Roman", serif;
+  --sans: "Inter", "Segoe UI", Calibri, Arial, sans-serif;
+}
+/* Dark tokens are screen-only, so print always gets the print tokens below. */
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #17120f; --paper: #1f1915; --panel: #2a221d;
+    --ink: #efe7e1; --soft: #cfc3ba; --mute: #a2948a;
+    --rule: #3d332c; --hair: #2f2722;
+    --accent: #f0a487; --gold: #e0b45a;
+  }
+}
+@media screen { :root[data-theme="dark"] {
+  --ground: #17120f; --paper: #1f1915; --panel: #2a221d;
+  --ink: #efe7e1; --soft: #cfc3ba; --mute: #a2948a;
+  --rule: #3d332c; --hair: #2f2722;
+  --accent: #f0a487; --gold: #e0b45a;
+} }
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+b.k { color: var(--accent); }
+
+/* ---------------------------------------------------------------- page */
+.wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; background: var(--paper); }
+h1, h2, h3 { break-after: avoid; }
+.recipe h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(2rem, 7vw, 2.8rem); line-height: 1.08; color: var(--accent); margin: 0 0 10px; }
+.recipe h2 { font-size: .9rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 0 0 12px; }
+.recipe h3 { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); margin: 0 0 4px; }
+.lede { font-family: var(--serif); font-size: 1.12rem; color: var(--soft); margin: 0 0 18px; }
+.stats { display: flex; flex-wrap: wrap; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 0 0 16px; }
+.stats div { flex: 1 1 0; min-width: 7em; padding: 9px 0 9px 14px; border-left: 1px solid var(--rule); }
+.stats div:first-child { border-left: 0; padding-left: 0; }
+.stats .n { display: block; font-size: 1.25rem; font-weight: 700; color: var(--accent); line-height: 1.2; }
+.stats .l, .gear .l { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); }
+.gear { margin: 0 0 20px; }
+.gear .l { margin-right: 6px; }
+.panel { background: var(--panel); border-radius: 8px; padding: 18px 20px 6px; margin: 0 0 24px; break-inside: avoid; }
+.ing { columns: 2 15em; column-gap: 28px; }
+.grp { break-inside: avoid; margin-bottom: 12px; }
+.check { list-style: none; margin: 0; padding: 0; }
+.check li { position: relative; padding: 4px 0 4px 24px; line-height: 1.4; break-inside: avoid; }
+.check li::before { content: ""; position: absolute; left: 0; top: 9px; width: 12px; height: 12px; border: 1.5px solid var(--mute); border-radius: 2px; }
+.method ol { list-style: none; margin: 0 0 24px; padding: 0; counter-reset: s; }
+.method li { counter-increment: s; position: relative; padding-left: 40px; margin-bottom: 12px; break-inside: avoid; }
+.method li::before { content: counter(s); position: absolute; left: 0; top: 1px; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: var(--paper); font-weight: 700; font-size: .85rem; line-height: 26px; text-align: center; }
+.after { display: grid; grid-template-columns: repeat(auto-fit, minmax(16em, 1fr)); gap: 0 28px; }
+.block { break-inside: avoid; margin-bottom: 16px; }
+.dots { list-style: none; margin: 0; padding: 0; }
+.dots li { position: relative; padding-left: 16px; margin-bottom: 6px; }
+.dots li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.credit { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--rule); font-size: .82rem; color: var(--mute); }
+.credit p { margin: 0 0 6px; }
+.credit .contains { color: var(--ink); font-weight: 700; }
+.credit a { color: var(--mute); }
+
+@media print {
+  :root {
+    --ground: #fff; --paper: #fff; --panel: #f3eee9;
+    --ink: #000; --soft: #222; --mute: #555;
+    --rule: #9a9a9a; --hair: #cfcfcf;
+    --accent: #5a2214; --gold: #7a5a14;
+  }
+  @page { size: letter; margin: 0.5in 0.6in 0.5in; }
+  body { font-size: 10pt; line-height: 1.36; }
+  .wrap { max-width: none; padding: 0; }
+  .recipe h1 { font-size: 22pt; margin-bottom: 3pt; }
+  .recipe h2 { font-size: 10pt; margin-bottom: 7pt; }
+  .recipe h3 { font-size: 8.5pt; }
+  .lede { font-size: 11pt; margin-bottom: 8pt; }
+  .stats .n { font-size: 13pt; }
+  .stats div { padding: 5pt 0 5pt 10pt; }
+  .stats .l, .gear .l { font-size: 7.5pt; }
+  .gear { margin-bottom: 12pt; }
+  .panel { padding: 10pt 14pt 2pt; margin-bottom: 14pt; border-radius: 5pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .ing { columns: 3; column-gap: 18pt; }
+  .check li { padding: 1.5pt 0 1.5pt 15pt; }
+  .check li::before { top: 4.5pt; width: 8pt; height: 8pt; }
+  .method li { padding-left: 24pt; margin-bottom: 4.5pt; }
+  .method li::before { width: 17pt; height: 17pt; line-height: 17pt; font-size: 8.5pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .method ol { margin-bottom: 12pt; }
+  .after { grid-template-columns: 1fr 1fr; gap: 0 20pt; }
+  .dots li { margin-bottom: 3pt; }
+  .credit { font-size: 8pt; }
+  a { text-decoration: none; }
+  .no-print { display: none; }
+}
+
+/* ---------------------------------------------------------------- share cards, 1080x1350 */
+.card { --fs: 30px; position: absolute; inset: 0; background: var(--paper); border: 14px solid var(--accent); padding: 56px 60px 40px; display: flex; flex-direction: column; font-size: var(--fs); line-height: 1.34; color: #2a211d; }
+.card h1 { font-family: var(--serif); font-weight: 600; font-size: calc(var(--fs) * 2.2); line-height: 1.05; color: #6b2a1a; margin: 0; }
+.card .kicker { font-family: var(--serif); font-size: calc(var(--fs) * 1.05); color: #786a62; margin: 0 0 14px; }
+.card .meta { display: flex; gap: 30px; flex-wrap: wrap; font-size: calc(var(--fs) * .85); color: #4a3f3a; margin: 18px 0 24px; padding: 12px 0; border-top: 4px solid #6b2a1a; border-bottom: 1px solid #d9cfc8; }
+.card .meta b { color: #6b2a1a; }
+.card h2 { font-size: calc(var(--fs) * .72); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #6b2a1a; margin: 0 0 10px; }
+.card h3 { font-size: calc(var(--fs) * .6); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #786a62; margin: 14px 0 2px; break-after: avoid; }
+.card .fill { flex: 1; min-height: 0; overflow: hidden; }
+.card .ing2 { columns: 2; column-gap: 40px; }
+.card .ing2 ul { list-style: none; margin: 0; padding: 0; }
+.card .ing2 li { padding: 5px 0; border-bottom: 1px dotted #d9cfc8; break-inside: avoid; }
+.card ol { margin: 0; padding-left: 1.6em; }
+.card ol li { margin-bottom: .45em; }
+.card ol li::marker { font-weight: 700; color: #6b2a1a; }
+.card .foot { font-size: calc(var(--fs) * .55); color: #786a62; border-top: 1px solid #d9cfc8; padding-top: 12px; margin-top: 14px; }
+
+/* ---------------------------------------------------------------- link preview, 1200x630 */
+.og { position: absolute; inset: 0; background: #faf6f2; border-left: 28px solid #6b2a1a; padding: 56px 72px; display: flex; flex-direction: column; justify-content: safe center; color: #2a211d; }
+.og .site { font-size: 26px; letter-spacing: .08em; text-transform: uppercase; color: #786a62; margin-bottom: 18px; }
+.og h1 { font-family: var(--serif); font-weight: 600; font-size: 76px; line-height: 1.04; color: #6b2a1a; margin: 0 0 18px; }
+.og p { font-family: var(--serif); font-size: 30px; line-height: 1.3; color: #4a3f3a; margin: 0 0 22px; }
+.og .meta { display: flex; gap: 34px; font-size: 26px; color: #4a3f3a; }
+.og .meta b { color: #6b2a1a; }

@@ -1,0 +1,30 @@
+name: Recipe problem
+description: A wrong quantity, a missing step, an unclear instruction or a food-safety issue.
+labels: ["recipe"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Recipe URL
+      placeholder: https://recipes.keithcrawford.me/recipes/...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem
+      options:
+        - Food safety (temperature, storage, allergen)
+        - Wrong or missing quantity
+        - Missing or unclear step
+        - Times are wrong
+        - Print or share output looks wrong
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong, and what it should say
+    validations:
+      required: true

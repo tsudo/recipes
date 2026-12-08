@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security or privacy problem
+    url: https://github.com/tsudo/recipes/security/advisories/new
+    about: Report privately. Do not open a public issue.
+  - name: Propose a recipe
+    url: https://github.com/tsudo/recipes/blob/main/CONTRIBUTING.md#proposing-a-recipe
+    about: Recipes come in as pull requests to contributions/.

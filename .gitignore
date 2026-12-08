@@ -1,0 +1,29 @@
+node_modules/
+dist/
+.astro/
+# Render scratch and local share output never belong in the public repo
+out/
+# Local preview export of every record, published or not: never committed (ADR-0037)
+preview/
+# Generated in the build from recipes/: renders, Cooklang
+public/recipes/
+public/cook/
+*.local.*
+# Credential-class files never belong in this repo
+.env
+.env.*
+*.kdbx
+*.pfx
+*.p12
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+# The deny list itself is private; only tools/deny-digests.json belongs here
+*denylist*
+*deny-list*
+tools/*.tmp
+__pycache__/
+# Local editor and agent config
+.claude/
+.render-cache.json

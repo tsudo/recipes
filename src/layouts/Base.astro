@@ -1,0 +1,69 @@
+---
+// Base layout. GitHub Pages cannot send headers, so the CSP is a meta tag: this origin only,
+// plus 'wasm-unsafe-eval' for the Pagefind search index. No analytics, cookies or third parties.
+import "@fontsource/source-serif-4/latin-400.css";
+import "@fontsource/source-serif-4/latin-400-italic.css";
+import "@fontsource/source-serif-4/latin-600.css";
+import "@fontsource/inter/latin-400.css";
+import "@fontsource/inter/latin-600.css";
+import "@fontsource/inter/latin-700.css";
+import "../styles/recipe.css";
+import "../styles/site.css";
+import Footer from "../components/Footer.astro";
+import { SITE } from "../lib/recipe-view.mjs";
+
+interface Props {
+  title: string;
+  description?: string;
+  path: string;
+  image?: string;
+  type?: string;
+  noindex?: boolean;
+  alternates?: { type: string; href: string; title?: string }[];
+}
+const { title, description, path, image, type = "website", noindex = false, alternates = [] } = Astro.props;
+const canonical = new URL(path, SITE.url).href;
+const fullTitle = path === "/" ? title : `${title} · ${SITE.name}`;
+const csp = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content={csp}>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{fullTitle}</title>
+{description && <meta name="description" content={description}>}
+<link rel="canonical" href={canonical}>
+{noindex && <meta name="robots" content="noindex">}
+<meta name="color-scheme" content="light dark">
+<meta property="og:site_name" content={SITE.name}>
+<meta property="og:type" content={type}>
+<meta property="og:title" content={title}>
+{description && <meta property="og:description" content={description}>}
+<meta property="og:url" content={canonical}>
+{image && <meta property="og:image" content={image}>}
+{image && <meta property="og:image:width" content="1200">}
+{image && <meta property="og:image:height" content="630">}
+<meta name="twitter:card" content={image ? "summary_large_image" : "summary"}>
+<link rel="alternate" type="application/rss+xml" title="Recipes (RSS)" href="/rss.xml">
+<link rel="alternate" type="application/feed+json" title="Recipes (JSON Feed)" href="/feed.json">
+<link rel="alternate" type="text/plain" title="llms.txt (for agents)" href="/llms.txt">
+<link rel="alternate" type="application/json" title="Full catalog (JSON)" href="/recipes.json">
+{alternates.map((a) => <link rel="alternate" type={a.type} href={a.href} title={a.title}>)}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<slot name="head" />
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header no-print">
+  <a class="brand" href="/">{SITE.name}</a>
+  <span class="byline">from Keith Crawford's kitchen</span>
+</header>
+<div id="content">
+<slot />
+</div>
+<Footer />
+</body>
+</html>

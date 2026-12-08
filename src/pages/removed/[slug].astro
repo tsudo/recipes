@@ -1,0 +1,18 @@
+---
+// A recipe taken down after publication. GitHub Pages cannot send 410 Gone, so this page says
+// so in words and asks search engines to drop it.
+import Base from "../../layouts/Base.astro";
+import { loadRemoved } from "../../lib/catalog.mjs";
+
+export function getStaticPaths() {
+  return loadRemoved().map((x) => ({ params: { slug: x.slug }, props: { x } }));
+}
+const { x } = Astro.props;
+---
+<Base title="Recipe removed" description="This recipe is no longer published." path={`/removed/${x.slug}/`} noindex>
+  <main class="wrap removed">
+    <h1>Recipe removed</h1>
+    <p>This recipe is no longer published here{x.date ? ` (removed ${x.date})` : ""}. Copies made under its license stay valid.</p>
+    <p><a href="/">Browse the recipes</a></p>
+  </main>
+</Base>

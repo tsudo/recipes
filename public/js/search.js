@@ -1,0 +1,101 @@
+// search.js — Pagefind search with filters on the home page. Loads the index from this origin
+// only. Without JavaScript the page still lists every recipe.
+const form = document.getElementById("search");
+const input = document.getElementById("q");
+const results = document.getElementById("results");
+const newest = document.getElementById("newest");
+const count = document.getElementById("count");
+let pagefind = null;
+let seq = 0;
+
+async function load() {
+  if (pagefind) return pagefind;
+  const pf = await import("/pagefind/pagefind.js");
+  await pf.options({ excerptLength: 24 });
+  pagefind = pf; // only once ready, so a failed load is retried on the next search
+  return pagefind;
+}
+
+/** Pagefind excerpts carry <mark>; keep the text and the marks, nothing else. */
+function excerpt(html) {
+  const doc = new DOMParser().parseFromString(`<p>${html}</p>`, "text/html");
+  const p = document.createElement("p");
+  for (const n of doc.body.firstChild.childNodes) {
+    if (n.nodeType === Node.TEXT_NODE) p.append(n.textContent);
+    else if (n.nodeName === "MARK") {
+      const m = document.createElement("mark");
+      m.textContent = n.textContent;
+      p.append(m);
+    } else p.append(n.textContent);
+  }
+  return p;
+}
+
+function chosen() {
+  const f = {};
+  for (const s of form.querySelectorAll("select[data-filter]")) if (s.value) f[s.dataset.filter] = s.value;
+  return f;
+}
+
+async function run() {
+  const my = ++seq;
+  const q = input.value.trim();
+  const filters = chosen();
+  if (!q && !Object.keys(filters).length) {
+    results.hidden = true;
+    newest.hidden = false;
+    count.textContent = "";
+    return;
+  }
+  try {
+    const pf = await load();
+    const res = await pf.search(q || null, { filters });
+    if (my !== seq) return;
+    const items = await Promise.all(res.results.slice(0, 60).map((r) => r.data()));
+    if (my !== seq) return;
+    results.replaceChildren(
+      ...items.map((d) => {
+        const li = document.createElement("li");
+        const a = document.createElement("a");
+        // Same-origin paths only.
+        a.href = typeof d.url === "string" && d.url.startsWith("/") && !d.url.startsWith("//") ? d.url : "/";
+        a.textContent = d.meta?.title ?? d.url;
+        li.append(a);
+        if (q && d.excerpt) li.append(excerpt(d.excerpt));
+        if (d.meta?.total) {
+          const m = document.createElement("span");
+          m.className = "meta";
+          m.textContent = d.meta.total;
+          li.append(m);
+        }
+        return li;
+      }),
+    );
+    const n = res.results.length;
+    count.textContent = n === 0 ? "No recipes match." : `${n} recipe${n === 1 ? "" : "s"}${n > 60 ? "; showing the first 60" : ""}.`;
+    results.hidden = false;
+    newest.hidden = true;
+  } catch (e) {
+    if (my !== seq) return;
+    count.textContent = "Search is unavailable right now; the full list is below.";
+    results.hidden = true;
+    newest.hidden = false;
+    console.error("search: failed", e);
+  }
+}
+
+let timer;
+input.addEventListener("input", () => {
+  clearTimeout(timer);
+  timer = setTimeout(run, 150);
+});
+form.addEventListener("change", run);
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  run();
+});
+const initial = new URLSearchParams(location.search).get("q");
+if (initial) {
+  input.value = initial;
+  run();
+}

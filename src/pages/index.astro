@@ -1,0 +1,56 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadRecipes, facets } from "../lib/catalog.mjs";
+import { fractions } from "../lib/recipe-view.mjs";
+
+const recipes = loadRecipes();
+// Filter options: every value in use, in a stable order. Time buckets keep their natural order.
+const TIME_ORDER = ["30 min or less", "30 to 60 min", "over 60 min"];
+const options = {};
+for (const r of recipes) for (const [k, vs] of Object.entries(facets(r))) for (const v of vs) (options[k] ??= new Set()).add(v);
+const filters = Object.entries(options).map(([k, set]) => {
+  const vs = [...set];
+  vs.sort(k === "Time" ? (a, b) => TIME_ORDER.indexOf(a) - TIME_ORDER.indexOf(b) : (a, b) => a.localeCompare(b));
+  return [k, vs];
+});
+const description = "Recipes from Keith Crawford's kitchen, written as standard recipe text: search, cook, print and share. Free to use under CC BY-SA 4.0.";
+---
+<Base title="Recipes" description={description} path="/">
+  <script slot="head" is:inline type="module" src="/js/search.js"></script>
+  <main class="home wrap" data-pagefind-ignore="all">
+    <h1>Recipes</h1>
+    <p class="lede">{recipes.length} recipes written as standard recipe text. Every one prints on two pages or fewer and is free to share under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+    <form class="search" role="search" id="search">
+      <label for="q" class="sr">Search recipes</label>
+      <input id="q" name="q" type="search" placeholder="Search recipes, ingredients, methods" autocomplete="off" spellcheck="false">
+      <details class="filters">
+        <summary>Filters</summary>
+        <div class="filter-grid">
+          {filters.map(([k, vs]) => (
+            <label>
+              <span>{k}</span>
+              <select name={k} data-filter={k}>
+                <option value="">Any</option>
+                {vs.map((v) => <option value={v}>{v}</option>)}
+              </select>
+            </label>
+          ))}
+        </div>
+      </details>
+      <p class="count" id="count" role="status" aria-live="polite"></p>
+    </form>
+    <ol class="results" id="results" hidden></ol>
+    <section id="newest" aria-labelledby="newest-h">
+      <h2 id="newest-h">Newest</h2>
+      <ol class="results">
+        {recipes.map((r) => (
+          <li>
+            <a href={`/recipes/${r.slug}/`}>{r.name}</a>
+            {r.description && <p>{fractions(r.description)}</p>}
+            <span class="meta">{[r.total_text, r.serves ? `serves ${r.serves}` : r.yield].filter(Boolean).join(" · ")}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  </main>
+</Base>

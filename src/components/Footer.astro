@@ -1,0 +1,35 @@
+---
+// Footer per AIOS web-footer reference v3 (2x2 grid), with ADR-0037's changes: two licenses,
+// a Contribute link and inline SVG icons (no icon CDN: the CSP allows only this origin).
+import { NOTICE } from "../lib/recipe-view.mjs";
+const meta = {
+  siteName: "Recipes",
+  suggestionsUrl: "https://tally.so/r/7Rda66?source=recipes",
+  kofiUrl: "https://ko-fi.com/keithcrawford",
+  authorName: "Keith Crawford",
+  authorUrl: "https://keithcrawford.me",
+  repoUrl: "https://github.com/tsudo/recipes",
+};
+const year = new Date().getUTCFullYear();
+---
+<footer class="site-footer no-print">
+  <div class="footer-note">{NOTICE} Safe internal temperatures follow USDA guidance.</div>
+  <div class="footer-grid">
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/">Recipes</a>
+      <a href={`${meta.repoUrl}/blob/main/CONTRIBUTING.md`}>Contribute</a>
+      <a href="/rss.xml">RSS</a>
+      <a href="/llms.txt">For agents</a>
+    </nav>
+    <div class="footer-attribution">
+      A <strong class="helpful-neighbor"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 5 6.4 5c2 0 3.6 1.1 4.6 2.6C12 6.1 13.6 5 15.6 5 19 5 21.1 8.4 19.6 11.8 17.5 16.4 12 21 12 21z" fill="currentColor"/></svg>Helpful Neighbor</strong> project — <span class="built-by">built by</span> <a href={meta.authorUrl} target="_blank" rel="noopener">{meta.authorName}</a>
+    </div>
+    <div class="footer-license">
+      &copy; {year} {meta.siteName} &middot; Recipes <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> &middot; Code <a href={`${meta.repoUrl}/blob/main/LICENSE`} target="_blank" rel="noopener">MIT</a>
+    </div>
+    <div class="footer-links">
+      <a href={meta.suggestionsUrl} target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-5 4V5a1 1 0 0 1 1-1z" fill="currentColor"/></svg>Feedback</a>
+      <a href={meta.kofiUrl} target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V7zm14 1h1.5a3 3 0 0 1 0 6H17v-2h1.5a1 1 0 0 0 0-2H17V8zM3 20h14v1.5H3z" fill="currentColor"/></svg>Support on Ko-fi</a>
+    </div>
+  </div>
+</footer>
