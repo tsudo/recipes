@@ -1,0 +1,211 @@
+{
+  "name": "Cherry Grunt",
+  "slug": "cherry-grunt",
+  "description": "An old New England stovetop dessert: tart cherries stewed in a thin buttery syrup with soft biscuit dumplings steamed on top.",
+  "serves": 10,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 32,
+    "total_time_min": 45,
+    "active_time_min": 15,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dessert"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "tart red cherries",
+      "qty": "1 can (14.5 oz)",
+      "group": "Cherries",
+      "prep": "pitted, packed in water (not pie filling), with their liquid",
+      "display": "1 can (14.5 oz) tart red cherries, pitted, packed in water (not pie filling), with their liquid",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "water",
+      "qty": "1 1/2 cups",
+      "group": "Cherries",
+      "display": "1 1/2 cups water",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "1/2 cup",
+      "group": "Cherries",
+      "display": "1/2 cup sugar",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "2 tbsp",
+      "group": "Cherries",
+      "display": "2 tbsp butter",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "1 cup",
+      "group": "Dumplings",
+      "display": "1 cup all-purpose flour",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "baking powder",
+      "qty": "1 1/2 tsp",
+      "group": "Dumplings",
+      "display": "1 1/2 tsp baking powder",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1/8 tsp",
+      "group": "Dumplings",
+      "display": "1/8 tsp salt",
+      "qty_num": 0.125,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "1/4 cup",
+      "group": "Dumplings",
+      "display": "1/4 cup sugar",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "2 tbsp",
+      "group": "Dumplings",
+      "prep": "cold, cut into small cubes",
+      "display": "2 tbsp butter, cold, cut into small cubes",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "1/3 cup",
+      "group": "Dumplings",
+      "prep": "2% or whole",
+      "display": "1/3 cup milk, 2% or whole",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "vanilla extract",
+      "qty": "1/2 tsp",
+      "group": "Dumplings",
+      "display": "1/2 tsp vanilla extract",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Tip the cherries and all their liquid into a Dutch oven with the water, ½ cup sugar and 2 tbsp butter. Over medium-high heat, bring it to a boil, about 7 minutes. Lower the heat to medium-low and let it bubble gently, uncovered, 5 minutes, until the sugar dissolves."
+    },
+    {
+      "step": 2,
+      "text": "Meanwhile, whisk the flour, baking powder, salt and ¼ cup sugar in a bowl to break up any lumps. Rub in the cold butter with your fingertips or a fork until the mix looks like coarse crumbs; small cold bits of butter (called cutting in) keep the dumplings tender. Pour in the milk and vanilla and stir only until a soft dough comes together."
+    },
+    {
+      "step": 3,
+      "text": "Spoon the dough in heaping tablespoons over the bubbling fruit, making about 10 mounds. Cover, lower the heat to low and cook 20 minutes with the lid on the whole time. They are ready when puffed and dry on top and a toothpick pushed into the middle of one comes out clean."
+    },
+    {
+      "step": 4,
+      "text": "Move the pot off the heat and let it sit 5 minutes. Serve the dumplings in bowls with the cherry syrup spooned over."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, low simmer · Covered 20 min · Rest 5 min",
+    "done_when": "Dumplings puffed and dry on top; a toothpick in the center comes out clean",
+    "gear": "Dutch oven with lid + mixing bowl"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil the cherries",
+      "heat": "Dutch oven, medium-high",
+      "time": "~7 min",
+      "done_when": "Liquid boiling, butter melted"
+    },
+    {
+      "stage": "Simmer the cherries",
+      "heat": "Dutch oven, medium-low",
+      "time": "5 min",
+      "done_when": "Sugar dissolved"
+    },
+    {
+      "stage": "Steam the dumplings",
+      "heat": "Dutch oven, low, lid on",
+      "time": "20 min",
+      "done_when": "Toothpick in a dumpling comes out clean"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Cool enough to eat"
+    }
+  ],
+  "tips": [
+    "A grunt is a New England dessert of stewed fruit under steamed biscuit dumplings. Expect a thin syrup, not a thick pie filling.",
+    "Pie filling is already thick and sweet; with the added water and sugar it turns gluey. Use tart cherries packed in water.",
+    "Leave the lid on for all 20 minutes; the trapped steam cooks the tops of the dumplings.",
+    "Leftover dumplings soften overnight. Warm a bowl in the microwave about 30 seconds."
+  ],
+  "variations": [
+    "Less sweet: cut the sugar with the cherries to ⅓ cup and in the dough to 3 tbsp. The syrup comes out tarter and a little thinner and the dumplings taste more like plain biscuits; a scoop of vanilla ice cream or yogurt balances it.",
+    "Frozen cherries: use 2 cups frozen pitted tart or dark sweet cherries, add ½ cup more water to replace the can liquid and boil about 5 minutes longer. With sweet cherries, cut the sugar for the fruit to ¼ cup."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/cherry-grunt/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/cherry-grunt/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": []
+}

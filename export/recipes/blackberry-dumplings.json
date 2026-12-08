@@ -1,0 +1,217 @@
+{
+  "name": "Blackberry Dumplings",
+  "slug": "blackberry-dumplings",
+  "description": "Blackberries simmered with sugar and lemon into a syrupy stew, topped with nutmeg-scented dumplings steamed under a lid.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "total_time_min": 45,
+    "active_time_min": 15,
+    "rest_time_min": 10
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dessert"
+  ],
+  "tags": [
+    "freezer-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "blackberries",
+      "qty": "4 cups",
+      "group": "Fruit",
+      "prep": "fresh, or frozen loose-pack (not in syrup); do not thaw frozen berries",
+      "display": "4 cups blackberries, fresh, or frozen loose-pack (not in syrup); do not thaw frozen berries",
+      "qty_num": 4.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "1 cup",
+      "group": "Fruit",
+      "display": "1 cup sugar",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1/4 tsp",
+      "group": "Fruit",
+      "display": "1/4 tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "lemon extract",
+      "qty": "1/2 tsp",
+      "group": "Fruit",
+      "prep": "or 1 tsp grated lemon zest",
+      "display": "1/2 tsp lemon extract, or 1 tsp grated lemon zest",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "1 1/2 cups",
+      "group": "Dumplings",
+      "display": "1 1/2 cups all-purpose flour",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "baking powder",
+      "qty": "2 tsp",
+      "group": "Dumplings",
+      "display": "2 tsp baking powder",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground nutmeg",
+      "qty": "1/4 tsp",
+      "group": "Dumplings",
+      "display": "1/4 tsp ground nutmeg",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "1 tbsp",
+      "group": "Dumplings",
+      "display": "1 tbsp sugar",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1/2 tsp",
+      "group": "Dumplings",
+      "display": "1/2 tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "2/3 cup",
+      "group": "Dumplings",
+      "prep": "2% or whole",
+      "display": "2/3 cup milk, 2% or whole",
+      "qty_num": 0.6667,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "whipped cream",
+      "qty": "1 can (6.5 oz)",
+      "group": "To serve",
+      "optional": true,
+      "prep": "or a little heavy cream poured over each bowl",
+      "display": "1 can (6.5 oz) whipped cream, or a little heavy cream poured over each bowl (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Combine the berries, 1 cup sugar, ¼ tsp salt and the lemon extract in a Dutch oven. Bring to a boil over medium-high heat, about 5 minutes for fresh berries or 10 for frozen. Lower to medium-low and simmer uncovered at small, steady bubbles for 5 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Meanwhile, whisk the flour, baking powder, nutmeg, 1 tbsp sugar and ½ tsp salt in a bowl. Add the milk and stir just until no dry flour shows. The dough is thick and sticky; more mixing makes the dumplings tough."
+    },
+    {
+      "step": 3,
+      "text": "Drop the dough in 6 equal spoonfuls over the bubbling fruit, spaced apart, using a second spoon to push each one off. Cover tightly and hold at a low simmer for 15 minutes without lifting the lid, until a toothpick in the center of a dumpling comes out clean."
+    },
+    {
+      "step": 4,
+      "text": "Remove from the heat and let stand uncovered 10 minutes so the juice thickens slightly. Serve fruit and a dumpling in each bowl, with whipped cream if you like."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, low simmer · Covered 15 min · Rest 10 min",
+    "done_when": "A toothpick in the center of a dumpling comes out clean",
+    "gear": "Dutch oven with a tight lid + mixing bowl"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil the fruit",
+      "heat": "Dutch oven, medium-high",
+      "time": "5 min fresh, 10 min frozen",
+      "done_when": "Juice boiling"
+    },
+    {
+      "stage": "Simmer the fruit",
+      "heat": "Dutch oven, medium-low",
+      "time": "5 min",
+      "done_when": "Berries soft, juice syrupy"
+    },
+    {
+      "stage": "Steam the dumplings",
+      "heat": "Dutch oven, low simmer, lid on",
+      "time": "15 min",
+      "done_when": "Toothpick in a dumpling comes out clean"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "10 min",
+      "done_when": "Juice slightly thicker; cool enough to eat"
+    }
+  ],
+  "tips": [
+    "Frozen berries release more juice; simmer them 3 minutes longer before adding the dumplings so the syrup isn't thin.",
+    "Keep the lid on for the whole 15 minutes. Lifting it lets the steam escape and leaves the dumpling tops gummy.",
+    "There are 6 dumplings for 8 servings; split some with the spoon when serving.",
+    "Leftover dumplings soak up the juice and soften overnight. Rewarm a bowl in the microwave for about 30 seconds."
+  ],
+  "variations": [
+    "Less sugar: use ⅔ cup sugar with the berries and keep 1 tbsp in the dough. The fruit is tarter and the syrup thinner; to thicken it, stir 1 tsp cornstarch into 1 tbsp cold water and add it to the fruit before the dumplings.",
+    "Use 1 tsp grated lemon zest in place of the extract, or leave it out.",
+    "Use a frozen mixed berry blend in place of the blackberries, same amount."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/blackberry-dumplings/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/blackberry-dumplings/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": []
+}

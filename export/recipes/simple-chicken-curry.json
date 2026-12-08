@@ -1,0 +1,224 @@
+{
+  "name": "Simple Chicken Curry",
+  "slug": "simple-chicken-curry",
+  "description": "Cooked chicken in a creamy curry sauce built on a butter-and-flour roux with curry powder, ginger, broth and milk, brightened with lemon.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 25,
+    "total_time_min": 35,
+    "active_time_min": 30
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop",
+    "microwave",
+    "meat-thermometer"
+  ],
+  "cuisine": "indian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "grilled-chicken"
+  ],
+  "main_veg": [
+    "onion"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "grilled chicken bites",
+      "qty": "1½ lb",
+      "prep": "fully cooked, about 4 cups once cubed; or 4 cups cubed cooked chicken",
+      "display": "1½ lb grilled chicken bites, fully cooked, about 4 cups once cubed; or 4 cups cubed cooked chicken",
+      "qty_num": 1.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "6 tbsp",
+      "display": "6 tbsp butter",
+      "qty_num": 6.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "½",
+      "prep": "minced, about ½ cup",
+      "display": "½ yellow onion, minced, about ½ cup",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "curry powder",
+      "qty": "1 tbsp",
+      "display": "1 tbsp curry powder",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "6 tbsp",
+      "display": "6 tbsp all-purpose flour",
+      "qty_num": 6.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1½ tsp",
+      "display": "1½ tsp salt",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "1½ tsp",
+      "display": "1½ tsp sugar",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground ginger",
+      "qty": "¼ tsp",
+      "display": "¼ tsp ground ginger",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "2 cups",
+      "display": "2 cups chicken broth",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "2 cups",
+      "display": "2 cups milk",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "lemon",
+      "qty": "1",
+      "prep": "for 1 tbsp juice",
+      "display": "1 lemon, for 1 tbsp juice",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Thaw frozen chicken in the microwave on the defrost setting, 3 to 4 minutes. Cut it into ¾-inch cubes, about 4 cups. Mince the onion and squeeze 1 tbsp lemon juice."
+    },
+    {
+      "step": 2,
+      "text": "Melt the butter in a Dutch oven over medium-high heat. Cook the onion with the curry powder, stirring, until soft, about 5 minutes; lower to medium if the butter begins to brown."
+    },
+    {
+      "step": 3,
+      "text": "Add the flour, salt, sugar and ginger and stir until smooth and bubbling, about 5 minutes. This butter-and-flour paste is a roux: cooking it removes the raw flour taste, and it thickens the sauce."
+    },
+    {
+      "step": 4,
+      "text": "Whisk in the broth a little at a time to keep it smooth, then the milk. Bring to a boil, about 6 minutes, and boil 1 minute, stirring across the bottom constantly so the milk doesn't scorch."
+    },
+    {
+      "step": 5,
+      "text": "Add the chicken and lemon juice, pressing the chicken under the sauce. Lower to medium-low and cook, stirring, until a cube reads 165°F (74°C) in the center, about 5 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Serve with rice and a vegetable."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-high · Roux 5 min · Boil 1 min · Heat chicken 5 min",
+    "done_when": "Sauce thick and smooth; chicken 165°F (74°C)",
+    "gear": "Dutch oven + whisk + microwave"
+  },
+  "cook_stages": [
+    {
+      "stage": "Thaw chicken",
+      "heat": "Microwave, defrost",
+      "time": "3–4 min",
+      "done_when": "Soft enough to cube"
+    },
+    {
+      "stage": "Soften onion + curry powder",
+      "heat": "Dutch oven, medium-high",
+      "time": "5 min",
+      "done_when": "Onion soft"
+    },
+    {
+      "stage": "Cook roux",
+      "heat": "Dutch oven, medium-high",
+      "time": "5 min",
+      "done_when": "Smooth and bubbling"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, medium-high",
+      "time": "~6 min + 1 min boil",
+      "done_when": "Boiling; sauce thickened"
+    },
+    {
+      "stage": "Heat chicken",
+      "heat": "Dutch oven, medium-low",
+      "time": "5 min",
+      "done_when": "165°F (74°C)"
+    }
+  ],
+  "tips": [
+    "A Dutch oven holds the full batch comfortably; a 12-inch skillet fills to the rim.",
+    "A rotisserie chicken gives 3 to 4 cups of meat.",
+    "The sauce thickens as it stands. Loosen leftovers with a splash of milk or broth and reheat over medium-low until 165°F (74°C)."
+  ],
+  "variations": [
+    "Lighter: 4 tbsp each of butter and flour in place of 6, with 2% milk. The sauce is a little thinner.",
+    "Stir 1½ cups frozen peas in with the chicken.",
+    "From raw chicken: brown 1½ lb cubed chicken breast in 1 tbsp oil in the Dutch oven over medium-high until 165°F (74°C), 6 to 8 minutes. Set it aside and start at step 2.",
+    "For heat, pass cayenne at the table."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/241253/simple-chicken-curry/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/simple-chicken-curry/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "35 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

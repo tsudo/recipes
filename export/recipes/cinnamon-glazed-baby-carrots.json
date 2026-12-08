@@ -1,0 +1,146 @@
+{
+  "name": "Cinnamon-Glazed Baby Carrots",
+  "slug": "cinnamon-glazed-baby-carrots",
+  "description": "Baby carrots simmered until just tender, then tossed in a buttery brown sugar and cinnamon glaze.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 3,
+    "cook_time_min": 11,
+    "total_time_min": 14
+  },
+  "equipment": [
+    "saucepan",
+    "stovetop",
+    "microwave"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "carrots"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "baby carrots",
+      "qty": "4 cups (about one 1 lb bag)",
+      "prep": "rinsed; split lengthwise if very thick. Frozen presliced carrots also work",
+      "display": "4 cups (about one 1 lb bag) baby carrots, rinsed; split lengthwise if very thick. Frozen presliced carrots also work",
+      "qty_num": 4.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "2 tbsp",
+      "group": "Glaze",
+      "prep": "or soft tub margarine",
+      "display": "2 tbsp butter, or soft tub margarine",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "brown sugar",
+      "qty": "2 tbsp",
+      "group": "Glaze",
+      "display": "2 tbsp brown sugar",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "ground cinnamon",
+      "qty": "½ tsp",
+      "group": "Glaze",
+      "display": "½ tsp ground cinnamon",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "⅛ tsp",
+      "group": "Glaze",
+      "display": "⅛ tsp salt",
+      "qty_num": 0.125,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Put the carrots in a small saucepan with just enough water to barely cover. Cover and bring to a boil over high heat, then lower to medium and cook until a sharp knife slides in easily, 7 to 8 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Meanwhile, melt the butter, brown sugar, cinnamon and salt together in a second small saucepan over low heat, or microwave them in a microwave-safe bowl on high for a few seconds until the butter is mostly melted. Stir well."
+    },
+    {
+      "step": 3,
+      "text": "Drain the carrots, leaving them in their pan, and pour the glaze over. Cook over medium heat, stirring, until the carrots are coated and the glaze (the sweet coating) thickens slightly, 2 to 3 minutes. Serve warm."
+    }
+  ],
+  "cook_card": {
+    "headline": "Saucepan, boil then medium · Carrots 7–8 min · Glaze 2–3 min",
+    "done_when": "A sharp knife slides into the carrots easily, and the glaze coats them and thickens slightly",
+    "gear": "2 small saucepans (or 1 saucepan + a microwave-safe bowl)"
+  },
+  "cook_stages": [
+    {
+      "stage": "Cook carrots",
+      "heat": "Saucepan, covered, boil then medium",
+      "time": "7–8 min at medium",
+      "done_when": "Easily pierced with a sharp knife"
+    },
+    {
+      "stage": "Melt glaze",
+      "heat": "Small saucepan, low (or microwave, high, a few seconds)",
+      "time": "Until butter is mostly melted",
+      "done_when": "Melted; stirred smooth"
+    },
+    {
+      "stage": "Glaze carrots",
+      "heat": "Saucepan, medium",
+      "time": "2–3 min",
+      "done_when": "Carrots coated; glaze thickened slightly"
+    }
+  ],
+  "tips": [
+    "One serving is 1 cup of carrots, a good match for most meat, chicken and seafood mains.",
+    "Don't overcook the carrots in the first step; they keep softening in the glaze and turn mushy.",
+    "Leftovers reheat covered in the microwave in 30 to 60 seconds, or chop them cold into a grain bowl or packed lunch.",
+    "Baby carrots usually come in 1 lb bags, about 4 cups."
+  ],
+  "variations": [
+    "Add a pinch of cayenne or ground ginger to the glaze.",
+    "Use frozen presliced carrots in place of baby carrots."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/cinnamon-glazed-baby-carrots/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "14 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

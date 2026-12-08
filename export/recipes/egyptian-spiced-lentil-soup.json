@@ -1,0 +1,290 @@
+{
+  "name": "Egyptian-Spiced Lentil Soup with Pita Croutons",
+  "slug": "egyptian-spiced-lentil-soup",
+  "description": "A smooth, warmly spiced soup of brown or green lentils, carrot, celery and tomato, puréed and topped with crisp baked pita croutons.",
+  "serves": 8,
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 75,
+    "total_time_min": 95,
+    "active_time_min": 40
+  },
+  "equipment": [
+    "dutch-oven",
+    "blender",
+    "sheet-pan",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "lentils"
+  ],
+  "main_veg": [
+    "carrots",
+    "celery",
+    "onion",
+    "tomatoes"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb",
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "cumin",
+      "qty": "2 tsp",
+      "group": "Spice blend",
+      "prep": "ground",
+      "display": "2 tsp cumin, ground",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground coriander",
+      "qty": "1 tsp",
+      "group": "Spice blend",
+      "display": "1 tsp ground coriander",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground turmeric",
+      "qty": "½ tsp",
+      "group": "Spice blend",
+      "display": "½ tsp ground turmeric",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "½ tsp",
+      "group": "Spice blend",
+      "display": "½ tsp paprika",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "group": "Spice blend",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "4 tbsp",
+      "prep": "2 tbsp for the soup, 2 tbsp for the croutons",
+      "display": "4 tbsp olive oil, 2 tbsp for the soup, 2 tbsp for the croutons",
+      "qty_num": 4.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1",
+      "prep": "chopped",
+      "display": "1 yellow onion, chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "prep": "minced",
+      "display": "4 garlic cloves, minced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "2",
+      "prep": "chopped",
+      "display": "2 carrots, chopped",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "celery",
+      "qty": "2 stalks",
+      "prep": "chopped, about ½ cup",
+      "display": "2 stalks celery, chopped, about ½ cup",
+      "qty_num": 2.0,
+      "qty_unit": "stalks",
+      "scalable": true
+    },
+    {
+      "item": "Roma tomatoes",
+      "qty": "2",
+      "prep": "chopped, about 1 cup",
+      "display": "2 Roma tomatoes, chopped, about 1 cup",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "lentils",
+      "qty": "1 bag (16 oz)",
+      "prep": "brown or green, picked over and rinsed",
+      "display": "1 bag (16 oz) lentils, brown or green, picked over and rinsed",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "chicken broth",
+      "qty": "8 cups",
+      "prep": "or vegetable broth for a vegetarian soup",
+      "display": "8 cups chicken broth, or vegetable broth for a vegetarian soup",
+      "qty_num": 8.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "2 tsp",
+      "prep": "plus a pinch for the croutons",
+      "display": "2 tsp salt, plus a pinch for the croutons",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "whole wheat pita bread",
+      "qty": "2",
+      "group": "Croutons",
+      "display": "2 whole wheat pita bread",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Stir the cumin, coriander, turmeric, paprika and pepper together for the spice blend. Chop the onion, carrots, celery and tomatoes and mince the garlic. Spread the lentils on a plate, pick out any small stones, and rinse them in a colander."
+    },
+    {
+      "step": 2,
+      "text": "Warm 2 tbsp oil in a Dutch oven over medium heat, about 3 minutes. Add the onion, garlic, carrots, celery and 2 tsp salt and cook, stirring now and then, until the onion turns translucent, about 7 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Add the lentils, tomatoes and spice blend and stir for 1 to 2 minutes, until the spices smell toasted."
+    },
+    {
+      "step": 4,
+      "text": "Add the broth, raise the heat to high and bring to a boil, about 12 minutes. Reduce to low, set the lid ajar and simmer until the lentils and carrots are very soft, about 40 minutes (35 to 45)."
+    },
+    {
+      "step": 5,
+      "text": "About 30 minutes before serving, heat the oven to 400°F (205°C). Cut or tear the pita into bite-size pieces, toss them on a sheet pan with 2 tbsp oil and a pinch of salt, spread in one layer and bake until golden and crisp, 10 to 12 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Off the heat, let the soup cool 5 minutes. Blend it in batches, filling the blender no more than half full, with the center cap out of the lid and a folded towel over the opening so steam can escape; start on low. Collect the batches in a large bowl, then pour it all back into the pot."
+    },
+    {
+      "step": 7,
+      "text": "Season with salt to taste and thin with a splash of broth or water if it is too thick. Serve topped with the croutons."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, boil then simmer 40 min · Blend · Croutons 400°F (205°C) 10–12 min",
+    "done_when": "Lentils and carrots very soft; soup smooth after blending",
+    "gear": "Dutch oven + blender + sheet pan"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soften vegetables",
+      "heat": "Dutch oven, medium",
+      "time": "~7 min",
+      "done_when": "Onion see-through"
+    },
+    {
+      "stage": "Toast lentils and spices",
+      "heat": "Dutch oven, medium",
+      "time": "1–2 min",
+      "done_when": "Spices smell toasty"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, high",
+      "time": "~12 min",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Dutch oven, low, lid cracked",
+      "time": "40 min (35–45)",
+      "done_when": "Lentils and carrots very soft"
+    },
+    {
+      "stage": "Bake croutons",
+      "heat": "Oven 400°F (205°C)",
+      "time": "10–12 min",
+      "done_when": "Golden and crisp"
+    },
+    {
+      "stage": "Cool before blending",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Steam has settled"
+    }
+  ],
+  "tips": [
+    "The soup thickens in the fridge; reheat it with a splash of water. It freezes in 2-cup containers for up to 3 months. Store the croutons separately in a sealed bag.",
+    "Cumin, coriander, turmeric, paprika and black pepper are the usual seasonings of Egyptian lentil soup.",
+    "Red lentils give the classic smooth, golden version and cook in 20 to 25 minutes; brown or green lentils give a darker, earthier soup.",
+    "Hot soup expands in a blender: fill it half full, vent the lid and keep a towel over the top every time.",
+    "Croutons in an air fryer: 350°F (175°C) for 5 to 6 minutes, shaking the basket once."
+  ],
+  "variations": [
+    "More protein: top each bowl with warm grilled chicken or a spoonful of plain Greek yogurt.",
+    "Lower carb: skip the croutons and finish each bowl with olive oil and a squeeze of lemon.",
+    "Dukkah, an Egyptian nut-and-seed sprinkle, makes a good topping; toasted chopped almonds with a pinch of cumin come close."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Epicurious",
+    "source_urls": [
+      "https://www.epicurious.com/recipes/member/views/lentil-soup-with-egyptian-spices-5791dd55e69a2cc00d7cbbff"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/egyptian-spiced-lentil-soup/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Epicurious",
+  "total_text": "1 hr 35 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

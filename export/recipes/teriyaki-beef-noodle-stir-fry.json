@@ -1,0 +1,221 @@
+{
+  "name": "Teriyaki Beef Noodle Stir-Fry",
+  "slug": "teriyaki-beef-noodle-stir-fry",
+  "description": "Thin strips of sirloin and green beans stir-fried with fresh ginger and tossed with egg noodles in teriyaki sauce.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "total_time_min": 30,
+    "active_time_min": 25
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "saucepan",
+    "stovetop",
+    "tongs"
+  ],
+  "cuisine": "asian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "beef-sirloin"
+  ],
+  "main_veg": [
+    "green-beans"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "top sirloin steak",
+      "qty": "1 lb",
+      "group": "Beef",
+      "prep": "sliced thin across the grain",
+      "display": "1 lb top sirloin steak, sliced thin across the grain",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "group": "Beef",
+      "display": "½ tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "group": "Beef",
+      "display": "¼ tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "lo mein egg noodles",
+      "qty": "7 oz",
+      "prep": "dried Chinese-style egg noodles",
+      "display": "7 oz lo mein egg noodles, dried Chinese-style egg noodles",
+      "qty_num": 7.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1½ tbsp",
+      "prep": "grated, about a 1½-inch piece",
+      "display": "1½ tbsp fresh ginger, grated, about a 1½-inch piece",
+      "qty_num": 1.5,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh green beans",
+      "qty": "1 lb",
+      "prep": "trimmed and cut into ¾-inch pieces",
+      "display": "1 lb fresh green beans, trimmed and cut into ¾-inch pieces",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "teriyaki sauce",
+      "qty": "¼ cup",
+      "display": "¼ cup teriyaki sauce",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "prep": "or sunflower oil",
+      "display": "1 tbsp vegetable oil, or sunflower oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "red pepper flakes",
+      "qty": "½ tsp",
+      "group": "To serve",
+      "prep": "for the table",
+      "display": "½ tsp red pepper flakes, for the table",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Trim any thick fat from the steak and slice it across the grain into strips about ¼ inch thick; across the grain means at a right angle to the visible lines of muscle, which keeps the strips tender. Toss the strips with the salt and pepper in a bowl."
+    },
+    {
+      "step": 2,
+      "text": "Wash the cutting board, then trim the green beans and cut them into ¾-inch lengths. Peel and grate the ginger."
+    },
+    {
+      "step": 3,
+      "text": "Bring a saucepan of water to a boil over high heat, about 10 minutes, and cook the noodles as the package directs, usually 4 to 5 minutes. Drain, rinse briefly with warm water so they don't stick together, and set aside."
+    },
+    {
+      "step": 4,
+      "text": "Heat a cast-iron skillet over medium-high for 3 minutes, then add the oil and ginger and keep the ginger moving for 30 seconds before the beans go in. Stir-fry the beans, tossing constantly, until bright green and crisp-tender with a few browned spots, 4 to 5 minutes. Transfer to a plate."
+    },
+    {
+      "step": 5,
+      "text": "Raise the heat to high. Spread half the beef in one layer and stir-fry until browned outside with a little pink inside, 145°F (63°C), 1 to 2 minutes, then set it on the plate with the beans and repeat. Two batches keep the pan hot enough to sear rather than steam."
+    },
+    {
+      "step": 6,
+      "text": "Return the beans, beef and noodles to the skillet, add the teriyaki sauce and toss with tongs until hot and glossy, 1 to 2 minutes. Serve at once, with the red pepper flakes on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Cast-iron skillet, medium-high then high · Beans 4–5 min · Beef 1–2 min per batch",
+    "done_when": "Beef browned outside, a little pink inside, 145°F (63°C); beans crisp-tender; noodles hot and coated",
+    "gear": "Large cast-iron skillet + saucepan for noodles + tongs"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil noodles",
+      "heat": "Saucepan, high boil",
+      "time": "Per package, usually 4–5 min",
+      "done_when": "Tender; drained"
+    },
+    {
+      "stage": "Ginger",
+      "heat": "Skillet, medium-high",
+      "time": "30 sec",
+      "done_when": "Fragrant"
+    },
+    {
+      "stage": "Stir-fry beans",
+      "heat": "Skillet, medium-high",
+      "time": "4–5 min",
+      "done_when": "Bright green, crisp-tender, a few brown spots"
+    },
+    {
+      "stage": "Stir-fry beef",
+      "heat": "Skillet, high",
+      "time": "1–2 min per batch",
+      "done_when": "Browned outside, a little pink inside; 145°F (63°C)"
+    },
+    {
+      "stage": "Toss with sauce",
+      "heat": "Skillet, high",
+      "time": "1–2 min",
+      "done_when": "Hot and coated"
+    }
+  ],
+  "tips": [
+    "Steak is easier to slice thin and evenly after 20 minutes in the freezer.",
+    "Metric: 500 g steak is about 1.1 lb, 200 g noodles about 7 oz, 2 cm about ¾ inch.",
+    "Leftovers keep 2 to 3 days. Reheat in a skillet over medium with a splash of water, since the noodles absorb the sauce; the beef firms up as it reheats."
+  ],
+  "variations": [
+    "Chicken breast strips: stir-fry 3 to 4 minutes per batch, until 165°F (74°C).",
+    "Use broccoli florets or snap peas in place of the green beans.",
+    "Spaghetti stands in for the egg noodles.",
+    "Lower carb: halve the noodles and add a second vegetable."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "pacharanero/recipes on GitHub",
+    "source_urls": [
+      "https://github.com/pacharanero/recipes/blob/main/recipes/savoury/teriyaki-beef-stir-fry.md"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/teriyaki-beef-noodle-stir-fry/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from pacharanero/recipes on GitHub",
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "eggs",
+    "wheat",
+    "soybeans"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes.",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

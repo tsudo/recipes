@@ -1,0 +1,214 @@
+{
+  "name": "Inside-Out Stuffed Cabbage",
+  "slug": "inside-out-stuffed-cabbage",
+  "description": "Ground beef, butternut squash, green pepper and chopped cabbage simmered in a seasoned vegetable-juice broth with brown rice: the flavors of stuffed cabbage rolls without the rolling.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "total_time_min": 50,
+    "active_time_min": 25
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-beef"
+  ],
+  "main_veg": [
+    "cabbage",
+    "butternut squash",
+    "green bell pepper"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "ground beef",
+      "qty": "1 lb",
+      "display": "1 lb ground beef",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "butternut squash",
+      "qty": "2 cups",
+      "prep": "peeled and cut into ½-inch cubes (about 12 oz)",
+      "display": "2 cups butternut squash, peeled and cut into ½-inch cubes (about 12 oz)",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "green bell pepper",
+      "qty": "1",
+      "prep": "medium, chopped",
+      "display": "1 green bell pepper, medium, chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "beefy onion soup mix",
+      "qty": "1 envelope (1.1 oz)",
+      "display": "1 envelope (1.1 oz) beefy onion soup mix",
+      "qty_num": 1.0,
+      "qty_unit": "envelope",
+      "scalable": false
+    },
+    {
+      "item": "brown sugar",
+      "qty": "1 tbsp",
+      "display": "1 tbsp brown sugar",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "V8 vegetable juice",
+      "qty": "1 can (11.5 oz)",
+      "prep": "original vegetable juice, not the spicy kind",
+      "display": "1 can (11.5 oz) V8 vegetable juice, original vegetable juice, not the spicy kind",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "water",
+      "qty": "1 cup",
+      "display": "1 cup water",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "green cabbage",
+      "qty": "1",
+      "prep": "small head, cored and chopped (about 6 cups)",
+      "display": "1 green cabbage, small head, cored and chopped (about 6 cups)",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "instant brown rice",
+      "qty": "½ cup",
+      "prep": "uncooked",
+      "display": "½ cup instant brown rice, uncooked",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "hot sauce",
+      "qty": "to taste",
+      "prep": "for the table",
+      "display": "to taste hot sauce, for the table",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Peel the squash, halve it, scoop out the seeds and cut it into ½-inch cubes. Chop the green pepper. Quarter the cabbage, cut away the core and chop the leaves into 1-inch pieces."
+    },
+    {
+      "step": 2,
+      "text": "Cook the beef, squash and pepper together in a Dutch oven over medium-high heat, breaking the beef into small crumbles, until no pink remains and the beef reaches 160°F (71°C), about 10 minutes. Spoon off the fat."
+    },
+    {
+      "step": 3,
+      "text": "Add the soup mix, brown sugar, vegetable juice, water and cabbage; the pot will be very full until the cabbage wilts. Bring to a boil, about 3 minutes, then cover, lower the heat and simmer until the cabbage is tender, about 10 minutes, stirring twice."
+    },
+    {
+      "step": 4,
+      "text": "Stir in the rice and bring the pot back to a boil over medium-high, about 2 minutes. Cover and cook on low for 5 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Take the pot off the heat and let it stand, covered, until the rice is tender, 5 minutes. Stir and serve with hot sauce on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-high then low · Brown 10 min · Covered simmer 10 min + 5 min · Stand 5 min",
+    "done_when": "Cabbage tender and rice soft; no pink in the beef, 160°F (71°C)",
+    "gear": "Dutch oven with lid"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown beef, squash and pepper",
+      "heat": "Dutch oven, medium-high",
+      "time": "10 min",
+      "done_when": "No pink in the beef; 160°F (71°C)"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, medium-high",
+      "time": "~3 min",
+      "done_when": "Full boil"
+    },
+    {
+      "stage": "Simmer cabbage",
+      "heat": "Dutch oven, low, covered",
+      "time": "10 min",
+      "done_when": "Cabbage tender"
+    },
+    {
+      "stage": "Cook rice",
+      "heat": "Dutch oven, medium-high to boil, then low, covered",
+      "time": "2 min + 5 min",
+      "done_when": "Back to a boil, then simmering"
+    },
+    {
+      "stage": "Stand",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Rice tender"
+    }
+  ],
+  "tips": [
+    "Onion soup mix is salty; taste before you add any salt.",
+    "Keeps 4 days in the fridge or 3 months in the freezer.",
+    "Leftovers make a quick stuffed-pepper filling: spoon them into halved bell peppers, top with shredded cheese and bake at 400°F (205°C) for 20 minutes."
+  ],
+  "variations": [
+    "Leaner: use 93/7 ground beef or ground turkey; the timing stays the same.",
+    "Without the soup mix: use 1 tbsp dried minced onion, 1 tsp onion powder, ½ tsp garlic powder, 2 tsp Worcestershire sauce and ½ tsp salt.",
+    "Lower carb: leave out the rice and cut the water to ½ cup; the dish is done once the cabbage is tender.",
+    "Spicier: use the spicy version of the vegetable juice."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/inside-out-stuffed-cabbage/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/inside-out-stuffed-cabbage/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "50 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

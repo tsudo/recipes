@@ -1,0 +1,121 @@
+{
+  "name": "Roasted Broccoli",
+  "slug": "roasted-broccoli",
+  "description": "Broccoli florets tossed with olive oil, garlic, salt and pepper and roasted until tender with browned edges.",
+  "serves": 4,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 28,
+    "total_time_min": 38
+  },
+  "equipment": [
+    "oven-standard",
+    "sheet-pan"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "broccoli"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "broccoli",
+      "qty": "1 lb",
+      "prep": "about 2 large heads, cut into medium florets",
+      "display": "1 lb broccoli, about 2 large heads, cut into medium florets",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2–3 tbsp",
+      "display": "2–3 tbsp olive oil",
+      "scalable": false
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2–3",
+      "prep": "minced",
+      "display": "2–3 garlic cloves, minced",
+      "scalable": false
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "display": "½ tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "display": "¼ tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 375°F (190°C) and line a rimmed baking sheet with parchment."
+    },
+    {
+      "step": 2,
+      "text": "Cut the broccoli into evenly sized medium florets so they all roast at the same rate."
+    },
+    {
+      "step": 3,
+      "text": "Pile the florets on the lined pan, drizzle with the oil, scatter the garlic, salt and pepper over and toss until coated. Spread them out in one layer."
+    },
+    {
+      "step": 4,
+      "text": "Roast until tender and browned at the edges, 25 to 30 minutes."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 375°F (190°C) · Roast 25–30 min",
+    "done_when": "Edges lightly browned; desired doneness",
+    "gear": "rimmed baking sheet + parchment paper"
+  },
+  "cook_stages": [
+    {
+      "stage": "Roast",
+      "heat": "Oven 375°F (190°C)",
+      "time": "25–30 min",
+      "done_when": "Edges lightly browned"
+    }
+  ],
+  "tips": [
+    "Leave space between the florets; crowded broccoli steams instead of browning.",
+    "If the garlic darkens before the broccoli is done, stir it in halfway through next time."
+  ],
+  "variations": [
+    "Finish with a squeeze of lemon or a little grated Parmesan."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/roasted-broccoli/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "38 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [],
+  "safety": []
+}

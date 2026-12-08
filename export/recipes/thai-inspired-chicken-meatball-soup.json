@@ -1,0 +1,253 @@
+{
+  "name": "Thai-Inspired Chicken Meatball Soup",
+  "slug": "thai-inspired-chicken-meatball-soup",
+  "description": "Chicken meatballs seasoned with ginger, garlic, jalapeño and cilantro, browned and simmered in a coconut milk broth with fish sauce, spinach and lime, served over rice.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "total_time_min": 40
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "thai",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-chicken"
+  ],
+  "main_veg": [
+    "spinach"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "fresh ginger",
+      "qty": "1 (4-inch) piece",
+      "group": "Aromatics",
+      "prep": "peeled",
+      "display": "1 (4-inch) piece fresh ginger, peeled",
+      "qty_num": 1.0,
+      "qty_unit": "piece",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "6",
+      "group": "Aromatics",
+      "prep": "peeled",
+      "display": "6 garlic cloves, peeled",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "jalapeño",
+      "qty": "1",
+      "group": "Aromatics",
+      "display": "1 jalapeño",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "ground chicken",
+      "qty": "2 lbs",
+      "group": "Meatballs",
+      "display": "2 lbs ground chicken",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "cilantro",
+      "qty": "1 large bunch",
+      "group": "Meatballs",
+      "prep": "leaves and stems finely chopped, some saved for garnish",
+      "display": "1 large bunch cilantro, leaves and stems finely chopped, some saved for garnish",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fish sauce",
+      "qty": "3 tbsp",
+      "prep": "divided: 2 tbsp for the meatballs, 1 tbsp for the broth",
+      "display": "3 tbsp fish sauce, divided: 2 tbsp for the meatballs, 1 tbsp for the broth",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "1 tsp",
+      "group": "Meatballs",
+      "display": "1 tsp kosher salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable or coconut oil",
+      "qty": "2 tbsp",
+      "group": "Broth",
+      "prep": "plus more as needed",
+      "display": "2 tbsp vegetable or coconut oil, plus more as needed",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "2 cups",
+      "group": "Broth",
+      "display": "2 cups chicken broth",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "full-fat coconut milk",
+      "qty": "1 (14 oz) can",
+      "group": "Broth",
+      "display": "1 (14 oz) can full-fat coconut milk",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "granulated sugar",
+      "qty": "½ tsp",
+      "group": "Broth",
+      "display": "½ tsp granulated sugar",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "baby spinach",
+      "qty": "5 oz",
+      "group": "Broth",
+      "display": "5 oz baby spinach",
+      "qty_num": 5.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "lime juice",
+      "qty": "1 tbsp",
+      "group": "Broth",
+      "prep": "plus lime wedges for serving",
+      "display": "1 tbsp lime juice, plus lime wedges for serving",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "steamed white or brown rice",
+      "qty": "for serving",
+      "group": "To serve",
+      "display": "for serving steamed white or brown rice",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Finely grate the ginger, garlic and jalapeño and split the mixture into two equal portions."
+    },
+    {
+      "step": 2,
+      "text": "In a large bowl, mix one portion of the aromatics with the chicken, cilantro, 2 tbsp fish sauce and the salt, just until combined; overmixing makes them dense. Shape into 2-inch meatballs, about 2 oz each."
+    },
+    {
+      "step": 3,
+      "text": "Heat the oil in a Dutch oven over medium-high. Brown the meatballs in batches, turning to color two sides, about 5 to 8 minutes in all; they finish cooking in the broth. Set them on a plate."
+    },
+    {
+      "step": 4,
+      "text": "Wipe out the pot if needed and add a little fresh oil. Cook the remaining aromatics until fragrant, about 1 minute, then add the broth, coconut milk, sugar and the last 1 tbsp fish sauce and bring to a simmer."
+    },
+    {
+      "step": 5,
+      "text": "Return the meatballs and their juices to the pot and simmer until cooked through, 165°F (74°C) in the center, 5 to 8 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Take the pot off the heat and stir in the spinach and lime juice until the spinach wilts."
+    },
+    {
+      "step": 7,
+      "text": "Ladle over bowls of rice and top with the saved cilantro, with lime wedges on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-high to brown · Simmer meatballs 5–8 min",
+    "done_when": "Meatballs cooked through, 165°F (74°C) internal",
+    "gear": "Dutch oven or large pot; fine grater"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown meatballs",
+      "heat": "Dutch oven, medium-high",
+      "time": "5–8 min total, in batches",
+      "done_when": "Browned on 2 sides"
+    },
+    {
+      "stage": "Sauté aromatics",
+      "heat": "Dutch oven, medium-high",
+      "time": "~1 min",
+      "done_when": "Fragrant"
+    },
+    {
+      "stage": "Bring broth to a simmer",
+      "heat": "Dutch oven, simmer",
+      "time": "~5 min",
+      "done_when": "Simmering"
+    },
+    {
+      "stage": "Simmer meatballs",
+      "heat": "Dutch oven, simmer",
+      "time": "5–8 min",
+      "done_when": "Cooked through; 165°F (74°C) internal"
+    },
+    {
+      "stage": "Wilt spinach",
+      "heat": "Off heat",
+      "time": "Until wilted",
+      "done_when": "Spinach wilted"
+    }
+  ],
+  "tips": [
+    "Full-fat coconut milk gives the richest broth; light coconut milk works but is thinner.",
+    "Ground chicken is sticky. Wet your hands before shaping the meatballs.",
+    "Leftovers keep 3 days in the fridge; reheat until steaming."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/thai-inspired-chicken-meatball-soup/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "40 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "fish"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

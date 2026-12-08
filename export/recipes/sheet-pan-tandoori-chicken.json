@@ -1,0 +1,280 @@
+{
+  "name": "Sheet-Pan Tandoori-Style Chicken",
+  "slug": "sheet-pan-tandoori-chicken",
+  "description": "Chicken thighs marinated in spiced yogurt with garam masala, cumin and turmeric, roasted on one sheet pan with red onion and bell peppers, then broiled for charred edges.",
+  "serves": 4,
+  "cook_temp_f": 425,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 28,
+    "total_time_min": 75,
+    "active_time_min": 25,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "sheet-pan",
+    "oven-standard",
+    "meat-thermometer"
+  ],
+  "cuisine": "indian",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "chicken-thighs"
+  ],
+  "main_veg": [
+    "bell-pepper",
+    "red-onion"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "boneless skinless chicken thighs",
+      "qty": "2 lb (about 8 thighs)",
+      "group": "Chicken",
+      "prep": "boneless, skinless; or 2 lb breast cut into 2-inch pieces (see Variations)",
+      "display": "2 lb (about 8 thighs) boneless skinless chicken thighs, boneless, skinless; or 2 lb breast cut into 2-inch pieces (see Variations)",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "plain Greek yogurt",
+      "qty": "1 cup",
+      "group": "Marinade",
+      "prep": "plain",
+      "display": "1 cup plain Greek yogurt, plain",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "lemon",
+      "qty": "1",
+      "group": "Marinade",
+      "prep": "juice of half (about 2 tbsp) for the marinade; the other half cut into wedges",
+      "display": "1 lemon, juice of half (about 2 tbsp) for the marinade; the other half cut into wedges",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "prep": "1 tbsp for the marinade, 1 tbsp for the vegetables",
+      "display": "2 tbsp olive oil, 1 tbsp for the marinade, 1 tbsp for the vegetables",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "group": "Marinade",
+      "prep": "grated or minced",
+      "display": "4 garlic cloves, grated or minced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1 tbsp, grated",
+      "group": "Marinade",
+      "prep": "about a 1-inch piece; or 1 tsp ground ginger",
+      "display": "1 tbsp, grated fresh ginger, about a 1-inch piece; or 1 tsp ground ginger",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garam masala",
+      "qty": "2 tsp",
+      "group": "Marinade",
+      "display": "2 tsp garam masala",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "2 tsp",
+      "group": "Marinade",
+      "prep": "ground",
+      "display": "2 tsp cumin, ground",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "2 tsp",
+      "group": "Marinade",
+      "prep": "smoked if you have it",
+      "display": "2 tsp paprika, smoked if you have it",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground turmeric",
+      "qty": "1 tsp",
+      "group": "Marinade",
+      "display": "1 tsp ground turmeric",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "1½ tsp",
+      "prep": "1 tsp for the marinade, ½ tsp for the vegetables",
+      "display": "1½ tsp kosher salt, 1 tsp for the marinade, ½ tsp for the vegetables",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "¼–½ tsp",
+      "group": "Marinade",
+      "optional": true,
+      "display": "¼–½ tsp cayenne pepper (optional)",
+      "scalable": false
+    },
+    {
+      "item": "red onion",
+      "qty": "1 large",
+      "group": "Vegetables",
+      "prep": "cut into 1-inch wedges",
+      "display": "1 large red onion, cut into 1-inch wedges",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "bell peppers",
+      "qty": "2",
+      "group": "Vegetables",
+      "prep": "red, orange or yellow, cut into 1-inch pieces",
+      "display": "2 bell peppers, red, orange or yellow, cut into 1-inch pieces",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "nonstick spray",
+      "qty": "for the pan",
+      "prep": "for the pan",
+      "display": "for the pan nonstick spray, for the pan",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Whisk the yogurt, juice of half the lemon, 1 tbsp oil, garlic, ginger, garam masala, cumin, paprika, turmeric, 1 tsp salt and the cayenne, if using, in a large bowl. Turn the chicken in it until coated all over, cover and refrigerate at least 30 minutes and up to 24 hours."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oven to 425°F (220°C) with a rack in the middle. Line a rimmed sheet pan with foil and spray it."
+    },
+    {
+      "step": 3,
+      "text": "Cut the onion into 1-inch wedges, keeping a little root on each so the layers hold, and the peppers into 1-inch pieces. Toss them on the pan with 1 tbsp oil and ½ tsp salt."
+    },
+    {
+      "step": 4,
+      "text": "Push the vegetables to the edges. Let the excess marinade drip off each thigh, since too thick a coat steams rather than browns, and lay the thighs flat in the center about 1 inch apart; discard the leftover marinade. Roast until a thermometer in the thickest thigh reads at least 165°F (74°C), 22 to 25 minutes; thighs are most tender at 175°F (80°C)."
+    },
+    {
+      "step": 5,
+      "text": "Switch the oven to broil on high and move the pan to the upper rack, about 6 inches from the element. Broil, watching closely, until the chicken chars in spots at the edges, 2 to 3 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Rest the chicken on the pan 5 minutes, then serve with the lemon wedges."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 425°F (220°C) · Roast 22–25 min · Broil 2–3 min · Rest 5 min",
+    "done_when": "Thickest thigh at least 165°F (74°C), most tender at 175°F (80°C); charred spots at the edges",
+    "gear": "Rimmed sheet pan lined with foil + large bowl + meat thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Marinate",
+      "heat": "— (fridge)",
+      "time": "30 min to 24 hr",
+      "done_when": "Chicken fully coated"
+    },
+    {
+      "stage": "Preheat",
+      "heat": "Oven 425°F (220°C)",
+      "time": "~15 min",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Roast",
+      "heat": "Oven 425°F (220°C)",
+      "time": "22–25 min",
+      "done_when": "Thickest thigh 175°F (80°C)"
+    },
+    {
+      "stage": "Broil",
+      "heat": "Oven broil, high",
+      "time": "2–3 min",
+      "done_when": "Dark spots at the edges"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Juices settled"
+    }
+  ],
+  "tips": [
+    "Marinate the night before and the cooking day takes about 45 minutes, most of it hands-off.",
+    "Thighs are safe at 165°F (74°C) but grow more tender toward 175°F (80°C); the extra heat does not dry them the way it would breast meat.",
+    "Leftovers keep 3 to 4 days in the fridge."
+  ],
+  "variations": [
+    "Chicken breast: cut 2 lb breast into 2-inch pieces, marinate the same way and roast until 165°F (74°C), 18 to 20 minutes. Check early; breast dries out faster than thighs.",
+    "Add a head of cauliflower, cut into florets, to the vegetables. Use a second pan if the first is crowded.",
+    "Quick raita: stir ½ cup Greek yogurt with half a grated cucumber, squeezed dry, and a pinch each of salt and cumin."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "Taste of Home, HelloFresh and Experience Life",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/sheet-pan-tandoori-chicken/",
+      "https://www.hellofresh.ca/recipes/sheet-pan-tandoori-chicken-61dd9179a502a9105b79b47b",
+      "https://experiencelife.lifetime.life/recipe/tandoori-chicken-one-pan-dinner/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/sheet-pan-tandoori-chicken/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by Taste of Home, HelloFresh and Experience Life",
+  "total_text": "1 hr 15 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

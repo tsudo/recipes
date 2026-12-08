@@ -1,0 +1,189 @@
+{
+  "name": "Cheesy Sausage Biscuit Breakfast Casserole",
+  "slug": "breakfast-casserole",
+  "description": "A make-ahead breakfast bake of quartered refrigerated biscuits, browned sausage and cheese set in a whisked egg custard.",
+  "serves": 8,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 38,
+    "total_time_min": 60,
+    "active_time_min": 15,
+    "rest_time_min": 7
+  },
+  "equipment": [
+    "oven-standard",
+    "stovetop",
+    "cast-iron-skillet",
+    "baking-dish"
+  ],
+  "cuisine": "breakfast",
+  "meal_type": [
+    "breakfast",
+    "dinner"
+  ],
+  "proteins": [
+    "pork-sausage"
+  ],
+  "main_veg": [
+    "green-onions"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "refrigerated biscuits (Grands or similar)",
+      "qty": "1 can (8 ct, 16.3 oz)",
+      "prep": "8-count can, each biscuit cut into quarters",
+      "display": "1 can (8 ct, 16.3 oz) refrigerated biscuits (Grands or similar), 8-count can, each biscuit cut into quarters",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "breakfast sausage (pork or turkey)",
+      "qty": "1/2 lb",
+      "prep": "pork or turkey",
+      "display": "1/2 lb breakfast sausage (pork or turkey), pork or turkey",
+      "qty_num": 0.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "eggs",
+      "qty": "6",
+      "display": "6 eggs",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "1/3 cup",
+      "display": "1/3 cup milk",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "shredded cheese (cheddar or Colby-Jack)",
+      "qty": "1-1 1/2 cups",
+      "prep": "cheddar or Colby-Jack; about ¾ for the middle, the rest on top",
+      "display": "1-1 1/2 cups shredded cheese (cheddar or Colby-Jack), cheddar or Colby-Jack; about ¾ for the middle, the rest on top",
+      "scalable": false
+    },
+    {
+      "item": "green onions",
+      "qty": "2-3",
+      "optional": true,
+      "prep": "thinly sliced",
+      "display": "2-3 green onions, thinly sliced (optional)",
+      "scalable": false
+    },
+    {
+      "item": "salt and pepper",
+      "qty": "to taste",
+      "display": "to taste salt and pepper",
+      "scalable": false
+    },
+    {
+      "item": "butter or nonstick spray",
+      "qty": "for greasing",
+      "display": "for greasing butter or nonstick spray",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C) and grease a 9x13 baking dish."
+    },
+    {
+      "step": 2,
+      "text": "Cook the sausage in a skillet over medium heat, breaking it into crumbles, until no pink remains and it reaches 160°F (71°C), 8 to 10 minutes. Pour off the extra grease."
+    },
+    {
+      "step": 3,
+      "text": "Cut each biscuit into quarters with a knife or kitchen scissors and scatter the pieces in an even layer over the bottom of the dish."
+    },
+    {
+      "step": 4,
+      "text": "Scatter the sausage and about three-quarters of the cheese over the biscuits."
+    },
+    {
+      "step": 5,
+      "text": "In a bowl, whisk the eggs with the milk, salt and pepper, then stir in the green onions."
+    },
+    {
+      "step": 6,
+      "text": "Pour the egg mixture slowly and evenly over the layers in the dish."
+    },
+    {
+      "step": 7,
+      "text": "Sprinkle the rest of the cheese on top."
+    },
+    {
+      "step": 8,
+      "text": "Bake uncovered until the eggs are set, the center reads 160°F (71°C) and the biscuits are puffed and golden, 35 to 40 minutes. Let it stand 5 to 10 minutes before cutting."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Bake 35–40 min uncovered · Rest 5–10 min",
+    "done_when": "Eggs set, 160°F (71°C) in the center; biscuits golden and puffed",
+    "gear": "9x13 baking dish + skillet"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown sausage",
+      "heat": "Skillet, medium",
+      "time": "8–10 min",
+      "done_when": "No pink, 160°F (71°C); grease drained"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 350°F (175°C)",
+      "time": "35–40 min",
+      "done_when": "Eggs set, 160°F (71°C) in the center; biscuits golden and puffed"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5–10 min",
+      "done_when": "Cuts clean"
+    }
+  ],
+  "tips": [
+    "Assemble it the night before, cover and refrigerate; add a few minutes to the bake if it goes in cold.",
+    "The rest before cutting lets the eggs finish setting so the squares hold their shape."
+  ],
+  "variations": [
+    "Use pork or turkey breakfast sausage.",
+    "Swap the cheese for cheddar, Colby-Jack or a mix."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/breakfast-casserole/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "1 hr",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook ground meat to 160°F (71°C).",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "name": "Bolognese Stuffed Bell Peppers",
+  "slug": "bolognese-stuffed-bell-peppers",
+  "description": "Bell pepper halves filled with a beef and bacon bolognese simmered with wine, cream, Parmesan and rice, then baked until tender.",
+  "serves": 6,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 65,
+    "total_time_min": 85,
+    "active_time_min": 45,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "baking-dish",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-beef",
+    "bacon"
+  ],
+  "main_veg": [
+    "bell-pepper",
+    "carrot",
+    "celery"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "bell peppers",
+      "qty": "6",
+      "group": "Peppers",
+      "prep": "any color, halved lengthwise, seeds and ribs removed",
+      "display": "6 bell peppers, any color, halved lengthwise, seeds and ribs removed",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "group": "Filling",
+      "prep": "1 tbsp for the skillet, 1 tbsp to drizzle",
+      "display": "2 tbsp olive oil, 1 tbsp for the skillet, 1 tbsp to drizzle",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "carrot",
+      "qty": "1 small",
+      "group": "Filling",
+      "prep": "minced, about 2 tbsp",
+      "display": "1 small carrot, minced, about 2 tbsp",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "celery",
+      "qty": "½ rib",
+      "group": "Filling",
+      "prep": "minced, about 2 tbsp",
+      "display": "½ rib celery, minced, about 2 tbsp",
+      "qty_num": 0.5,
+      "qty_unit": "rib",
+      "scalable": true
+    },
+    {
+      "item": "ground beef",
+      "qty": "½ lb",
+      "group": "Filling",
+      "display": "½ lb ground beef",
+      "qty_num": 0.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "bacon",
+      "qty": "4 slices (about 4 oz)",
+      "group": "Filling",
+      "prep": "diced; or 4 oz diced pancetta",
+      "display": "4 slices (about 4 oz) bacon, diced; or 4 oz diced pancetta",
+      "qty_num": 4.0,
+      "qty_unit": "slices",
+      "scalable": true
+    },
+    {
+      "item": "marinara sauce",
+      "qty": "1½ cups",
+      "group": "Filling",
+      "display": "1½ cups marinara sauce",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "dry red wine",
+      "qty": "¼ cup",
+      "group": "Filling",
+      "prep": "or ¼ cup beef broth",
+      "display": "¼ cup dry red wine, or ¼ cup beef broth",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "red pepper flakes",
+      "qty": "½ tsp",
+      "group": "Filling",
+      "prep": "for the table",
+      "display": "½ tsp red pepper flakes, for the table",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "heavy whipping cream",
+      "qty": "⅓ cup",
+      "group": "Filling",
+      "display": "⅓ cup heavy whipping cream",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "Parmesan cheese",
+      "qty": "½ cup",
+      "group": "Filling",
+      "prep": "grated; ¼ cup for the filling, ¼ cup for the top",
+      "display": "½ cup Parmesan cheese, grated; ¼ cup for the filling, ¼ cup for the top",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "white rice",
+      "qty": "½ cup cooked",
+      "group": "Filling",
+      "prep": "from about ¼ cup uncooked, or leftover rice",
+      "display": "½ cup cooked white rice, from about ¼ cup uncooked, or leftover rice",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 375°F (190°C) with a rack in the center. Halve each pepper from stem to tip and remove the seeds and pale ribs. Mince the carrot and celery to about the size of rice grains and dice the bacon. Cook the rice now if you have none ready."
+    },
+    {
+      "step": 2,
+      "text": "Warm 1 tbsp oil in a large skillet over medium heat. Cook the carrot and celery, stirring occasionally, until soft, about 5 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Add the beef and bacon, breaking the beef apart, and cook until no pink remains and the beef reaches 160°F (71°C), with the bacon fat rendered, about 8 minutes. Spoon off the excess fat and return the pan to the heat."
+    },
+    {
+      "step": 4,
+      "text": "Pour in the marinara and wine and lower the heat to a gentle simmer. Cook 10 minutes, stirring once or twice. Keep the red pepper flakes for the table."
+    },
+    {
+      "step": 5,
+      "text": "Add the cream, ¼ cup Parmesan and the rice. Simmer until the rice absorbs most of the liquid and the filling is thick, about 5 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Arrange the pepper halves cut side up in a 9x13 baking dish and fill them, pressing the filling down lightly. Drizzle with the remaining 1 tbsp oil and top with the last ¼ cup Parmesan."
+    },
+    {
+      "step": 7,
+      "text": "Bake uncovered until the pepper edges are tender and the cheese has browned in spots, about 30 minutes. Rest 5 minutes so the filling sets, and serve with the pepper flakes."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 375°F (190°C) · Bake 30 min uncovered · Rest 5 min",
+    "done_when": "Pepper edges soft; Parmesan browned in spots",
+    "gear": "Cast-iron skillet + 9x13 baking dish"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soften carrot + celery",
+      "heat": "Skillet, medium",
+      "time": "5 min",
+      "done_when": "Soft"
+    },
+    {
+      "stage": "Brown beef + bacon",
+      "heat": "Skillet, medium",
+      "time": "~8 min",
+      "done_when": "No pink; bacon fat melted out; fat spooned off"
+    },
+    {
+      "stage": "Simmer sauce",
+      "heat": "Skillet, medium-low",
+      "time": "10 min",
+      "done_when": "Gently bubbling, slightly thickened"
+    },
+    {
+      "stage": "Simmer with cream + rice",
+      "heat": "Skillet, medium-low",
+      "time": "5 min",
+      "done_when": "Most liquid soaked up; filling thick"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 375°F (190°C)",
+      "time": "30 min",
+      "done_when": "Pepper edges soft; cheese browned in spots"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Filling set"
+    }
+  ],
+  "tips": [
+    "For softer peppers, microwave the empty halves in the covered baking dish with 2 tbsp water for 4 minutes, then pour off the water before filling.",
+    "Pancetta is Italian cured pork belly. Bacon works the same way and adds a little smoke.",
+    "Leftovers keep 3 days in the fridge. Reheat covered at 350°F (175°C) for 15 minutes, or about 2 minutes per half in the microwave.",
+    "Leftover meat sauce with small pasta shells can fill the peppers in place of the cooked filling: warm about 3 cups with the cream and ¼ cup Parmesan for 3 minutes, then fill and bake."
+  ],
+  "variations": [
+    "Leaner: use 93/7 ground turkey in place of the beef, cooked to 165°F (74°C), and skip the bacon. Add ½ tsp fennel seed with the marinara for a sausage flavor.",
+    "Lower carb: cook ½ cup riced cauliflower in the skillet for 3 minutes before the cream goes in, in place of the rice.",
+    "For a lighter filling, skip the cream and add 2 tbsp more marinara.",
+    "Use beef broth in place of the wine."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/77194/bolognese-stuffed-bell-peppers/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/bolognese-stuffed-bell-peppers/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 25 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

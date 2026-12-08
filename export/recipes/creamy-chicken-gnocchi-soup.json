@@ -1,0 +1,274 @@
+{
+  "name": "Creamy Italian Chicken & Sausage Gnocchi Soup",
+  "slug": "creamy-chicken-gnocchi-soup",
+  "description": "A creamy soup of chicken thighs, Italian sausage, potato gnocchi and spinach in a thyme-seasoned broth.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 35,
+    "total_time_min": 50
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-thighs",
+    "pork-sausage"
+  ],
+  "main_veg": [
+    "carrots",
+    "celery",
+    "spinach"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "unsalted butter",
+      "qty": "1 tbsp",
+      "display": "1 tbsp unsalted butter",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tbsp",
+      "prep": "plus a little extra for the meat",
+      "display": "1 tbsp olive oil, plus a little extra for the meat",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2–3",
+      "prep": "minced",
+      "display": "2–3 garlic cloves, minced",
+      "scalable": false
+    },
+    {
+      "item": "yellow onion",
+      "qty": "½",
+      "prep": "diced",
+      "display": "½ yellow onion, diced",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "large carrots",
+      "qty": "1–1.5",
+      "prep": "diced",
+      "display": "1–1.5 large carrots, diced",
+      "scalable": false
+    },
+    {
+      "item": "celery",
+      "qty": "2 ribs",
+      "prep": "diced",
+      "display": "2 ribs celery, diced",
+      "qty_num": 2.0,
+      "qty_unit": "ribs",
+      "scalable": true
+    },
+    {
+      "item": "boneless skinless chicken thighs",
+      "qty": "½ to ¾ lb",
+      "prep": "diced",
+      "display": "½ to ¾ lb boneless skinless chicken thighs, diced",
+      "scalable": false
+    },
+    {
+      "item": "Italian sausage",
+      "qty": "½ lb",
+      "prep": "mild or spicy, crumbled",
+      "display": "½ lb Italian sausage, mild or spicy, crumbled",
+      "qty_num": 0.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "½ cup",
+      "display": "½ cup all-purpose flour",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "low-sodium chicken broth",
+      "qty": "6 cups",
+      "display": "6 cups low-sodium chicken broth",
+      "qty_num": 6.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "dried thyme",
+      "qty": "½ tsp",
+      "prep": "or Italian seasoning",
+      "display": "½ tsp dried thyme, or Italian seasoning",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "half & half",
+      "qty": "2 cups",
+      "prep": "or a mix of heavy cream and milk",
+      "display": "2 cups half & half, or a mix of heavy cream and milk",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "1 to 1.5 tsp",
+      "prep": "adjust to taste",
+      "display": "1 to 1.5 tsp kosher salt, adjust to taste",
+      "scalable": false
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "potato gnocchi",
+      "qty": "1 lb",
+      "display": "1 lb potato gnocchi",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "fresh spinach",
+      "qty": "2 packed cups",
+      "prep": "chopped",
+      "display": "2 packed cups fresh spinach, chopped",
+      "qty_num": 2.0,
+      "qty_unit": "packed",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Melt the butter with the oil in a Dutch oven over medium-high heat. Add the sausage, breaking it up with a spoon. When it is mostly browned, add the chicken and cook until the sausage is no longer pink and reads 160°F (71°C), the chicken reaches 165°F (74°C) and most of the liquid has cooked off, about 10 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Add the onion, carrot and celery and cook, stirring now and then, until softened, 4 to 5 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Stir in the garlic and cook until fragrant, 1 minute."
+    },
+    {
+      "step": 4,
+      "text": "Sprinkle the ½ cup flour over everything and stir to coat. Cook 2 minutes to take away the raw flour taste."
+    },
+    {
+      "step": 5,
+      "text": "Pour in the broth slowly, stirring the whole time so no lumps form. Add the thyme and bring to a gentle boil."
+    },
+    {
+      "step": 6,
+      "text": "Add the gnocchi and simmer until tender and the soup has thickened slightly, 8 to 10 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Stir in the half-and-half, salt and pepper and return to a gentle simmer. Add the spinach and stir until wilted, 3 to 5 minutes."
+    },
+    {
+      "step": 8,
+      "text": "Taste, adjust the seasoning and serve hot, with crusty bread or biscuits if you like."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-high to brown · Simmer gnocchi 8–10 min · Spinach 3–5 min",
+    "done_when": "Gnocchi tender, soup slightly thickened, spinach wilted",
+    "gear": "Dutch oven"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown sausage + chicken",
+      "heat": "Dutch oven, medium-high",
+      "time": "~10 min",
+      "done_when": "Sausage 160°F (71°C), chicken 165°F (74°C); most liquid cooked off"
+    },
+    {
+      "stage": "Sauté vegetables",
+      "heat": "Dutch oven, medium-high",
+      "time": "4–5 min",
+      "done_when": "Softened"
+    },
+    {
+      "stage": "Cook garlic",
+      "heat": "Dutch oven, medium-high",
+      "time": "1 min",
+      "done_when": "Fragrant"
+    },
+    {
+      "stage": "Cook flour",
+      "heat": "Dutch oven, medium-high",
+      "time": "2 min",
+      "done_when": "Raw flour taste cooked out"
+    },
+    {
+      "stage": "Broth to a boil",
+      "heat": "Dutch oven, gentle boil",
+      "time": "~5 min",
+      "done_when": "Gentle boil, no clumps"
+    },
+    {
+      "stage": "Simmer gnocchi",
+      "heat": "Dutch oven, simmer",
+      "time": "8–10 min",
+      "done_when": "Gnocchi tender; soup thickened slightly"
+    },
+    {
+      "stage": "Dairy + spinach",
+      "heat": "Dutch oven, gentle simmer",
+      "time": "~3–5 min",
+      "done_when": "Spinach wilted"
+    }
+  ],
+  "tips": [
+    "Once the dairy is in, keep the soup at a gentle simmer; a hard boil can make it separate.",
+    "The gnocchi keep soaking up broth as the soup stands; thin leftovers with a splash of broth when reheating."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/creamy-chicken-gnocchi-soup/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "50 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "name": "Hands-Off Baked White Rice",
+  "slug": "hands-off-baked-white-rice",
+  "description": "Rinsed long-grain rice baked with boiling water in a foil-covered dish, for fluffy rice with no pot to watch.",
+  "serves": 4,
+  "cook_temp_f": 450,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "total_time_min": 45,
+    "active_time_min": 10,
+    "rest_time_min": 10
+  },
+  "equipment": [
+    "baking-dish",
+    "saucepan",
+    "oven-standard"
+  ],
+  "cuisine": "other",
+  "meal_type": [
+    "side"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "water",
+      "qty": "2 3/4 cups",
+      "prep": "boiling",
+      "display": "2 3/4 cups water, boiling",
+      "qty_num": 2.75,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "white rice",
+      "qty": "1 1/3 cups",
+      "prep": "long-grain, rinsed",
+      "display": "1 1/3 cups white rice, long-grain, rinsed",
+      "qty_num": 1.3333,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tbsp",
+      "display": "1 tbsp olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1/2 tsp",
+      "display": "1/2 tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 450°F (230°C) with a rack in the center. Bring a full kettle or saucepan of water to a boil."
+    },
+    {
+      "step": 2,
+      "text": "Rinse the rice in a fine-mesh strainer under cold running water until the water runs almost clear. This washes off loose starch that would make the rice gummy."
+    },
+    {
+      "step": 3,
+      "text": "Measure 2 3/4 cups of the boiling water into an 8-inch square baking dish and stir in the rice, oil and salt. Cover tightly with a double layer of foil."
+    },
+    {
+      "step": 4,
+      "text": "Bake until the rice is tender and the water is absorbed, about 20 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Uncover, fluff the rice with a fork, scraping up any grains stuck to the bottom, and cover again. Let stand 10 minutes, then season with salt and pepper."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 450°F (230°C) · Bake 20 min covered · Stand 10 min",
+    "done_when": "Water absorbed; grains tender",
+    "gear": "8-inch square baking dish + foil + kettle or saucepan"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil water",
+      "heat": "Kettle or saucepan, high",
+      "time": "~8 min",
+      "done_when": "Rolling boil"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 450°F (230°C)",
+      "time": "~20 min",
+      "done_when": "Water absorbed"
+    },
+    {
+      "stage": "Stand",
+      "heat": "—",
+      "time": "10 min",
+      "done_when": "Fluffy"
+    }
+  ],
+  "tips": [
+    "Measure the water after it boils; starting with cold water stretches the baking time well past 20 minutes.",
+    "Seal the foil tightly so steam cannot escape."
+  ],
+  "variations": [
+    "Saffron rice: stir a pinch of crumbled saffron threads into the boiling water.",
+    "Coconut rice: replace the boiling water with 2 cups water, 3/4 cup coconut milk and 1/8 tsp ground cardamom heated in the microwave until hot, about 2 minutes. Stir 1 tbsp minced cilantro in when fluffing.",
+    "Curried rice: stir 1 tsp curry powder into the boiling water, and 1/4 cup raisins into the rice when fluffing."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/hands-off-baked-white-rice/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [],
+  "safety": []
+}

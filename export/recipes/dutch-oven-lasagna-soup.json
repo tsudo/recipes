@@ -1,0 +1,340 @@
+{
+  "name": "Dutch Oven Lasagna Soup",
+  "slug": "dutch-oven-lasagna-soup",
+  "description": "Beef and Italian sausage simmered with tomatoes, herbs and broken lasagna noodles, served with a creamy three-cheese mixture for dipping.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "total_time_min": 55
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-beef",
+    "italian-sausage"
+  ],
+  "main_veg": [
+    "onion",
+    "tomatoes"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "ground beef",
+      "qty": "1 lb",
+      "group": "Soup",
+      "prep": "80/20",
+      "display": "1 lb ground beef, 80/20",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "Italian sausage",
+      "qty": "1 lb",
+      "group": "Soup",
+      "display": "1 lb Italian sausage",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "white onion",
+      "qty": "1",
+      "group": "Soup",
+      "prep": "diced",
+      "display": "1 white onion, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "red onion",
+      "qty": "1",
+      "group": "Soup",
+      "prep": "diced",
+      "display": "1 red onion, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "7–8",
+      "group": "Soup",
+      "prep": "minced",
+      "display": "7–8 garlic cloves, minced",
+      "scalable": false
+    },
+    {
+      "item": "crushed tomatoes",
+      "qty": "1 can (28 oz)",
+      "group": "Soup",
+      "display": "1 can (28 oz) crushed tomatoes",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "diced tomatoes",
+      "qty": "2 cans (14.5 oz each), or one 28 oz can",
+      "group": "Soup",
+      "display": "2 cans (14.5 oz each), or one 28 oz can diced tomatoes",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "Italian seasoning",
+      "qty": "3 tsp",
+      "group": "Soup",
+      "display": "3 tsp Italian seasoning",
+      "qty_num": 3.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "2 tsp",
+      "group": "Soup",
+      "display": "2 tsp dried oregano",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh basil leaves",
+      "qty": "3–4",
+      "group": "Soup",
+      "prep": "chopped",
+      "display": "3–4 fresh basil leaves, chopped",
+      "scalable": false
+    },
+    {
+      "item": "onion powder",
+      "qty": "4 tsp",
+      "group": "Soup",
+      "display": "4 tsp onion powder",
+      "qty_num": 4.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "4 tsp",
+      "group": "Soup",
+      "display": "4 tsp garlic powder",
+      "qty_num": 4.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "1½ tsp",
+      "group": "Soup",
+      "display": "1½ tsp kosher salt",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "group": "Soup",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "fennel seed",
+      "qty": "½ tsp",
+      "group": "Soup",
+      "prep": "gives the soup the taste of Italian sausage lasagna",
+      "display": "½ tsp fennel seed, gives the soup the taste of Italian sausage lasagna",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "red pepper flakes",
+      "qty": "¼ tsp",
+      "group": "Soup",
+      "display": "¼ tsp red pepper flakes",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "group": "Soup",
+      "display": "2 tbsp olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "4 cups",
+      "group": "Soup",
+      "display": "4 cups chicken broth",
+      "qty_num": 4.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "balsamic vinegar",
+      "qty": "1 tbsp",
+      "group": "Soup",
+      "display": "1 tbsp balsamic vinegar",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "lasagna noodles",
+      "qty": "8 oz (half a 16 oz box)",
+      "group": "Soup",
+      "prep": "broken into pieces",
+      "display": "8 oz (half a 16 oz box) lasagna noodles, broken into pieces",
+      "qty_num": 8.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "ricotta cheese",
+      "qty": "1 cup",
+      "group": "Cheese mixture",
+      "display": "1 cup ricotta cheese",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "mozzarella cheese",
+      "qty": "1 cup",
+      "group": "Cheese mixture",
+      "prep": "shredded",
+      "display": "1 cup mozzarella cheese, shredded",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "Parmesan cheese",
+      "qty": "¼–½ cup",
+      "group": "Cheese mixture",
+      "prep": "grated",
+      "display": "¼–½ cup Parmesan cheese, grated",
+      "scalable": false
+    },
+    {
+      "item": "heavy whipping cream",
+      "qty": "to desired consistency",
+      "group": "Cheese mixture",
+      "display": "to desired consistency heavy whipping cream",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oil in a Dutch oven over medium heat. Add the beef and sausage and cook, breaking them up, until browned with no pink left, 160°F (71°C), about 10 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Add the onions and garlic and cook until soft, about 5 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Stir in the Italian seasoning, oregano, basil, onion powder, garlic powder, salt, pepper, fennel seed and red pepper flakes."
+    },
+    {
+      "step": 4,
+      "text": "Add the crushed and diced tomatoes, broth and balsamic vinegar and stir."
+    },
+    {
+      "step": 5,
+      "text": "Bring to a boil, add the noodles, then lower the heat and simmer until the noodles are tender, about 15 minutes."
+    },
+    {
+      "step": 6,
+      "text": "While it simmers, stir the ricotta, mozzarella, Parmesan and enough cream to loosen it together in a small bowl."
+    },
+    {
+      "step": 7,
+      "text": "Ladle the soup into bowls and serve the cheese mixture alongside for spooning in or dipping."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, boil then simmer · Noodles ~15 min",
+    "done_when": "Lasagna noodles tender",
+    "gear": "Dutch oven + small bowl for the cheese mixture"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown beef + sausage",
+      "heat": "Dutch oven, medium",
+      "time": "~10 min",
+      "done_when": "Browned, no pink; 160°F (71°C)"
+    },
+    {
+      "stage": "Soften onions + garlic",
+      "heat": "Dutch oven, medium",
+      "time": "~5 min",
+      "done_when": "Softened"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, boil",
+      "time": "~8 min",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Simmer noodles",
+      "heat": "Dutch oven, simmer",
+      "time": "~15 min",
+      "done_when": "Noodles tender"
+    }
+  ],
+  "tips": [
+    "For a thicker soup, use a little less broth.",
+    "Taste before serving and add salt if it tastes flat."
+  ],
+  "variations": [
+    "Use ground turkey in place of the beef."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/dutch-oven-lasagna-soup/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "55 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

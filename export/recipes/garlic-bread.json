@@ -1,0 +1,161 @@
+{
+  "name": "Garlic Bread",
+  "slug": "garlic-bread",
+  "description": "A split Italian or French loaf spread with garlic-parsley butter and baked until the edges crisp, with an optional cheese topping.",
+  "serves": 6,
+  "cook_temp_f": 425,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 15,
+    "total_time_min": 25
+  },
+  "equipment": [
+    "oven-standard",
+    "sheet-pan"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "side"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "Italian loaf or French loaf",
+      "qty": "1 pound",
+      "prep": "halved lengthwise",
+      "display": "1 pound Italian loaf or French loaf, halved lengthwise",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "½ cup",
+      "prep": "softened",
+      "display": "½ cup butter, softened",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "garlic",
+      "qty": "4 cloves",
+      "prep": "finely minced",
+      "display": "4 cloves garlic, finely minced",
+      "qty_num": 4.0,
+      "qty_unit": "cloves",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "1 tablespoon",
+      "prep": "finely chopped",
+      "display": "1 tablespoon fresh parsley, finely chopped",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "sea salt",
+      "qty": "⅛ teaspoon",
+      "display": "⅛ teaspoon sea salt",
+      "qty_num": 0.125,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "parmesan cheese",
+      "qty": "¼ cup",
+      "optional": true,
+      "prep": "freshly grated; use this or the mozzarella",
+      "display": "¼ cup parmesan cheese, freshly grated; use this or the mozzarella (optional)",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "shredded mozzarella cheese",
+      "qty": "½ cup",
+      "optional": true,
+      "prep": "use this or the Parmesan",
+      "display": "½ cup shredded mozzarella cheese, use this or the Parmesan (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "parsley and chives",
+      "qty": "extra",
+      "optional": true,
+      "prep": "chopped, for garnish",
+      "display": "extra parsley and chives, chopped, for garnish (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 425°F (220°C) and line a large baking sheet with parchment paper. Split the loaf in half lengthwise and lay both halves cut side up on the sheet."
+    },
+    {
+      "step": 2,
+      "text": "Stir the butter, garlic, parsley and salt together in a medium bowl until evenly mixed, then spread it over the bread right to the edges."
+    },
+    {
+      "step": 3,
+      "text": "Bake until the edges turn light golden brown and the butter bubbles, 10 to 15 minutes."
+    },
+    {
+      "step": 4,
+      "text": "For a cheesy version, scatter the Parmesan or mozzarella over the bread for the last 2 minutes of baking, until melted. Garnish with parsley and chives, slice and serve warm."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 425°F (220°C) · Bake 10–15 min, cut side up",
+    "done_when": "Slightly golden brown on the edges",
+    "gear": "large baking sheet + parchment paper"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bake",
+      "heat": "Oven 425°F (220°C)",
+      "time": "10–15 min",
+      "done_when": "Slightly golden brown on the edges"
+    },
+    {
+      "stage": "Add cheese (optional)",
+      "heat": "Oven 425°F (220°C)",
+      "time": "Last 2 min",
+      "done_when": "Cheese melted"
+    }
+  ],
+  "tips": [
+    "A sturdy Italian or French loaf slices thick and soaks up the butter without going soggy.",
+    "Make the garlic butter up to 3 days ahead and refrigerate it; let it soften before spreading."
+  ],
+  "variations": [
+    "Use 1 tsp dried Italian seasoning in place of the fresh parsley.",
+    "Top with Parmesan or mozzarella for cheesy garlic bread."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/garlic-bread/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "25 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

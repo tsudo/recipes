@@ -1,0 +1,261 @@
+{
+  "name": "Korean-Style Ground Beef Bowls",
+  "slug": "korean-ground-beef-bowls",
+  "description": "Ground beef cooked in a sweet soy, sesame and ginger sauce, served over rice with steamed broccoli and green onions.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 20,
+    "total_time_min": 25,
+    "active_time_min": 15
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "saucepan",
+    "stovetop",
+    "microwave"
+  ],
+  "cuisine": "asian",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "ground-beef"
+  ],
+  "main_veg": [
+    "broccoli",
+    "green-onion"
+  ],
+  "tags": [
+    "low-carb",
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "ground beef",
+      "qty": "1 lb",
+      "prep": "90/10 or leaner",
+      "display": "1 lb ground beef, 90/10 or leaner",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "reduced-sodium soy sauce",
+      "qty": "⅓ cup",
+      "group": "Sauce",
+      "display": "⅓ cup reduced-sodium soy sauce",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "brown sugar",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "prep": "up to 2 tbsp for a sweeter sauce",
+      "display": "1 tbsp brown sugar, up to 2 tbsp for a sweeter sauce",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "toasted sesame oil",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "display": "1 tbsp toasted sesame oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "rice vinegar",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "display": "1 tbsp rice vinegar",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1 tbsp, grated",
+      "group": "Sauce",
+      "prep": "grated, from about a 1-inch piece; or ½ tsp ground ginger",
+      "display": "1 tbsp, grated fresh ginger, grated, from about a 1-inch piece; or ½ tsp ground ginger",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "prep": "minced",
+      "display": "4 garlic cloves, minced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "4",
+      "prep": "sliced, white and green parts kept separate",
+      "display": "4 green onions, sliced, white and green parts kept separate",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "white rice",
+      "qty": "1 cup dry (about 3 cups cooked)",
+      "group": "Bowls",
+      "prep": "about ¾ cup cooked per bowl",
+      "display": "1 cup dry (about 3 cups cooked) white rice, about ¾ cup cooked per bowl",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "frozen broccoli florets",
+      "qty": "2 bags (12 oz each)",
+      "group": "Bowls",
+      "prep": "steam-in-bag",
+      "display": "2 bags (12 oz each) frozen broccoli florets, steam-in-bag",
+      "qty_num": 2.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "sesame seeds",
+      "qty": "1 tsp",
+      "group": "Bowls",
+      "optional": true,
+      "prep": "for garnish",
+      "display": "1 tsp sesame seeds, for garnish (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "gochujang or red pepper flakes",
+      "qty": "to taste",
+      "group": "Bowls",
+      "optional": true,
+      "prep": "on the side, for heat",
+      "display": "to taste gochujang or red pepper flakes, on the side, for heat (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Rinse the rice in a strainer under cold water until the water runs mostly clear. Bring 2 cups water and a pinch of salt to a boil in a saucepan, stir in the rice, cover and cook on low for 18 minutes. Take it off the heat and leave it covered 5 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Whisk the soy sauce, brown sugar, sesame oil, vinegar and ginger in a small bowl until the sugar dissolves."
+    },
+    {
+      "step": 3,
+      "text": "Heat a cast-iron skillet over medium-high for 2 minutes. Add the beef, breaking it into small crumbles, and cook until no pink remains and it reaches 160°F (71°C), 6 to 8 minutes. With fattier beef, spoon the fat into a heatproof cup rather than down the drain."
+    },
+    {
+      "step": 4,
+      "text": "Stir in the garlic and the white parts of the green onions and cook until fragrant, about 1 minute."
+    },
+    {
+      "step": 5,
+      "text": "Add the sauce and simmer, stirring, until most of the liquid is absorbed and the beef looks glossy, 2 to 3 minutes. Take the skillet off the heat."
+    },
+    {
+      "step": 6,
+      "text": "Meanwhile, microwave the broccoli one bag at a time following the package, about 5 minutes each, until bright green and tender."
+    },
+    {
+      "step": 7,
+      "text": "Fill each bowl with broccoli on one side and about ¾ cup rice on the other, and spoon the beef over the top. Garnish with the green onion tops and sesame seeds and serve gochujang or red pepper flakes on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium-high · Brown beef 6–8 min · Sauce 2–3 min",
+    "done_when": "Beef no longer pink (160°F (71°C)); sauce mostly absorbed and glossy",
+    "gear": "Cast-iron skillet + saucepan for rice + microwave for broccoli"
+  },
+  "cook_stages": [
+    {
+      "stage": "Cook rice",
+      "heat": "Saucepan, boil then low, covered",
+      "time": "18 min + 5 min rest",
+      "done_when": "Water absorbed, grains tender"
+    },
+    {
+      "stage": "Brown beef",
+      "heat": "Skillet, medium-high",
+      "time": "6–8 min",
+      "done_when": "No pink; 160°F (71°C)"
+    },
+    {
+      "stage": "Garlic + onion whites",
+      "heat": "Skillet, medium-high",
+      "time": "1 min",
+      "done_when": "Fragrant"
+    },
+    {
+      "stage": "Simmer in sauce",
+      "heat": "Skillet, simmer",
+      "time": "2–3 min",
+      "done_when": "Liquid mostly absorbed, beef glossy"
+    },
+    {
+      "stage": "Steam broccoli",
+      "heat": "Microwave, high",
+      "time": "~5 min per bag",
+      "done_when": "Bright green, tender"
+    }
+  ],
+  "tips": [
+    "Store the beef, rice and broccoli separately so the broccoli stays crisp; they keep 3 to 4 days in the fridge. Refrigerate cooked rice within an hour.",
+    "Cold day-old rice is best for fried rice; fresh rice clumps.",
+    "The sauce should coat the beef, not pool. If it is still loose after 3 minutes, give it another minute."
+  ],
+  "variations": [
+    "Ground turkey: add 1 tbsp oil to the skillet first, since turkey is lean.",
+    "Lower carb: use a 12 oz bag of frozen riced cauliflower, microwaved, in place of the rice.",
+    "Spicier: stir 1 tbsp gochujang into the sauce.",
+    "Use 1 tbsp honey in place of the brown sugar.",
+    "Lettuce wraps: spoon the warm beef into romaine or butter lettuce leaves with shredded carrot and cucumber."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "Skinnytaste and University of Kentucky Cooperative Extension",
+    "source_urls": [
+      "https://www.skinnytaste.com/korean-beef-rice-bowls/",
+      "https://www.skinnytaste.com/ground-beef-bibimbap/",
+      "https://eatwell.uky.edu/sites/default/files/2023-09/korean-ground-beef-bowls.pdf"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/korean-ground-beef-bowls/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by Skinnytaste and University of Kentucky Cooperative Extension",
+  "total_text": "25 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "wheat",
+    "soybeans",
+    "sesame"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

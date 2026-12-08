@@ -1,0 +1,185 @@
+{
+  "name": "Garlic-Lemon Grilled Salmon",
+  "slug": "garlic-lemon-grilled-salmon",
+  "description": "Salmon fillets rubbed with olive oil, lemon, garlic and dried herbs, with an optional touch of honey, then grilled until they flake.",
+  "serves": 2,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "total_time_min": 25,
+    "rest_time_min": 2
+  },
+  "equipment": [
+    "grill",
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "salmon"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "summer"
+  },
+  "ingredients": [
+    {
+      "item": "salmon fillets",
+      "qty": "2 (5-6 oz each)",
+      "display": "2 (5-6 oz each) salmon fillets",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tablespoon",
+      "display": "1 tablespoon olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "lemon juice",
+      "qty": "1 tablespoon",
+      "display": "1 tablespoon lemon juice",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "prep": "minced",
+      "display": "2 garlic cloves, minced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "½ teaspoon",
+      "prep": "or 1 teaspoon fresh",
+      "display": "½ teaspoon dried oregano, or 1 teaspoon fresh",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "dried thyme",
+      "qty": "½ teaspoon",
+      "prep": "or 1 teaspoon fresh",
+      "display": "½ teaspoon dried thyme, or 1 teaspoon fresh",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon salt",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ teaspoon",
+      "display": "¼ teaspoon black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "honey",
+      "qty": "1 teaspoon",
+      "optional": true,
+      "prep": "for a light glaze",
+      "display": "1 teaspoon honey, for a light glaze (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Stir the olive oil, lemon juice, garlic, oregano, thyme, salt, pepper and honey, if using, together in a small bowl."
+    },
+    {
+      "step": 2,
+      "text": "Dry the salmon with paper towels, rub the mixture over both sides and let it stand 10 to 15 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Heat a grill or skillet to medium-high and lightly oil the grates or pan."
+    },
+    {
+      "step": 4,
+      "text": "Cook the salmon skin side down first, 4 to 5 minutes per side, until it flakes easily with a fork and the center reads 145°F (63°C)."
+    },
+    {
+      "step": 5,
+      "text": "Let it rest off the heat for 2 minutes, then serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Grill medium-high · 4–5 min per side · Rest 2 min",
+    "done_when": "Flakes easily with a fork; 145°F (63°C) internal",
+    "gear": "grill or skillet"
+  },
+  "cook_stages": [
+    {
+      "stage": "Marinate",
+      "heat": "—",
+      "time": "10–15 min",
+      "done_when": "Fillets coated; ready to cook"
+    },
+    {
+      "stage": "Preheat grill",
+      "heat": "Grill or skillet, medium-high",
+      "time": "10–15 min (grill)",
+      "done_when": "Surface hot; lightly oiled"
+    },
+    {
+      "stage": "Grill",
+      "heat": "Grill or skillet, medium-high",
+      "time": "4–5 min per side",
+      "done_when": "Flakes easily with a fork; 145°F (63°C) internal"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "2 min",
+      "done_when": "Ready to serve"
+    }
+  ],
+  "tips": [
+    "For a crisper top, finish the fillets under the broiler for 1 to 2 minutes."
+  ],
+  "variations": [
+    "Oven: bake at 400°F (205°C) for 12 to 15 minutes instead of grilling."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/garlic-lemon-grilled-salmon/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "25 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "fish"
+  ],
+  "safety": [
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

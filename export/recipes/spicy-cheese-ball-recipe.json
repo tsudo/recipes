@@ -1,0 +1,226 @@
+{
+  "name": "Spicy Cheese Ball",
+  "slug": "spicy-cheese-ball-recipe",
+  "description": "A chilled cream cheese ball studded with bacon, jalapeño and green onion, rolled in a crunchy coat of seasoned bread crumbs, bacon and cheese. Serve it with crackers.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "total_time_min": 140,
+    "active_time_min": 20,
+    "rest_time_min": 120
+  },
+  "equipment": [
+    "sheet-pan"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "snack"
+  ],
+  "main_veg": [
+    "jalapeno",
+    "green-onions"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "cream cheese",
+      "qty": "16 ounces (2 packs)",
+      "group": "Cheese ball",
+      "prep": "softened",
+      "display": "16 ounces (2 packs) cream cheese, softened",
+      "qty_num": 16.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "shredded cheese (your choice)",
+      "qty": "1/2 cup",
+      "group": "Cheese ball",
+      "prep": "any kind",
+      "display": "1/2 cup shredded cheese (your choice), any kind",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "cooked bacon or bacon bits",
+      "qty": "2 TBS",
+      "group": "Cheese ball",
+      "prep": "chopped",
+      "display": "2 TBS cooked bacon or bacon bits, chopped",
+      "qty_num": 2.0,
+      "qty_unit": "tbs",
+      "scalable": true
+    },
+    {
+      "item": "jalapenos",
+      "qty": "2 small",
+      "group": "Cheese ball",
+      "prep": "seeded and finely diced",
+      "display": "2 small jalapenos, seeded and finely diced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "green onions or chives",
+      "qty": "2 stalks",
+      "group": "Cheese ball",
+      "prep": "chopped",
+      "display": "2 stalks green onions or chives, chopped",
+      "qty_num": 2.0,
+      "qty_unit": "stalks",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1/4 tsp",
+      "group": "Cheese ball",
+      "display": "1/4 tsp cumin",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/8 tsp",
+      "group": "Cheese ball",
+      "display": "1/8 tsp black pepper",
+      "qty_num": 0.125,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1/8 tsp",
+      "group": "Cheese ball",
+      "display": "1/8 tsp salt",
+      "qty_num": 0.125,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1/4 tsp",
+      "group": "Cheese ball",
+      "display": "1/4 tsp garlic powder",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "Vigo Italian Style Seasoned Bread Crumbs",
+      "qty": "1/3 cup",
+      "group": "Coating",
+      "prep": "Italian-style seasoned bread crumbs",
+      "display": "1/3 cup Vigo Italian Style Seasoned Bread Crumbs, Italian-style seasoned bread crumbs",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "bacon bits or chopped cooked bacon (coating)",
+      "qty": "2 TBS",
+      "group": "Coating",
+      "prep": "chopped",
+      "display": "2 TBS bacon bits or chopped cooked bacon (coating), chopped",
+      "qty_num": 2.0,
+      "qty_unit": "tbs",
+      "scalable": true
+    },
+    {
+      "item": "jalapeno (coating)",
+      "qty": "1 small",
+      "group": "Coating",
+      "prep": "seeded and finely diced",
+      "display": "1 small jalapeno (coating), seeded and finely diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "shredded cheese (coating, your choice)",
+      "qty": "2 TBS",
+      "group": "Coating",
+      "prep": "any kind",
+      "display": "2 TBS shredded cheese (coating, your choice), any kind",
+      "qty_num": 2.0,
+      "qty_unit": "tbs",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Put the cream cheese, shredded cheese, bacon, jalapeños, green onions, cumin, pepper, salt and garlic powder in a medium or large bowl."
+    },
+    {
+      "step": 2,
+      "text": "Work everything together with a fork, potato masher or pastry cutter until it is evenly mixed."
+    },
+    {
+      "step": 3,
+      "text": "Scrape down the sides of the bowl with a spatula and gather the mixture in the center."
+    },
+    {
+      "step": 4,
+      "text": "Turn the mixture out onto a sheet of plastic wrap, draw the wrap up around it and press it roughly into a ball; it need not be neat. Twist the wrap tight and refrigerate until firm, at least 2 hours."
+    },
+    {
+      "step": 5,
+      "text": "For the coating, toss the bread crumbs, bacon, shredded cheese and jalapeño together on a rimmed baking sheet."
+    },
+    {
+      "step": 6,
+      "text": "Unwrap the chilled ball and press it into a smoother, rounder shape."
+    },
+    {
+      "step": 7,
+      "text": "Set the ball at one end of the sheet and roll it through the coating, pressing lightly so the crumbs stick, until it is covered all over."
+    },
+    {
+      "step": 8,
+      "text": "Serve right away with crackers or other dippers."
+    }
+  ],
+  "cook_card": {
+    "headline": "No-bake · Chill 2 hr minimum · Coat and serve",
+    "done_when": "Ball firm enough to reshape and hold the coating",
+    "gear": "mixing bowl, plastic wrap, baking sheet"
+  },
+  "cook_stages": [
+    {
+      "stage": "Chill",
+      "heat": "—",
+      "time": "2 hr minimum",
+      "done_when": "Firm enough to reshape into a ball"
+    }
+  ],
+  "tips": [
+    "Chill the wrapped ball sitting in a small bowl so it keeps a round shape instead of flattening on the bottom.",
+    "Make ahead: the wrapped, uncoated ball keeps 2 days in the fridge. Coat it just before serving so the crumbs stay crisp."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/spicy-cheese-ball-recipe/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "2 hr 20 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": []
+}

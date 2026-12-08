@@ -1,0 +1,252 @@
+{
+  "name": "Chicken Quesadillas with Red and Green Salsa",
+  "slug": "chicken-quesadillas-with-red-and-green-salsa",
+  "description": "Broiled chicken strips and pepper jack folded into whole-wheat tortillas and baked, served with a fresh tomato, jalapeño and cilantro salsa.",
+  "serves": 4,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 22,
+    "cook_time_min": 18,
+    "total_time_min": 40
+  },
+  "equipment": [
+    "sheet-pan",
+    "oven-standard"
+  ],
+  "cuisine": "mexican",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "tomatoes",
+    "red onion",
+    "jalapeño"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "tomatoes",
+      "qty": "4 medium (about 2 cups diced)",
+      "group": "Salsa",
+      "prep": "rinsed and diced",
+      "display": "4 medium (about 2 cups diced) tomatoes, rinsed and diced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "red onion",
+      "qty": "½ cup diced (about ½ onion)",
+      "group": "Salsa",
+      "prep": "diced",
+      "display": "½ cup diced (about ½ onion) red onion, diced",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "jalapeño",
+      "qty": "1 medium (about 2 tbsp minced)",
+      "group": "Salsa",
+      "prep": "seeds and white membrane removed, minced; use green bell pepper for less heat",
+      "display": "1 medium (about 2 tbsp minced) jalapeño, seeds and white membrane removed, minced; use green bell pepper for less heat",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "lime juice",
+      "qty": "2 tbsp",
+      "group": "Salsa",
+      "prep": "from about 2 juicy limes",
+      "display": "2 tbsp lime juice, from about 2 juicy limes",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh cilantro",
+      "qty": "2 tbsp chopped",
+      "group": "Salsa",
+      "prep": "or 2 tsp dried coriander",
+      "display": "2 tbsp chopped fresh cilantro, or 2 tsp dried coriander",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1 tsp",
+      "group": "Salsa",
+      "prep": "ground",
+      "display": "1 tsp cumin, ground",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken breast",
+      "qty": "12 oz",
+      "group": "Quesadillas",
+      "prep": "boneless, skinless, cut into thin strips; thawed if frozen",
+      "display": "12 oz chicken breast, boneless, skinless, cut into thin strips; thawed if frozen",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "whole-wheat tortillas",
+      "qty": "4 (10-inch)",
+      "group": "Quesadillas",
+      "display": "4 (10-inch) whole-wheat tortillas",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "¼ tsp",
+      "group": "Quesadillas",
+      "display": "¼ tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "chili sauce",
+      "qty": "½ tsp",
+      "group": "Quesadillas",
+      "prep": "a hot chili sauce such as sriracha",
+      "display": "½ tsp chili sauce, a hot chili sauce such as sriracha",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "pepper jack cheese",
+      "qty": "2 oz (about ½ cup shredded)",
+      "group": "Quesadillas",
+      "prep": "shredded",
+      "display": "2 oz (about ½ cup shredded) pepper jack cheese, shredded",
+      "qty_num": 2.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "pine nuts",
+      "qty": "1 tbsp",
+      "group": "Quesadillas",
+      "optional": true,
+      "prep": "toasted",
+      "display": "1 tbsp pine nuts, toasted (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "cooking spray",
+      "qty": "a light coat",
+      "group": "Quesadillas",
+      "display": "a light coat cooking spray",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set an oven rack so a sheet pan will sit 3 inches below the broiler (the top heating element), and heat the broiler to high."
+    },
+    {
+      "step": 2,
+      "text": "For the salsa, toss the tomatoes, onion, jalapeño, lime juice, cilantro and cumin in a medium bowl. Refrigerate at least 15 minutes, or up to 1 day ahead."
+    },
+    {
+      "step": 3,
+      "text": "Coat a sheet pan with cooking spray, spread the chicken strips on it in one layer and broil until no pink remains in the thickest strip, 165°F (74°C), 8 to 10 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Take out the chicken and set the oven to bake at 350°F (175°C). Lay the tortillas flat and top each with a quarter of the chicken, then the salt, chili sauce, cheese and pine nuts, if using."
+    },
+    {
+      "step": 5,
+      "text": "Fold each tortilla in half and move it carefully to a second sheet pan lined with parchment paper."
+    },
+    {
+      "step": 6,
+      "text": "Bake at 350°F (175°C) until the cheese melts, 5 to 10 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Serve one quesadilla per person with ½ cup salsa on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Broiler high · Chicken 8–10 min · Bake 350°F (175°C) 5–10 min",
+    "done_when": "Chicken strips 165°F (74°C), no pink in the middle; cheese melted",
+    "gear": "2 sheet pans + parchment, medium bowl for the salsa"
+  },
+  "cook_stages": [
+    {
+      "stage": "Chill salsa",
+      "heat": "—",
+      "time": "15 min or more",
+      "done_when": "Cold; flavors combined"
+    },
+    {
+      "stage": "Broil chicken strips",
+      "heat": "Broiler, high, rack 3 in",
+      "time": "8–10 min",
+      "done_when": "No pink in the thickest strip"
+    },
+    {
+      "stage": "Bake quesadillas",
+      "heat": "Oven 350°F (175°C)",
+      "time": "5–10 min",
+      "done_when": "Cheese melted"
+    }
+  ],
+  "tips": [
+    "Line the pan with parchment rather than wax paper, which can smoke at 350°F (175°C).",
+    "To toast pine nuts, shake them in a dry skillet over medium heat until fragrant and starting to brown, 2 to 3 minutes. They burn quickly.",
+    "The salsa keeps 1 day in the fridge.",
+    "Grilled corn on the cob goes well alongside."
+  ],
+  "variations": [
+    "Use a green bell pepper in place of the jalapeño for a mild salsa.",
+    "Use 2 tsp dried coriander if you have no fresh cilantro.",
+    "Cooked chicken: chop 12 oz cooked chicken, skip broiling and heat the oven straight to 350°F (175°C)."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/chicken-quesadillas-with-red-and-green-salsa/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "40 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "tree nuts",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

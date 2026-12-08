@@ -1,0 +1,269 @@
+{
+  "name": "Dutch Oven Jambalaya",
+  "slug": "dutch-oven-jambalaya",
+  "description": "A baked Creole rice dish of smoked sausage, andouille, chicken and shrimp with onion, celery and green pepper, cooked covered in the oven so the rice steams evenly.",
+  "serves": 8,
+  "cook_temp_f": 300,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 90,
+    "total_time_min": 125,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "dutch-oven",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "shrimp",
+    "smoked-sausage",
+    "andouille-sausage",
+    "chicken"
+  ],
+  "main_veg": [
+    "onion",
+    "celery",
+    "bell-pepper"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "medium shrimp",
+      "qty": "1 lb",
+      "group": "Shrimp",
+      "prep": "peeled and deveined",
+      "display": "1 lb medium shrimp, peeled and deveined",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "Creole seasoning",
+      "qty": "2 tsp",
+      "group": "Shrimp",
+      "display": "2 tsp Creole seasoning",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "smoked sausage",
+      "qty": "1 lb",
+      "prep": "sliced",
+      "display": "1 lb smoked sausage, sliced",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "andouille sausage",
+      "qty": "½ lb",
+      "prep": "chopped",
+      "display": "½ lb andouille sausage, chopped",
+      "qty_num": 0.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "sweet onions",
+      "qty": "2",
+      "prep": "diced",
+      "display": "2 sweet onions, diced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "celery",
+      "qty": "2 ribs",
+      "prep": "diced",
+      "display": "2 ribs celery, diced",
+      "qty_num": 2.0,
+      "qty_unit": "ribs",
+      "scalable": true
+    },
+    {
+      "item": "green bell pepper",
+      "qty": "1",
+      "prep": "diced",
+      "display": "1 green bell pepper, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "prep": "minced",
+      "display": "4 garlic cloves, minced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "4 cups",
+      "display": "4 cups chicken broth",
+      "qty_num": 4.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "long-grain rice",
+      "qty": "2½ cups",
+      "display": "2½ cups long-grain rice",
+      "qty_num": 2.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "browning sauce",
+      "qty": "2 tsp",
+      "prep": "for color",
+      "display": "2 tsp browning sauce, for color",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dried thyme",
+      "qty": "1 tsp",
+      "display": "1 tsp dried thyme",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cooked chicken",
+      "qty": "1 lb",
+      "prep": "chopped; cook it before you start",
+      "display": "1 lb cooked chicken, chopped; cook it before you start",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "2",
+      "group": "To serve",
+      "prep": "sliced",
+      "display": "2 green onions, sliced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 300°F (150°C)."
+    },
+    {
+      "step": 2,
+      "text": "Toss the shrimp with the Creole seasoning and keep them in the fridge until needed."
+    },
+    {
+      "step": 3,
+      "text": "Brown the smoked and andouille sausage in a Dutch oven over medium-high heat, about 8 minutes. Lift them out and set aside."
+    },
+    {
+      "step": 4,
+      "text": "Add the onions, celery and bell pepper to the pot and cook about 15 minutes, scraping up the browned bits as the vegetables soften. Stir in the garlic and cook 2 minutes more."
+    },
+    {
+      "step": 5,
+      "text": "Stir in the broth and browning sauce, then the rice, thyme and sausage. Bring to a boil."
+    },
+    {
+      "step": 6,
+      "text": "Stir in the shrimp and chicken. As soon as it boils again, take the pot off the heat."
+    },
+    {
+      "step": 7,
+      "text": "Cover and bake 1 hour without lifting the lid, until the rice is tender, the liquid is absorbed and the shrimp are opaque, 145°F (63°C)."
+    },
+    {
+      "step": 8,
+      "text": "Let it stand, still covered, 5 minutes. Uncover, stir gently and scatter the green onions over the top."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 300°F (150°C) · Bake 1 hr, lid on · Rest 5 min covered",
+    "done_when": "Rice tender and liquid absorbed; shrimp pink and opaque, 145°F (63°C)",
+    "gear": "Dutch oven with lid (stovetop, then oven)"
+  },
+  "cook_stages": [
+    {
+      "stage": "Sear sausages",
+      "heat": "Dutch oven, medium-high",
+      "time": "~8 min",
+      "done_when": "Browned"
+    },
+    {
+      "stage": "Sauté vegetables",
+      "heat": "Dutch oven, medium-high",
+      "time": "~15 min + 2 min garlic",
+      "done_when": "Browned bits scraped up"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, boil",
+      "time": "~8 min",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Return to a boil",
+      "heat": "Dutch oven, boil",
+      "time": "~3–5 min",
+      "done_when": "Boiling again; remove from heat"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 300°F (150°C)",
+      "time": "1 hr, covered",
+      "done_when": "Hour is up; lid never lifted"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min, covered",
+      "done_when": "Uncover, stir gently, garnish"
+    }
+  ],
+  "tips": [
+    "Leave the lid on through baking and resting; escaping steam leaves the rice underdone."
+  ],
+  "variations": [
+    "Change up the meats, or add a few dashes of hot sauce for more heat."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/dutch-oven-jambalaya/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "2 hr 5 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "shellfish"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook ground meat to 160°F (71°C).",
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

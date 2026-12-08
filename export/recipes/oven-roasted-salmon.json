@@ -1,0 +1,146 @@
+{
+  "name": "Oven-Roasted Salmon",
+  "slug": "oven-roasted-salmon",
+  "description": "Skin-on salmon set on a preheated baking sheet and roasted in a falling oven, for a lightly crisp outside and a moist center.",
+  "serves": 4,
+  "cook_temp_f": 275,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 15,
+    "total_time_min": 30,
+    "active_time_min": 10
+  },
+  "equipment": [
+    "sheet-pan",
+    "oven-standard",
+    "meat-thermometer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "salmon"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "salmon fillet",
+      "qty": "2 lb",
+      "prep": "skin-on, center-cut, about 1 1/2 inches thick",
+      "display": "2 lb salmon fillet, skin-on, center-cut, about 1 1/2 inches thick",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "2 tsp",
+      "display": "2 tsp vegetable oil",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "display": "1 tsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "lemon",
+      "qty": "1",
+      "prep": "cut into wedges",
+      "display": "1 lemon, cut into wedges",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set a rimmed baking sheet on the lowest rack and heat the oven to 500°F (260°C)."
+    },
+    {
+      "step": 2,
+      "text": "Cut the fillet crosswise into 4 equal pieces. Score the skin of each piece with a few shallow cuts, spaced an inch apart, through the skin but not into the flesh; this keeps the skin from curling and lets the fat render. Pat dry, rub with the oil and season with the salt and pepper."
+    },
+    {
+      "step": 3,
+      "text": "Turn the oven down to 275°F (135°C). Pull out the hot baking sheet and lay the salmon on it, skin side down."
+    },
+    {
+      "step": 4,
+      "text": "Roast until the center is just turning opaque: 125°F (52°C) in the thickest part for a moist, medium-rare center, about 10 minutes, or 145°F (63°C), the USDA recommendation, about 14 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Serve with lemon wedges. If you prefer it skinless, slide a spatula between the flesh and the skin and lift the fillet off."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 500°F (260°C) preheat, then 275°F (135°C) · Roast 10–14 min",
+    "done_when": "125°F (52°C) medium-rare, or 145°F (63°C)",
+    "gear": "Rimmed baking sheet + instant-read thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat sheet",
+      "heat": "Oven 500°F (260°C)",
+      "time": "~15 min",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Roast",
+      "heat": "Oven 275°F (135°C)",
+      "time": "10–14 min",
+      "done_when": "125°F (52°C) to 145°F (63°C)"
+    }
+  ],
+  "tips": [
+    "Buy one center-cut fillet and portion it yourself so the pieces are the same thickness and finish together.",
+    "If your knife will not cut the skin cleanly, use a serrated knife.",
+    "Leave the skin on while cooking; it protects the flesh. Remove it afterward if you like."
+  ],
+  "variations": [
+    "Fresh tomato topping: spoon a mix of diced tomato, minced shallot, olive oil, lemon juice, chopped basil and salt over the cooked fillets. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/oven-roasted-salmon/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "fish"
+  ],
+  "safety": [
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

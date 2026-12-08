@@ -1,0 +1,288 @@
+{
+  "name": "Thai-Style Chicken Curry",
+  "slug": "thai-green-curry-chicken",
+  "description": "Chicken strips and stir-fry vegetables simmered in a light coconut green curry sauce with ginger, garlic and lemongrass.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "total_time_min": 45
+  },
+  "equipment": [
+    "saucepan",
+    "stovetop",
+    "microwave"
+  ],
+  "cuisine": "thai",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "frozen stir-fry vegetables"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "prep": "or peanut oil",
+      "display": "1 tbsp vegetable oil, or peanut oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "prep": "minced, or a 1-inch piece crushed",
+      "display": "1 tbsp fresh ginger, minced, or a 1-inch piece crushed",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "1 clove (about ½ tbsp minced)",
+      "group": "Sauce",
+      "prep": "minced",
+      "display": "1 clove (about ½ tbsp minced) garlic cloves, minced",
+      "qty_num": 1.0,
+      "qty_unit": "clove",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "¼ cup",
+      "group": "Sauce",
+      "prep": "chopped",
+      "display": "¼ cup green onions, chopped",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "lemongrass",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "prep": "minced; or the zest of 1 lemon, yellow peel only",
+      "display": "1 tbsp lemongrass, minced; or the zest of 1 lemon, yellow peel only",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "Thai green curry paste",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "prep": "use more for a spicier curry",
+      "display": "1 tbsp Thai green curry paste, use more for a spicier curry",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "light coconut milk",
+      "qty": "½ cup (from a 13.66 oz can)",
+      "group": "Sauce",
+      "prep": "or regular coconut milk with the fat layer spooned off the top of the unshaken can",
+      "display": "½ cup (from a 13.66 oz can) light coconut milk, or regular coconut milk with the fat layer spooned off the top of the unshaken can",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "honey",
+      "qty": "1 tsp",
+      "group": "Sauce",
+      "display": "1 tsp honey",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "reduced-sodium soy sauce",
+      "qty": "1 tsp",
+      "group": "Sauce",
+      "prep": "lite",
+      "display": "1 tsp reduced-sodium soy sauce, lite",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "fish sauce",
+      "qty": "1 tsp",
+      "group": "Sauce",
+      "display": "1 tsp fish sauce",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cornstarch",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "display": "1 tbsp cornstarch",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "½ cup",
+      "group": "Sauce",
+      "prep": "low-sodium",
+      "display": "½ cup chicken broth, low-sodium",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "frozen vegetable stir-fry",
+      "qty": "1 bag (12 oz)",
+      "group": "Curry",
+      "display": "1 bag (12 oz) frozen vegetable stir-fry",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "chicken breast",
+      "qty": "12 oz",
+      "group": "Curry",
+      "prep": "boneless, skinless, cut into thin strips",
+      "display": "12 oz chicken breast, boneless, skinless, cut into thin strips",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Thaw the vegetables in the microwave, or set the sealed bag in a bowl of hot water for about 10 minutes. Keep them aside for step 7."
+    },
+    {
+      "step": 2,
+      "text": "For the sauce, warm the oil in a medium saucepan over medium heat. Add the ginger, garlic, green onions and lemongrass or lemon zest and cook gently until soft but not browned, 2 to 3 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Stir in the curry paste and cook, stirring, 2 to 3 minutes more."
+    },
+    {
+      "step": 4,
+      "text": "Pour in the coconut milk, honey, soy sauce and fish sauce and bring to a boil over high heat."
+    },
+    {
+      "step": 5,
+      "text": "Stir the cornstarch into the broth in a small bowl until smooth. Pour it into the pan and keep stirring until the sauce boils again and thickens without lumps."
+    },
+    {
+      "step": 6,
+      "text": "Turn the heat down so small bubbles rise slowly, add the chicken and simmer gently until no longer pink inside and 165°F (74°C) in the thickest strip, 5 to 8 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Stir in the thawed vegetables, cover and cook gently until they are hot through, 2 to 3 minutes."
+    },
+    {
+      "step": 8,
+      "text": "Serve in four portions of about 3 oz chicken and 1 cup vegetables each."
+    }
+  ],
+  "cook_card": {
+    "headline": "Saucepan, gentle simmer · Chicken 5–8 min · Vegetables 2–3 min covered",
+    "done_when": "Chicken no longer pink inside, 165°F (74°C); vegetables heated through",
+    "gear": "Medium saucepan with lid + small bowl; microwave to thaw the vegetables"
+  },
+  "cook_stages": [
+    {
+      "stage": "Thaw vegetables",
+      "heat": "Microwave (or bag in a bowl of hot water)",
+      "time": "~10 min in hot water",
+      "done_when": "Thawed"
+    },
+    {
+      "stage": "Soften aromatics",
+      "heat": "Saucepan, medium",
+      "time": "2–3 min",
+      "done_when": "Tender, not brown"
+    },
+    {
+      "stage": "Cook curry paste",
+      "heat": "Saucepan, medium",
+      "time": "2–3 min",
+      "done_when": "Paste cooked into the aromatics"
+    },
+    {
+      "stage": "Boil sauce",
+      "heat": "Saucepan, high",
+      "time": "Until boiling",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Thicken with cornstarch",
+      "heat": "Saucepan, high, stirring",
+      "time": "Until it returns to a boil",
+      "done_when": "Back at a boil and thickened"
+    },
+    {
+      "stage": "Simmer chicken",
+      "heat": "Saucepan, gentle simmer",
+      "time": "5–8 min",
+      "done_when": "No longer pink inside; 165°F (74°C)"
+    },
+    {
+      "stage": "Heat vegetables",
+      "heat": "Saucepan, gentle, lid on",
+      "time": "2–3 min",
+      "done_when": "Vegetables heated through"
+    }
+  ],
+  "tips": [
+    "Serve over rice or Asian-style noodles such as soba or udon.",
+    "Use a medium saucepan rather than a small one; the chicken and a full bag of vegetables need the room.",
+    "When zesting a lemon in place of lemongrass, take only the yellow layer; the white pith underneath is bitter.",
+    "Leftovers reheat well for lunch. Warm them gently in the microwave rather than boiling, or the vegetables go soft."
+  ],
+  "variations": [
+    "Hotter: add more green curry paste with the first tablespoon, or serve sriracha or extra paste at the table.",
+    "Heartier: use 1½ lb chicken and make half again as much sauce."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/thai-green-curry-chicken/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "fish",
+    "wheat",
+    "soybeans"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

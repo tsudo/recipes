@@ -1,0 +1,279 @@
+{
+  "name": "West African Chicken Peanut Stew",
+  "slug": "west-african-chicken-peanut-stew",
+  "description": "Chicken, sweet potato and black-eyed peas simmered in a tomato and peanut butter broth with ginger, garlic and thyme.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 45,
+    "total_time_min": 65,
+    "active_time_min": 35
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "other",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "sweet potato",
+    "black-eyed peas",
+    "tomatoes"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "chicken breast",
+      "qty": "1 lb",
+      "group": "Stew",
+      "prep": "boneless, skinless, cut into 1-inch cubes",
+      "display": "1 lb chicken breast, boneless, skinless, cut into 1-inch cubes",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "group": "Stew",
+      "display": "½ tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "group": "Stew",
+      "display": "¼ tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "3 tsp",
+      "group": "Stew",
+      "prep": "or canola; 2 tsp for the chicken, 1 tsp for the onion",
+      "display": "3 tsp vegetable oil, or canola; 2 tsp for the chicken, 1 tsp for the onion",
+      "qty_num": 3.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1 medium",
+      "group": "Stew",
+      "prep": "thinly sliced",
+      "display": "1 medium onion, thinly sliced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "6",
+      "group": "Stew",
+      "prep": "minced",
+      "display": "6 garlic cloves, minced",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger root",
+      "qty": "2 tbsp",
+      "group": "Stew",
+      "prep": "minced, from about a 3-inch piece",
+      "display": "2 tbsp fresh ginger root, minced, from about a 3-inch piece",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "black-eyed peas",
+      "qty": "2 cans (15.5 oz each)",
+      "group": "Stew",
+      "prep": "rinsed and drained",
+      "display": "2 cans (15.5 oz each) black-eyed peas, rinsed and drained",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "crushed tomatoes",
+      "qty": "1 can (28 oz)",
+      "group": "Stew",
+      "display": "1 can (28 oz) crushed tomatoes",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "sweet potato",
+      "qty": "1 large (about 1 lb)",
+      "group": "Stew",
+      "prep": "peeled and cut into 1-inch cubes",
+      "display": "1 large (about 1 lb) sweet potato, peeled and cut into 1-inch cubes",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "1 cup",
+      "group": "Stew",
+      "prep": "reduced-sodium",
+      "display": "1 cup chicken broth, reduced-sodium",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "peanut butter",
+      "qty": "¼ cup",
+      "group": "Stew",
+      "prep": "creamy",
+      "display": "¼ cup peanut butter, creamy",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "dried thyme",
+      "qty": "½ tsp",
+      "group": "Stew",
+      "prep": "or 1½ tsp fresh thyme leaves",
+      "display": "½ tsp dried thyme, or 1½ tsp fresh thyme leaves",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "¼ tsp",
+      "group": "To serve",
+      "prep": "for the table",
+      "display": "¼ tsp cayenne pepper, for the table",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "brown rice",
+      "qty": "2 pouches (8.5 oz each)",
+      "group": "To serve",
+      "optional": true,
+      "prep": "heated, to serve alongside",
+      "display": "2 pouches (8.5 oz each) brown rice, heated, to serve alongside (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "pouch",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Cube the chicken and season it with the salt and pepper. Slice the onion thinly, mince the garlic and ginger, peel and cube the sweet potato, and rinse and drain the black-eyed peas."
+    },
+    {
+      "step": 2,
+      "text": "Heat 2 tsp oil in a Dutch oven over medium and cook the chicken, stirring occasionally, until the outside is no longer pink, 4 to 6 minutes. Set it aside on a plate; it finishes cooking in the stew."
+    },
+    {
+      "step": 3,
+      "text": "Add the last 1 tsp oil and the onion to the pot and cook until soft, about 5 minutes. Add the garlic and ginger and stir constantly for 1 minute, adding a little more oil if the pot looks dry, since both scorch easily."
+    },
+    {
+      "step": 4,
+      "text": "Add the sweet potato, black-eyed peas, crushed tomatoes, thyme, broth and peanut butter, stirring until the peanut butter melts in. Bring to a boil over medium-high, about 8 minutes, then lower the heat and simmer gently, stirring every 5 minutes so the thick stew doesn't stick, until the sweet potato is fork-tender, 15 to 20 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Add the chicken and its juices and simmer until the largest piece reads 165°F (74°C), 3 to 5 minutes. Heat the rice, if using, as the package directs, and serve the stew with the cayenne on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, low simmer · 15–20 min + 3–5 min with chicken",
+    "done_when": "Sweet potato is fork-tender; chicken 165°F (74°C)",
+    "gear": "Dutch oven"
+  },
+  "cook_stages": [
+    {
+      "stage": "Cook chicken",
+      "heat": "Dutch oven, medium",
+      "time": "4–6 min",
+      "done_when": "No pink on the outside"
+    },
+    {
+      "stage": "Soften onion, ginger, garlic",
+      "heat": "Dutch oven, medium",
+      "time": "~5 min + 1 min",
+      "done_when": "Onion soft; fragrant"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, medium-high",
+      "time": "~8 min",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Dutch oven, low",
+      "time": "15–20 min",
+      "done_when": "Sweet potato fork-tender"
+    },
+    {
+      "stage": "Finish chicken",
+      "heat": "Dutch oven, low",
+      "time": "3–5 min",
+      "done_when": "165°F (74°C); white through"
+    }
+  ],
+  "tips": [
+    "Contains peanuts; check with guests before serving.",
+    "The stew thickens in the fridge; loosen it with a splash of broth when reheating. It freezes up to 3 months.",
+    "Natural peanut butter works; stir its oil back in first."
+  ],
+  "variations": [
+    "Stir in 4 oz baby spinach or chopped collard greens with the chicken.",
+    "Lower carb: skip the rice or serve over cauliflower rice.",
+    "Top with chopped roasted peanuts for crunch."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/west-african-chicken-stew/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/west-african-chicken-peanut-stew/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "1 hr 5 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "peanuts"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "name": "Air-Fried Crescent-Wrapped Cookies",
+  "slug": "air-fried-crescent-wrapped-cookies",
+  "description": "Chocolate sandwich cookies wrapped in crescent roll dough and air-fried until golden, then dusted with powdered sugar.",
+  "yield": "8 cookies",
+  "cook_temp_f": 320,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 6,
+    "total_time_min": 18,
+    "rest_time_min": 2
+  },
+  "equipment": [
+    "air-fryer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dessert",
+    "snack"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "Oreo cookies (or any sandwich cookie)",
+      "qty": "8",
+      "prep": "any chocolate sandwich cookie works",
+      "display": "8 Oreo cookies (or any sandwich cookie), any chocolate sandwich cookie works",
+      "qty_num": 8.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "Pillsbury Crescent Rolls or crescent dough sheet",
+      "qty": "1 tube (8 oz, 8 ct)",
+      "prep": "or a crescent dough sheet",
+      "display": "1 tube (8 oz, 8 ct) Pillsbury Crescent Rolls or crescent dough sheet, or a crescent dough sheet",
+      "qty_num": 1.0,
+      "qty_unit": "tube",
+      "scalable": true
+    },
+    {
+      "item": "powdered sugar",
+      "qty": "for dusting",
+      "optional": true,
+      "prep": "for dusting",
+      "display": "for dusting powdered sugar, for dusting (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Unroll the crescent dough on a clean counter. If it is perforated, pinch the seams closed into one sheet. Cut it into 8 equal squares."
+    },
+    {
+      "step": 2,
+      "text": "Set a cookie in the middle of each square and fold the corners up over it until it is sealed inside, without stretching the dough thin."
+    },
+    {
+      "step": 3,
+      "text": "Preheat the air fryer to 320°F (160°C), 2 to 3 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Arrange the wrapped cookies in the basket in one layer with space between them and air-fry at 320°F (160°C) until golden brown, 5 to 6 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Let them cool 2 minutes, dust with powdered sugar if you like and serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Air fryer 320°F (160°C) · 5–6 min · Cool 2 min",
+    "done_when": "Golden brown",
+    "gear": "air fryer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat",
+      "heat": "Air fryer 320°F (160°C)",
+      "time": "2–3 min",
+      "done_when": "Preheated"
+    },
+    {
+      "stage": "Air fry",
+      "heat": "Air fryer 320°F (160°C)",
+      "time": "5–6 min",
+      "done_when": "Golden brown"
+    },
+    {
+      "stage": "Cool",
+      "heat": "—",
+      "time": "2 min",
+      "done_when": "Ready to dust and serve"
+    }
+  ],
+  "tips": [
+    "Flaky-layer or butter-flavored crescent dough works well.",
+    "Best eaten warm."
+  ],
+  "variations": [
+    "Serve with whipped cream or a drizzle of chocolate sauce."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/air-fried-crescent-wrapped-cookies/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "18 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "wheat"
+  ],
+  "safety": []
+}

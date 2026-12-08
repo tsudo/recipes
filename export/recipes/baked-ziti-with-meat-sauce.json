@@ -1,0 +1,299 @@
+{
+  "name": "Baked Ziti with Meat Sauce",
+  "slug": "baked-ziti-with-meat-sauce",
+  "description": "Ziti baked in a 9x13 dish with a turkey and tomato meat sauce, ricotta, mozzarella and Parmesan.",
+  "serves": 8,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 55,
+    "total_time_min": 75,
+    "rest_time_min": 10
+  },
+  "equipment": [
+    "dutch-oven",
+    "stockpot",
+    "baking-dish",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-turkey",
+    "ground-beef"
+  ],
+  "main_veg": [
+    "tomatoes",
+    "onion"
+  ],
+  "tags": [
+    "freezer-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "ziti",
+      "qty": "1 box (16 oz)",
+      "group": "Pasta",
+      "prep": "or penne",
+      "display": "1 box (16 oz) ziti, or penne",
+      "qty_num": 1.0,
+      "qty_unit": "box",
+      "scalable": false
+    },
+    {
+      "item": "kosher salt",
+      "qty": "1 tbsp for the pasta water, plus 1 tsp",
+      "display": "1 tbsp for the pasta water, plus 1 tsp kosher salt",
+      "scalable": false
+    },
+    {
+      "item": "ground turkey",
+      "qty": "1 lb",
+      "group": "Sauce",
+      "prep": "93/7; or 90/10 ground beef",
+      "display": "1 lb ground turkey, 93/7; or 90/10 ground beef",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "display": "1 tbsp olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "white onion",
+      "qty": "1/2",
+      "group": "Sauce",
+      "prep": "finely diced",
+      "display": "1/2 white onion, finely diced",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "3",
+      "group": "Sauce",
+      "prep": "minced",
+      "display": "3 garlic cloves, minced",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "crushed tomatoes",
+      "qty": "1 can (28 oz)",
+      "group": "Sauce",
+      "display": "1 can (28 oz) crushed tomatoes",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "tomato sauce",
+      "qty": "1 can (15 oz)",
+      "group": "Sauce",
+      "display": "1 can (15 oz) tomato sauce",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "Italian seasoning",
+      "qty": "2 tsp",
+      "group": "Sauce",
+      "display": "2 tsp Italian seasoning",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dried basil",
+      "qty": "1/2 tsp",
+      "group": "Sauce",
+      "display": "1/2 tsp dried basil",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "group": "Sauce",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "part-skim ricotta cheese",
+      "qty": "1 container (15 oz)",
+      "group": "Cheese",
+      "display": "1 container (15 oz) part-skim ricotta cheese",
+      "qty_num": 1.0,
+      "qty_unit": "container",
+      "scalable": false
+    },
+    {
+      "item": "Parmesan cheese",
+      "qty": "1/2 cup",
+      "group": "Cheese",
+      "prep": "grated; ¼ cup for the ricotta, ¼ cup for the top",
+      "display": "1/2 cup Parmesan cheese, grated; ¼ cup for the ricotta, ¼ cup for the top",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "part-skim mozzarella cheese",
+      "qty": "1 bag (8 oz)",
+      "group": "Cheese",
+      "prep": "shredded, about 2 cups",
+      "display": "1 bag (8 oz) part-skim mozzarella cheese, shredded, about 2 cups",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 375°F (190°C). Fill a stockpot about two-thirds with water, add 1 tbsp salt, cover and bring to a boil over high heat, about 15 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Finely dice the half onion and mince the garlic."
+    },
+    {
+      "step": 3,
+      "text": "Heat the oil in a Dutch oven over medium-high heat. Cook the turkey and onion, breaking the meat into small crumbles, until no pink remains and it reads 165°F (74°C), about 8 minutes; beef needs 160°F (71°C). With beef, spoon the fat off into a heatproof cup."
+    },
+    {
+      "step": 4,
+      "text": "Stir in the garlic for 30 seconds, then add the crushed tomatoes, tomato sauce, Italian seasoning, basil, ½ tsp salt and the pepper. Lower the heat and let it bubble gently for 10 minutes, stirring now and then."
+    },
+    {
+      "step": 5,
+      "text": "Once the water boils, add the ziti and cook it 2 minutes short of the package's al dente time, about 8 to 9 minutes. The center should still be firm, since it finishes in the oven."
+    },
+    {
+      "step": 6,
+      "text": "Stir the ricotta, ¼ cup Parmesan and the remaining ½ tsp salt together in a mixing bowl."
+    },
+    {
+      "step": 7,
+      "text": "Drain the ziti and return it to the empty stockpot off the heat. Fold in the ricotta mixture and half the meat sauce: turn the pasta over gently with a large spoon, lifting from the bottom, so the ricotta spreads without breaking the pasta. Spread half of it in a 9x13-inch baking dish, cover with half the mozzarella and add the remaining pasta. Top with the rest of the sauce, the rest of the mozzarella and the last ¼ cup Parmesan."
+    },
+    {
+      "step": 8,
+      "text": "Tent the dish with foil, laying it loosely so it sits above the cheese and crimping the edges to the rim. Bake at 375°F (190°C) for 20 minutes."
+    },
+    {
+      "step": 9,
+      "text": "Uncover and bake until the sauce bubbles at the edges and the cheese has golden spots, about 15 minutes."
+    },
+    {
+      "step": 10,
+      "text": "Rest the ziti on a trivet for 10 minutes so it holds together when cut, then serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 375°F (190°C) · Bake 20 min covered + 15 min uncovered · Rest 10 min",
+    "done_when": "Sauce bubbling at the edges; cheese melted with golden spots",
+    "gear": "Stockpot + Dutch oven + 9x13 baking dish + foil"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil pasta water",
+      "heat": "Stockpot, high",
+      "time": "~15 min",
+      "done_when": "Rolling boil"
+    },
+    {
+      "stage": "Brown turkey + onion",
+      "heat": "Dutch oven, medium-high",
+      "time": "~8 min",
+      "done_when": "No pink; 165°F (74°C), or 160°F (71°C) for beef"
+    },
+    {
+      "stage": "Simmer sauce",
+      "heat": "Dutch oven, low",
+      "time": "10 min",
+      "done_when": "Slightly thickened"
+    },
+    {
+      "stage": "Boil ziti",
+      "heat": "Stockpot, high",
+      "time": "8–9 min",
+      "done_when": "2 min short of al dente; firm center"
+    },
+    {
+      "stage": "Bake covered",
+      "heat": "Oven 375°F (190°C)",
+      "time": "20 min",
+      "done_when": "Hot through"
+    },
+    {
+      "stage": "Bake uncovered",
+      "heat": "Oven 375°F (190°C)",
+      "time": "15 min",
+      "done_when": "Bubbling edges; golden spots on cheese"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "10 min",
+      "done_when": "Holds together when cut"
+    }
+  ],
+  "tips": [
+    "Make ahead: assemble through step 7, cover and refrigerate up to 1 day. Bake covered 30 minutes straight from the fridge, then uncovered 15.",
+    "Keeps in the freezer as long as 3 months; move it to the refrigerator the night before you bake it.",
+    "Reheat squares covered at 350°F (175°C) for about 20 minutes, or a single portion in the microwave about 2 minutes. Single portions freeze well for lunches.",
+    "Spray the underside of the foil with nonstick spray so the cheese doesn't stick."
+  ],
+  "variations": [
+    "Beef: use 1 lb 90/10 ground beef in place of the turkey and drain the fat after browning.",
+    "Shortcut sauce: replace the crushed tomatoes, tomato sauce and seasonings with 2 jars (24 oz each) of pasta sauce. Many jarred sauces have added sugar, so check the label.",
+    "More vegetables: wilt 5 oz baby spinach into the hot sauce at the end of step 4, or cook a diced zucchini with the onion.",
+    "Meatless: leave out the meat and simmer the sauce on its own."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "The Kitchn, Budget Bytes and The Clean Eating Couple",
+    "source_urls": [
+      "https://www.thekitchn.com/how-to-make-an-all-star-baked-ziti-231963",
+      "https://www.budgetbytes.com/classic-baked-ziti/",
+      "https://thecleaneatingcouple.com/healthy-baked-ziti/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/baked-ziti-with-meat-sauce/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by The Kitchn, Budget Bytes and The Clean Eating Couple",
+  "total_text": "1 hr 15 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

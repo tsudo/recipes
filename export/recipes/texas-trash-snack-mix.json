@@ -1,0 +1,269 @@
+{
+  "name": "Texas Trash Snack Mix",
+  "slug": "texas-trash-snack-mix",
+  "description": "A party snack mix of cereal squares, pretzels, chips and peanuts baked low in seasoned butter, split into a mild pan and a spicy Creole pan.",
+  "serves": 24,
+  "cook_temp_f": 250,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 60,
+    "total_time_min": 85,
+    "active_time_min": 20,
+    "rest_time_min": 15
+  },
+  "equipment": [
+    "oven-standard",
+    "sheet-pan",
+    "microwave"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "snack"
+  ],
+  "tags": [
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "Corn Chex cereal",
+      "qty": "3 cups",
+      "group": "Snack mix",
+      "prep": "corn cereal squares",
+      "display": "3 cups Corn Chex cereal, corn cereal squares",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "Rice Chex cereal",
+      "qty": "3 cups",
+      "group": "Snack mix",
+      "prep": "rice cereal squares",
+      "display": "3 cups Rice Chex cereal, rice cereal squares",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "Bugles corn snacks",
+      "qty": "1 1/2 cups",
+      "group": "Snack mix",
+      "prep": "corn snack cones",
+      "display": "1 1/2 cups Bugles corn snacks, corn snack cones",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "garlic bagel chips",
+      "qty": "1 1/2 cups",
+      "group": "Snack mix",
+      "prep": "broken into bite-size pieces",
+      "display": "1 1/2 cups garlic bagel chips, broken into bite-size pieces",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "rye chips",
+      "qty": "1 1/2 cups",
+      "group": "Snack mix",
+      "display": "1 1/2 cups rye chips",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "mini pretzels",
+      "qty": "1 1/2 cups",
+      "group": "Snack mix",
+      "display": "1 1/2 cups mini pretzels",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "dry roasted peanuts",
+      "qty": "1 cup",
+      "group": "Snack mix",
+      "prep": "or mixed nuts",
+      "display": "1 cup dry roasted peanuts, or mixed nuts",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "3/4 cup",
+      "group": "Seasoned butter",
+      "prep": "1½ sticks",
+      "display": "3/4 cup butter, 1½ sticks",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "worcestershire sauce",
+      "qty": "3 tbsp",
+      "group": "Seasoned butter",
+      "display": "3 tbsp worcestershire sauce",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "seasoned salt",
+      "qty": "2 tsp",
+      "group": "Seasoned butter",
+      "display": "2 tsp seasoned salt",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1 1/2 tsp",
+      "group": "Seasoned butter",
+      "display": "1 1/2 tsp garlic powder",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "onion powder",
+      "qty": "1 tsp",
+      "group": "Seasoned butter",
+      "display": "1 tsp onion powder",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "creole seasoning",
+      "qty": "2 tsp",
+      "group": "Spicy pan",
+      "display": "2 tsp creole seasoning",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "hot sauce",
+      "qty": "2 tsp",
+      "group": "Spicy pan",
+      "prep": "Louisiana-style",
+      "display": "2 tsp hot sauce, Louisiana-style",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "1/4 tsp",
+      "group": "Spicy pan",
+      "optional": true,
+      "display": "1/4 tsp cayenne pepper (optional)",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 250°F (120°C), about 10 minutes, and set out two rimmed sheet pans."
+    },
+    {
+      "step": 2,
+      "text": "Combine both cereals, the corn snacks, bagel chips, rye chips, pretzels and peanuts in your biggest bowl, then divide the mix between the two pans."
+    },
+    {
+      "step": 3,
+      "text": "Melt the butter in a microwave-safe bowl, about 1 minute, and stir in the Worcestershire, seasoned salt, garlic powder and onion powder. Drizzle half over one pan and turn everything with a large spoon until coated; this is the mild batch."
+    },
+    {
+      "step": 4,
+      "text": "Add the Creole seasoning, hot sauce and cayenne, if using, to the remaining butter, then drizzle it over the second pan and stir to coat. This is the spicy batch."
+    },
+    {
+      "step": 5,
+      "text": "Bake both pans 1 hour, stirring every 15 minutes so the bottom layer doesn't scorch and swapping the pans between racks each time."
+    },
+    {
+      "step": 6,
+      "text": "Cool on the pans until crisp, about 15 minutes. Pack each batch in its own airtight container and label the spicy one."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 250°F (120°C) · Bake 1 hr, stir every 15 min · Cool 15 min",
+    "done_when": "Dry and toasted, no wet butter spots; crisp once cool",
+    "gear": "2 rimmed sheet pans + largest mixing bowl + microwave-safe bowl"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat",
+      "heat": "Oven 250°F (120°C)",
+      "time": "~10 min",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Melt butter",
+      "heat": "Microwave",
+      "time": "~1 min",
+      "done_when": "Melted"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 250°F (120°C)",
+      "time": "1 hr, stir every 15 min",
+      "done_when": "Dry and toasted, no wet butter spots"
+    },
+    {
+      "stage": "Cool",
+      "heat": "—",
+      "time": "15 min",
+      "done_when": "Crisp"
+    }
+  ],
+  "tips": [
+    "A low oven dries the seasoned butter into the mix; higher heat browns the outside and leaves it chewy.",
+    "Make it up to 2 weeks ahead and keep it airtight at room temperature, or freeze it up to 2 months.",
+    "The mild pan is the classic party mix; the Creole seasoning, hot sauce and cayenne make the spicy one."
+  ],
+  "variations": [
+    "All spicy: stir 1 tbsp Creole seasoning, 1 tbsp hot sauce and ½ tsp cayenne into all the butter and season both pans alike.",
+    "Use 2 cups wheat cereal squares in place of 2 cups of either cereal. Cheese crackers or toasted oat rings can replace the corn snacks.",
+    "Gluten-free: use only the corn and rice cereals and gluten-free pretzels, and leave out the bagel chips, rye chips and corn snacks."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "The Anthony Kitchen, Spicy Southern Kitchen, Land O'Lakes and kitchenfunwithmy3sons.com",
+    "source_urls": [
+      "https://www.theanthonykitchen.com/wprm_print/texas-trash-spicy-chex-mix",
+      "https://spicysouthernkitchen.com/wprm_print/texas-trash-snack-mix-recipe",
+      "https://kitchenfunwithmy3sons.com/texas-trash-recipe/",
+      "https://www.landolakes.com/recipe/9853/the-original-chex-party-mix/"
+    ],
+    "created": "2026-11-17",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/texas-trash-snack-mix/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by The Anthony Kitchen, Spicy Southern Kitchen, Land O'Lakes and kitchenfunwithmy3sons.com",
+  "total_text": "1 hr 25 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "fish",
+    "peanuts"
+  ],
+  "safety": []
+}

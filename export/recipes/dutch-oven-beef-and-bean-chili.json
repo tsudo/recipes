@@ -1,0 +1,365 @@
+{
+  "name": "Dutch Oven Beef and Bean Chili",
+  "slug": "dutch-oven-beef-and-bean-chili",
+  "description": "Ground beef chili with pinto and black beans, tomatoes and green chiles, simmered in a Dutch oven and thickened with cornmeal.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 85,
+    "total_time_min": 100,
+    "active_time_min": 30
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "ground-beef"
+  ],
+  "main_veg": [
+    "onion",
+    "tomatoes"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "guest-friendly",
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "ground beef",
+      "qty": "2 lb",
+      "group": "Chili",
+      "prep": "88/12",
+      "display": "2 lb ground beef, 88/12",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "white onion",
+      "qty": "1",
+      "group": "Chili",
+      "prep": "large, chopped small (about ¼ inch)",
+      "display": "1 white onion, large, chopped small (about ¼ inch)",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "group": "Chili",
+      "prep": "minced",
+      "display": "4 garlic cloves, minced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "tomato paste",
+      "qty": "1 can (6 oz)",
+      "group": "Chili",
+      "prep": "2 tbsp used",
+      "display": "1 can (6 oz) tomato paste, 2 tbsp used",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "chili powder",
+      "qty": "2½ tbsp",
+      "group": "Chili",
+      "prep": "American-style blend",
+      "display": "2½ tbsp chili powder, American-style blend",
+      "qty_num": 2.5,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1 tbsp",
+      "group": "Chili",
+      "prep": "ground",
+      "display": "1 tbsp cumin, ground",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "2 tsp",
+      "group": "Chili",
+      "display": "2 tsp paprika",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "1 tsp",
+      "group": "Chili",
+      "display": "1 tsp dried oregano",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1½ tsp",
+      "group": "Chili",
+      "display": "1½ tsp salt",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "group": "Chili",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "worcestershire sauce",
+      "qty": "1 tbsp",
+      "group": "Chili",
+      "display": "1 tbsp worcestershire sauce",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "diced tomatoes",
+      "qty": "2 cans (14.5 oz each)",
+      "group": "Chili",
+      "prep": "with their juice",
+      "display": "2 cans (14.5 oz each) diced tomatoes, with their juice",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "Rotel",
+      "qty": "1 can (10 oz)",
+      "group": "Chili",
+      "prep": "diced tomatoes with green chiles, original, with juice",
+      "display": "1 can (10 oz) Rotel, diced tomatoes with green chiles, original, with juice",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "tomato sauce",
+      "qty": "1 can (15 oz)",
+      "group": "Chili",
+      "display": "1 can (15 oz) tomato sauce",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "pinto beans",
+      "qty": "1 can (15.5 oz)",
+      "group": "Chili",
+      "prep": "drained and rinsed",
+      "display": "1 can (15.5 oz) pinto beans, drained and rinsed",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "black beans",
+      "qty": "1 can (15 oz)",
+      "group": "Chili",
+      "prep": "drained and rinsed",
+      "display": "1 can (15 oz) black beans, drained and rinsed",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "beef broth",
+      "qty": "1 cup",
+      "group": "Chili",
+      "display": "1 cup beef broth",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "cornmeal",
+      "qty": "2 tbsp",
+      "group": "Chili",
+      "prep": "plain, to thicken",
+      "display": "2 tbsp cornmeal, plain, to thicken",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "shredded cheese",
+      "qty": "1 cup",
+      "group": "To serve",
+      "display": "1 cup shredded cheese",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sour cream",
+      "qty": "½ cup",
+      "group": "To serve",
+      "display": "½ cup sour cream",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "jalapeño",
+      "qty": "1",
+      "group": "To serve",
+      "prep": "sliced",
+      "display": "1 jalapeño, sliced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "⅛ tsp",
+      "group": "To serve",
+      "prep": "for anyone who wants heat",
+      "display": "⅛ tsp cayenne pepper, for anyone who wants heat",
+      "qty_num": 0.125,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Chop the onion into ¼-inch pieces so it melts into the chili, and mince the garlic. Drain and rinse the beans. Measure the chili powder, cumin, paprika, oregano, salt and pepper into a small bowl."
+    },
+    {
+      "step": 2,
+      "text": "Heat the Dutch oven over medium-high for 2 to 3 minutes. Add the beef in large pieces and leave it 3 to 4 minutes to brown underneath, then break it up and cook until no pink remains, 160°F (71°C), 8 to 10 minutes in all. Spoon off all but about 1 tbsp of fat into a heatproof cup."
+    },
+    {
+      "step": 3,
+      "text": "Lower the heat to medium, add the onion and cook, stirring, until soft and translucent at the edges, about 5 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Add the garlic, 2 tbsp tomato paste and the spices and stir until fragrant and the paste darkens slightly, 1 to 2 minutes. Cooking the spices in fat before the liquid goes in deepens their flavor."
+    },
+    {
+      "step": 5,
+      "text": "Add the Worcestershire, diced tomatoes, tomatoes with green chiles, tomato sauce, beans and broth, scraping up the browned bits from the bottom. Bring to a steady simmer over medium-high, about 8 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Lower the heat, set the lid ajar and simmer 45 minutes, stirring every 10 to 15 minutes. If it sticks, lower the heat and add ¼ cup broth."
+    },
+    {
+      "step": 7,
+      "text": "Stir in the cornmeal and simmer uncovered until the chili mounds on a spoon, about 12 minutes."
+    },
+    {
+      "step": 8,
+      "text": "Season to taste with salt and serve with cheese, sour cream, jalapeño and cayenne at the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-high then low simmer · Brown 8–10 min · Simmer 45 min + 12 min to thicken",
+    "done_when": "Mounds on a spoon instead of running off",
+    "gear": "Dutch oven + wooden spoon + colander for the beans"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown beef",
+      "heat": "Dutch oven, medium-high",
+      "time": "8–10 min",
+      "done_when": "No pink; brown bits on the pot"
+    },
+    {
+      "stage": "Soften onion",
+      "heat": "Dutch oven, medium",
+      "time": "5 min",
+      "done_when": "Soft, see-through at the edges"
+    },
+    {
+      "stage": "Bloom spices",
+      "heat": "Dutch oven, medium",
+      "time": "1–2 min",
+      "done_when": "Smells strong; paste darkens"
+    },
+    {
+      "stage": "Bring to a simmer",
+      "heat": "Dutch oven, medium-high",
+      "time": "~8 min",
+      "done_when": "Small, steady bubbles"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Dutch oven, low, lid cracked",
+      "time": "45 min",
+      "done_when": "Flavors blended; stir every 10–15 min"
+    },
+    {
+      "stage": "Thicken",
+      "heat": "Dutch oven, low, uncovered",
+      "time": "12 min",
+      "done_when": "Mounds on a spoon"
+    }
+  ],
+  "tips": [
+    "Thaw frozen ground beef in its sealed bag in cold water, changing the water every 30 minutes, about an hour per pound; or a day in the fridge. Never warm water or the counter.",
+    "Cool leftovers in shallow containers and refrigerate within 2 hours; they keep 3 to 4 days, or freeze in 2-cup containers up to 3 months and thaw overnight in the fridge.",
+    "Cornmeal stirred in at the end thickens the chili and adds a little corn flavor; masa harina works the same way."
+  ],
+  "variations": [
+    "Hotter: use 3 tbsp chili powder, two cans of tomatoes with green chiles in place of one can of diced tomatoes, and ¼ tsp cayenne in the pot.",
+    "Slow cooker: do steps 2 to 4 in the Dutch oven, move everything except the cornmeal to the cooker and cook on low 6 hours. Stir in the cornmeal for the last 30 minutes on high.",
+    "Ground turkey: add 1 tbsp olive oil before browning.",
+    "Lower carb: use one can of beans with extra beef or a chopped bell pepper."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "Britney Breaks Bread, From A Chef's Kitchen and For the Love of Cooking",
+    "source_urls": [
+      "https://britneybreaksbread.com/wprm_print/dutch-oven-chili",
+      "https://www.fromachefskitchen.com/wprm_print/dutch-oven-chili",
+      "https://fortheloveofcooking.net/wprm_print/beef-chili-with-kidney-beans"
+    ],
+    "created": "2026-10-19",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/dutch-oven-beef-and-bean-chili/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by Britney Breaks Bread, From A Chef's Kitchen and For the Love of Cooking",
+  "total_text": "1 hr 40 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "fish"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

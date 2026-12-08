@@ -1,0 +1,329 @@
+{
+  "name": "Mediterranean Sheet-Pan Chicken Thighs with Vegetables",
+  "slug": "mediterranean-sheet-pan-chicken-thighs",
+  "description": "Boneless chicken thighs in a lemon, garlic and oregano marinade, roasted on two sheet pans with zucchini, bell peppers and red onion, served with a cucumber yogurt sauce.",
+  "serves": 4,
+  "cook_temp_f": 425,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "total_time_min": 50,
+    "active_time_min": 25,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "sheet-pan",
+    "oven-standard",
+    "meat-thermometer"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "chicken-thighs"
+  ],
+  "main_veg": [
+    "zucchini",
+    "bell-pepper",
+    "red-onion"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "boneless skinless chicken thighs",
+      "qty": "2 lb (about 8 thighs)",
+      "group": "Chicken",
+      "prep": "boneless, skinless",
+      "display": "2 lb (about 8 thighs) boneless skinless chicken thighs, boneless, skinless",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "4 tbsp",
+      "group": "Chicken",
+      "prep": "3 tbsp for the marinade, 1 tbsp for the vegetables",
+      "display": "4 tbsp olive oil, 3 tbsp for the marinade, 1 tbsp for the vegetables",
+      "qty_num": 4.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "lemon",
+      "qty": "2",
+      "group": "Chicken",
+      "prep": "juice of 1 (about 3 tbsp) for the marinade; 1 tbsp juice from the second for the yogurt sauce, the rest cut into wedges",
+      "display": "2 lemon, juice of 1 (about 3 tbsp) for the marinade; 1 tbsp juice from the second for the yogurt sauce, the rest cut into wedges",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "5",
+      "group": "Chicken",
+      "prep": "minced; 4 for the marinade, 1 for the yogurt sauce",
+      "display": "5 garlic cloves, minced; 4 for the marinade, 1 for the yogurt sauce",
+      "qty_num": 5.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "2 tsp",
+      "group": "Chicken",
+      "display": "2 tsp dried oregano",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "1 tsp",
+      "group": "Chicken",
+      "display": "1 tsp paprika",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "2 tsp",
+      "group": "Chicken",
+      "prep": "1 tsp for the marinade, ½ tsp for the vegetables, a pinch each for the sauce and vinaigrette",
+      "display": "2 tsp kosher salt, 1 tsp for the marinade, ½ tsp for the vegetables, a pinch each for the sauce and vinaigrette",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "group": "Chicken",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "zucchini",
+      "qty": "2 medium",
+      "group": "Vegetables",
+      "prep": "cut into ½-inch half-moons",
+      "display": "2 medium zucchini, cut into ½-inch half-moons",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "bell peppers",
+      "qty": "2",
+      "group": "Vegetables",
+      "prep": "red and yellow, cut into 1-inch pieces",
+      "display": "2 bell peppers, red and yellow, cut into 1-inch pieces",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "red onion",
+      "qty": "1",
+      "group": "Vegetables",
+      "prep": "cut into 1-inch wedges",
+      "display": "1 red onion, cut into 1-inch wedges",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "plain Greek yogurt",
+      "qty": "1 cup",
+      "group": "Yogurt sauce",
+      "prep": "plain",
+      "display": "1 cup plain Greek yogurt, plain",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "cucumber",
+      "qty": "1",
+      "group": "Yogurt sauce",
+      "prep": "half grated for the sauce, half for serving",
+      "display": "1 cucumber, half grated for the sauce, half for serving",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "red wine vinegar",
+      "qty": "2 tbsp",
+      "group": "Vinaigrette",
+      "display": "2 tbsp red wine vinegar",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "¼ cup",
+      "group": "Vinaigrette",
+      "display": "¼ cup olive oil",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "dijon mustard",
+      "qty": "½ tsp",
+      "group": "Vinaigrette",
+      "prep": "helps the vinaigrette emulsify",
+      "display": "½ tsp dijon mustard, helps the vinaigrette emulsify",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "1 tsp",
+      "group": "Vinaigrette",
+      "display": "1 tsp dried oregano",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "kalamata olives",
+      "qty": "½ cup",
+      "group": "To serve",
+      "display": "½ cup kalamata olives",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "feta cheese",
+      "qty": "4 oz",
+      "group": "To serve",
+      "prep": "crumbled",
+      "display": "4 oz feta cheese, crumbled",
+      "qty_num": 4.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "nonstick spray",
+      "qty": "for the pans",
+      "prep": "for the pans",
+      "display": "for the pans nonstick spray, for the pans",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Arrange oven racks in the upper and lower thirds and heat the oven to 425°F (220°C). Line two rimmed sheet pans with foil and spray the foil."
+    },
+    {
+      "step": 2,
+      "text": "Whisk 3 tbsp oil, the juice of 1 lemon, 4 cloves of garlic, 2 tsp oregano, the paprika, 1 tsp salt and the pepper in a large bowl. Turn the chicken in it to coat and let it sit while you prepare the vegetables, about 15 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Cut the zucchini into ½-inch half-moons, the peppers into 1-inch pieces and the onion into 1-inch wedges, keeping a little root on each wedge so it holds together. Split them between the pans and toss each pan with ½ tbsp oil and ¼ tsp salt."
+    },
+    {
+      "step": 4,
+      "text": "Set 4 thighs on each pan among the vegetables with about an inch between pieces, so they brown rather than steam. Roast 20 to 25 minutes, switching the pans between racks after 12 minutes, until the vegetables are browned at the edges and the thickest thigh reads at least 165°F (74°C); 175°F (80°C) makes thigh meat more tender."
+    },
+    {
+      "step": 5,
+      "text": "Meanwhile, grate half the cucumber on the coarse side of a grater and squeeze the shreds dry in a paper towel. Stir them into the yogurt with 1 clove of garlic, 1 tbsp juice from the second lemon and a pinch of salt, and refrigerate."
+    },
+    {
+      "step": 6,
+      "text": "Shake the ¼ cup oil, vinegar, Dijon, 1 tsp oregano and a pinch each of salt and pepper in a jar until creamy and blended. Refrigerate."
+    },
+    {
+      "step": 7,
+      "text": "Rest the chicken on the pans 5 minutes, then serve with the vegetables, yogurt sauce, lemon wedges and olives on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 425°F (220°C) · Roast 20–25 min, swap pans at 12 · Rest 5 min",
+    "done_when": "Thickest thigh at least 165°F (74°C), 175°F (80°C) for tender meat; vegetables browned at the edges",
+    "gear": "Two rimmed sheet pans + large bowl + box grater + jar"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat",
+      "heat": "Oven 425°F (220°C)",
+      "time": "~15 min",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Marinate",
+      "heat": "— (counter)",
+      "time": "~15 min",
+      "done_when": "Chicken coated"
+    },
+    {
+      "stage": "Roast",
+      "heat": "Oven 425°F (220°C)",
+      "time": "20–25 min",
+      "done_when": "Thickest thigh at least 165°F (74°C), best at 175°F (80°C); vegetables browned at the edges"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Juices settled"
+    }
+  ],
+  "tips": [
+    "Chicken and vegetables keep 3 to 4 days in the fridge, the yogurt sauce 3 days and the vinaigrette about a week; shake it again before using.",
+    "Thighs are safe at 165°F (74°C) but get more tender toward 175°F (80°C), as their connective tissue softens.",
+    "Two pans give the vegetables room to brown; crowded onto one pan they steam.",
+    "The vinaigrette turns leftovers into grain bowls: sliced chicken, roasted vegetables, cucumber, olives and feta over rice or quinoa."
+  ],
+  "variations": [
+    "Add 1 cup cherry tomatoes to the pans for the last 10 minutes.",
+    "Bone-in, skin-on thighs: roast skin side up 35 to 40 minutes, to 175°F (80°C).",
+    "Scatter the olives and feta over the pans for the last 5 minutes."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "The Mediterranean Dish, Fannetastic Food and A Cedar Spoon",
+    "source_urls": [
+      "https://www.themediterraneandish.com/wprm_print/69568",
+      "https://www.fannetasticfood.com/sheet-pan-mediterranean-chicken-thighs-recipe/",
+      "https://www.acedarspoon.com/wprm_print/mediterranean-sheet-pan-chicken"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/mediterranean-sheet-pan-chicken-thighs/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by The Mediterranean Dish, Fannetastic Food and A Cedar Spoon",
+  "total_text": "50 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

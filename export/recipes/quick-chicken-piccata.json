@@ -1,0 +1,247 @@
+{
+  "name": "Quick Chicken Piccata",
+  "slug": "quick-chicken-piccata",
+  "description": "Thin chicken cutlets dredged in flour and pan-fried, then served in a lemon, butter and caper pan sauce.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 12,
+    "cook_time_min": 28,
+    "total_time_min": 40,
+    "active_time_min": 40
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop",
+    "meat-thermometer",
+    "tongs"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "chicken breast",
+      "qty": "4",
+      "group": "Chicken",
+      "prep": "boneless, skinless halves, about 2 lb",
+      "display": "4 chicken breast, boneless, skinless halves, about 2 lb",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "1 pinch",
+      "group": "Chicken",
+      "optional": true,
+      "display": "1 pinch cayenne pepper (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "pinch",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "to taste",
+      "group": "Chicken",
+      "display": "to taste salt",
+      "scalable": false
+    },
+    {
+      "item": "black pepper",
+      "qty": "to taste",
+      "group": "Chicken",
+      "display": "to taste black pepper",
+      "scalable": false
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "½ cup",
+      "group": "Chicken",
+      "prep": "for dredging; most is shaken off",
+      "display": "½ cup all-purpose flour, for dredging; most is shaken off",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "group": "Chicken",
+      "prep": "plus 1 tbsp if cooking in two batches",
+      "display": "2 tbsp olive oil, plus 1 tbsp if cooking in two batches",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "capers",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "prep": "drained",
+      "display": "1 tbsp capers, drained",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "dry white wine",
+      "qty": "½ cup",
+      "group": "Sauce",
+      "prep": "or chicken broth",
+      "display": "½ cup dry white wine, or chicken broth",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "lemons",
+      "qty": "2",
+      "group": "Sauce",
+      "prep": "juiced, for ¼ cup",
+      "display": "2 lemons, juiced, for ¼ cup",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "¼ cup",
+      "group": "Sauce",
+      "display": "¼ cup water",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "3 tbsp",
+      "group": "Sauce",
+      "prep": "unsalted, cold, cut into ¼-inch slices",
+      "display": "3 tbsp butter, unsalted, cold, cut into ¼-inch slices",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "parsley flakes",
+      "qty": "2 tsp",
+      "group": "Sauce",
+      "prep": "or 2 tbsp chopped fresh parsley",
+      "display": "2 tsp parsley flakes, or 2 tbsp chopped fresh parsley",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Squeeze the lemons for ¼ cup juice. Slice the cold butter ¼ inch thick and keep it chilled. Lay the breasts between sheets of plastic wrap and pound them to an even ½ inch with a rolling pin or heavy pan; halve very large breasts horizontally first to save pounding."
+    },
+    {
+      "step": 2,
+      "text": "Season the chicken on both sides with salt and pepper, and cayenne if you like. Press each piece into the flour on a plate to coat both sides lightly (this is dredging) and shake off the excess."
+    },
+    {
+      "step": 3,
+      "text": "Heat the oil in a large cast-iron skillet over medium-high until it shimmers, about 2 minutes. Add the chicken without crowding and lower the heat to medium. Cook until golden and a thermometer in the thickest piece reads 165°F (74°C), about 5 minutes per side, then move to a plate. Add 1 tbsp more oil for a second batch."
+    },
+    {
+      "step": 4,
+      "text": "With the skillet still on medium, add the capers to the remaining oil and press them gently with a spoon until warm and releasing brine, about 30 seconds."
+    },
+    {
+      "step": 5,
+      "text": "Pour in the wine and scrape the browned bits off the bottom with a wooden spoon; this is deglazing, and the bits flavor the sauce. Boil until reduced by about half, about 2 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Add the lemon juice, water and cold butter and stir constantly until the butter melts into a glossy sauce that coats a spoon, about 2 minutes. Lower the heat and stir in the parsley."
+    },
+    {
+      "step": 7,
+      "text": "Return the chicken to the skillet and turn it in the sauce until warmed through, 1 to 2 minutes. Serve with the sauce spooned over."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium · Chicken 5 min per side · Pan sauce ~5 min",
+    "done_when": "Chicken reads 165°F (74°C); sauce glossy and coats a spoon",
+    "gear": "Large cast-iron skillet + meat thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Cook chicken",
+      "heat": "Skillet, medium-high then medium",
+      "time": "~5 min per side, per batch",
+      "done_when": "Golden; 165°F (74°C) in the thickest piece"
+    },
+    {
+      "stage": "Warm capers",
+      "heat": "Skillet, medium",
+      "time": "~30 sec",
+      "done_when": "Warm; releasing brine"
+    },
+    {
+      "stage": "Reduce wine",
+      "heat": "Skillet, medium",
+      "time": "~2 min",
+      "done_when": "Reduced by about half"
+    },
+    {
+      "stage": "Finish sauce",
+      "heat": "Skillet, medium then low",
+      "time": "~2 min",
+      "done_when": "Glossy; coats a spoon"
+    },
+    {
+      "stage": "Warm chicken in sauce",
+      "heat": "Skillet, low",
+      "time": "1–2 min",
+      "done_when": "Hot through"
+    }
+  ],
+  "tips": [
+    "Pounding to an even thickness is what makes this fast: a ½-inch cutlet cooks in about 10 minutes, while a whole breast takes twice as long and dries at the edges.",
+    "Add the butter cold and keep stirring; butter added hot and all at once separates and turns greasy.",
+    "Serve with spaghetti tossed in a spoonful of the sauce, about ½ cup dry pasta per person.",
+    "Best the day it is made; leftover cutlets slice well over a salad."
+  ],
+  "variations": [
+    "Without wine: use ½ cup chicken broth plus 1 extra tsp lemon juice.",
+    "Thin-sliced chicken cutlets skip the pounding and bring the total time down to about 30 minutes.",
+    "Lighter: use 2 tbsp butter; the sauce is a little thinner."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/220751/quick-chicken-piccata/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/quick-chicken-piccata/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "40 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

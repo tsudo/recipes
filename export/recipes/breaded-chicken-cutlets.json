@@ -1,0 +1,147 @@
+{
+  "name": "Breaded Chicken Cutlets",
+  "slug": "breaded-chicken-cutlets",
+  "description": "Chicken breast cutlets coated in seasoned flour, egg and breadcrumbs and cooked crisp in an air fryer.",
+  "serves": 4,
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "total_time_min": 28,
+    "rest_time_min": 3
+  },
+  "equipment": [
+    "air-fryer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "chicken breasts",
+      "qty": "2 large",
+      "prep": "cut into 4 cutlets",
+      "display": "2 large chicken breasts, cut into 4 cutlets",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "flour",
+      "qty": "¼ cup",
+      "display": "¼ cup flour",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "seasonings",
+      "qty": "1 tsp garlic powder, 1 tsp paprika, ½ tsp salt, ½ tsp black pepper",
+      "prep": "mixed into the flour",
+      "display": "1 tsp garlic powder, 1 tsp paprika, ½ tsp salt, ½ tsp black pepper seasonings, mixed into the flour",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "eggs",
+      "qty": "2",
+      "prep": "beaten",
+      "display": "2 eggs, beaten",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "breadcrumbs",
+      "qty": "1 cup",
+      "display": "1 cup breadcrumbs",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "olive oil spray",
+      "qty": "for spraying",
+      "display": "for spraying olive oil spray",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the air fryer to 400°F (205°C). Slice the chicken breasts horizontally into 4 cutlets and pound them to an even thickness with a meat mallet or rolling pin."
+    },
+    {
+      "step": 2,
+      "text": "Set out three shallow bowls: the flour mixed with the seasonings, the beaten eggs and the breadcrumbs."
+    },
+    {
+      "step": 3,
+      "text": "Coat each cutlet in the seasoned flour on both sides, dip it in the egg, then press it into the breadcrumbs until both sides are evenly covered."
+    },
+    {
+      "step": 4,
+      "text": "Spray the basket with oil, lay the cutlets in a single layer and spray the tops. Air fry 5 minutes, turn, spray again and cook until golden and 165°F (74°C) in the thickest part, 4 to 5 minutes more."
+    },
+    {
+      "step": 5,
+      "text": "Move the cutlets to a clean plate, rest 2 to 3 minutes and serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Air fryer 400°F (205°C) · 5 min, flip, then 4–5 min · Rest 2–3 min",
+    "done_when": "165°F (74°C) internal",
+    "gear": "air fryer + three breading bowls + meat mallet or rolling pin"
+  },
+  "cook_stages": [
+    {
+      "stage": "Air fry side 1",
+      "heat": "Air fryer 400°F (205°C)",
+      "time": "5 min",
+      "done_when": "Ready to flip and spray"
+    },
+    {
+      "stage": "Air fry side 2",
+      "heat": "Air fryer 400°F (205°C)",
+      "time": "4–5 min",
+      "done_when": "165°F (74°C) internal"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "2–3 min",
+      "done_when": "Rested; serve"
+    }
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/breaded-chicken-cutlets/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "28 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

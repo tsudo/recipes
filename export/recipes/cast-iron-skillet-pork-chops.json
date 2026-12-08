@@ -1,0 +1,163 @@
+{
+  "name": "Cast Iron Skillet Pork Chops",
+  "slug": "cast-iron-skillet-pork-chops",
+  "description": "Pork chops seared in a hot cast-iron skillet and basted with butter, garlic and fresh herbs.",
+  "serves": 2,
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 10,
+    "total_time_min": 20,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop",
+    "oven-standard"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "pork-chops"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "pork chops",
+      "qty": "2",
+      "prep": "bone-in or boneless, ¾ to 1 inch thick",
+      "display": "2 pork chops, bone-in or boneless, ¾ to 1 inch thick",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tablespoon",
+      "display": "1 tablespoon olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1 tablespoon",
+      "display": "1 tablespoon butter",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "prep": "smashed",
+      "display": "2 garlic cloves, smashed",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh rosemary or thyme",
+      "qty": "2 sprigs",
+      "optional": true,
+      "display": "2 sprigs fresh rosemary or thyme (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "sprigs",
+      "scalable": true
+    },
+    {
+      "item": "salt and pepper",
+      "qty": "to taste",
+      "display": "to taste salt and pepper",
+      "scalable": false
+    },
+    {
+      "item": "paprika or garlic powder",
+      "qty": "½ teaspoon",
+      "optional": true,
+      "prep": "for extra flavor",
+      "display": "½ teaspoon paprika or garlic powder, for extra flavor (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Pat the chops dry with paper towels and season both sides well with salt, pepper and the paprika or garlic powder, if using."
+    },
+    {
+      "step": 2,
+      "text": "Heat a cast-iron skillet over medium-high until very hot but not smoking, 3 to 5 minutes. Add the oil and swirl to coat the bottom."
+    },
+    {
+      "step": 3,
+      "text": "Lay in the chops and leave them untouched until a brown crust forms, 3 to 4 minutes. Turn them, add the butter, garlic and herbs, and keep spooning the melted butter over the chops for 3 to 4 minutes more, until the thickest part reads 145°F (63°C)."
+    },
+    {
+      "step": 4,
+      "text": "Take the chops off the heat and let them rest 5 minutes before serving."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium-high · 3–4 min per side, butter-baste after the flip · Rest 5 min",
+    "done_when": "145°F (63°C) internal",
+    "gear": "cast iron skillet (+ 400°F (205°C) oven for thick chops)"
+  },
+  "cook_stages": [
+    {
+      "stage": "Heat skillet",
+      "heat": "Skillet, medium-high",
+      "time": "3–5 min",
+      "done_when": "Very hot but not smoking"
+    },
+    {
+      "stage": "Sear side 1",
+      "heat": "Skillet, medium-high",
+      "time": "3–4 min, don't move",
+      "done_when": "Crust formed; flip"
+    },
+    {
+      "stage": "Sear side 2 + butter baste",
+      "heat": "Skillet, medium-high",
+      "time": "3–4 min",
+      "done_when": "145°F (63°C) internal"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Juices retained"
+    }
+  ],
+  "tips": [
+    "For chops thicker than 1 inch, sear both sides, then finish in a 400°F (205°C) oven for 5 to 8 minutes, until the center reads 145°F (63°C).",
+    "The rest lets the juices settle back into the meat."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/cast-iron-skillet-pork-chops/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "20 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

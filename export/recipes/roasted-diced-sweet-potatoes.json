@@ -1,0 +1,163 @@
+{
+  "name": "Roasted Diced Sweet Potatoes",
+  "slug": "roasted-diced-sweet-potatoes",
+  "description": "Half-inch cubes of sweet potato tossed with olive oil, smoked paprika and garlic powder and roasted until crisp at the edges.",
+  "serves": 4,
+  "cook_temp_f": 425,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "total_time_min": 40,
+    "rest_time_min": 2
+  },
+  "equipment": [
+    "oven-standard",
+    "sheet-pan"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "sweet-potatoes"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "sweet potatoes",
+      "qty": "2 large",
+      "prep": "peeled and cut into ½-inch cubes",
+      "display": "2 large sweet potatoes, peeled and cut into ½-inch cubes",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tablespoons",
+      "display": "2 tablespoons olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon salt",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "smoked paprika",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon smoked paprika",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon garlic powder",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "cinnamon",
+      "qty": "½ teaspoon",
+      "optional": true,
+      "prep": "for a hint of sweetness",
+      "display": "½ teaspoon cinnamon, for a hint of sweetness (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "¼ teaspoon",
+      "optional": true,
+      "prep": "for a little heat",
+      "display": "¼ teaspoon cayenne pepper, for a little heat (optional)",
+      "qty_num": 0.25,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 425°F (220°C). Line a rimmed baking sheet with parchment or grease it lightly."
+    },
+    {
+      "step": 2,
+      "text": "Toss the sweet potato cubes in a large bowl with the oil, salt, pepper, smoked paprika, garlic powder and the cinnamon or cayenne, if using."
+    },
+    {
+      "step": 3,
+      "text": "Spread them on the pan in a single layer, leaving room between the pieces."
+    },
+    {
+      "step": 4,
+      "text": "Roast, turning them once halfway, until golden and crisp at the edges and tender inside, 25 to 30 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Let them cool on the pan for 2 minutes, then serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 425°F (220°C) · Roast 25–30 min, flip halfway · Cool 2 min",
+    "done_when": "Golden brown and crispy on the edges",
+    "gear": "baking sheet + parchment paper"
+  },
+  "cook_stages": [
+    {
+      "stage": "Roast",
+      "heat": "Oven 425°F (220°C)",
+      "time": "25–30 min, flip halfway",
+      "done_when": "Golden brown and crispy on the edges"
+    },
+    {
+      "stage": "Cool",
+      "heat": "—",
+      "time": "A couple of minutes",
+      "done_when": "Ready to serve"
+    }
+  ],
+  "tips": [
+    "For crisper edges, broil 1 to 2 minutes at the end, watching closely.",
+    "Crowded cubes steam rather than brown; use two pans for a double batch."
+  ],
+  "variations": [
+    "Use melted butter or coconut oil in place of the olive oil."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/roasted-diced-sweet-potatoes/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "40 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [],
+  "safety": []
+}

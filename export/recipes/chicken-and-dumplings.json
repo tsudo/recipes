@@ -1,0 +1,382 @@
+{
+  "name": "Chicken and Dumplings",
+  "slug": "chicken-and-dumplings",
+  "description": "Bone-in chicken browned and simmered in a cider-scented vegetable broth, shredded back into the pot and topped with steamed drop dumplings.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 95,
+    "total_time_min": 115,
+    "active_time_min": 50
+  },
+  "equipment": [
+    "dutch-oven",
+    "sheet-pan",
+    "stovetop",
+    "tongs",
+    "meat-thermometer"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-bone-in"
+  ],
+  "main_veg": [
+    "carrots",
+    "celery"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "bone-in chicken pieces",
+      "qty": "3 lb",
+      "group": "Soup",
+      "prep": "one whole chicken cut in 8 pieces, or bone-in thighs and drumsticks",
+      "display": "3 lb bone-in chicken pieces, one whole chicken cut in 8 pieces, or bone-in thighs and drumsticks",
+      "qty_num": 3.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "½ cup",
+      "group": "Soup",
+      "prep": "for coating the chicken",
+      "display": "½ cup all-purpose flour, for coating the chicken",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "group": "Soup",
+      "display": "½ tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "group": "Soup",
+      "prep": "freshly ground",
+      "display": "½ tsp black pepper, freshly ground",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "2 tbsp",
+      "group": "Soup",
+      "prep": "or canola",
+      "display": "2 tbsp vegetable oil, or canola",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1 large",
+      "group": "Soup",
+      "prep": "chopped",
+      "display": "1 large onion, chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "2 medium",
+      "group": "Soup",
+      "prep": "chopped",
+      "display": "2 medium carrots, chopped",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "celery",
+      "qty": "2 ribs",
+      "group": "Soup",
+      "prep": "chopped",
+      "display": "2 ribs celery, chopped",
+      "qty_num": 2.0,
+      "qty_unit": "ribs",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "3",
+      "group": "Soup",
+      "prep": "minced",
+      "display": "3 garlic cloves, minced",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "¼ cup",
+      "group": "Soup",
+      "prep": "for thickening",
+      "display": "¼ cup all-purpose flour, for thickening",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "6 cups",
+      "group": "Soup",
+      "prep": "or stock",
+      "display": "6 cups chicken broth, or stock",
+      "qty_num": 6.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "apple cider",
+      "qty": "½ cup",
+      "group": "Soup",
+      "prep": "or apple juice, or dry white wine",
+      "display": "½ cup apple cider, or apple juice, or dry white wine",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "2 tsp",
+      "group": "Soup",
+      "display": "2 tsp sugar",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "bay leaf",
+      "qty": "2",
+      "group": "Soup",
+      "display": "2 bay leaf",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "whole black peppercorns",
+      "qty": "5",
+      "group": "Soup",
+      "prep": "or a pinch of ground pepper",
+      "display": "5 whole black peppercorns, or a pinch of ground pepper",
+      "qty_num": 5.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "1⅓ cups",
+      "group": "Dumplings",
+      "display": "1⅓ cups all-purpose flour",
+      "qty_num": 1.3333,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "baking powder",
+      "qty": "2 tsp",
+      "group": "Dumplings",
+      "display": "2 tsp baking powder",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "¾ tsp",
+      "group": "Dumplings",
+      "display": "¾ tsp salt",
+      "qty_num": 0.75,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "⅔ cup",
+      "group": "Dumplings",
+      "prep": "2% or whole",
+      "display": "⅔ cup milk, 2% or whole",
+      "qty_num": 0.6667,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1 tbsp",
+      "group": "Dumplings",
+      "prep": "melted",
+      "display": "1 tbsp butter, melted",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "heavy whipping cream",
+      "qty": "½ cup",
+      "group": "To finish",
+      "display": "½ cup heavy whipping cream",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "2 tsp",
+      "group": "To finish",
+      "prep": "minced; or 1 tsp dried parsley flakes",
+      "display": "2 tsp fresh parsley, minced; or 1 tsp dried parsley flakes",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh thyme",
+      "qty": "2 tsp",
+      "group": "To finish",
+      "prep": "minced; or ¾ tsp dried thyme",
+      "display": "2 tsp fresh thyme, minced; or ¾ tsp dried thyme",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Chop the onion, carrots and celery and mince the garlic. Mix ½ cup flour with ½ tsp salt and ½ tsp pepper in a shallow dish. Dry the chicken, coat each piece in the seasoned flour and tap off the excess."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oil in a Dutch oven over medium-high until it shimmers. Brown the chicken in two batches, turning with tongs, until golden on all sides, about 4 minutes per side; it stays raw inside for now. Set it on a plate."
+    },
+    {
+      "step": 3,
+      "text": "Lower the heat to medium. Cook the onion, carrots and celery in the drippings, scraping up the browned bits, until the onion softens, 6 to 8 minutes. Stir in the garlic for 1 minute."
+    },
+    {
+      "step": 4,
+      "text": "Scatter ¼ cup flour over the vegetables and stir until no dry flour is visible, about 1 minute. Add the broth a cup at a time, stirring smooth after each addition so no lumps form."
+    },
+    {
+      "step": 5,
+      "text": "Add the cider, sugar, bay leaves and peppercorns, then the chicken and its juices. Over medium-high, bring to a boil, about 8 minutes. Lower the heat, cover and simmer gently until a thermometer in the thickest piece reads 165°F (74°C) or its juices run clear, 20 to 25 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Meanwhile, make the dumplings. Whisk 1⅓ cups flour, the baking powder and ¾ tsp salt in a bowl. Combine the milk and melted butter, pour it into the dry mix and stir with a fork just until no dry flour remains; the dough should be soft and a little sticky, and more stirring toughens it. Drop rounded tablespoons onto a parchment-lined sheet pan and let them sit until needed, which gives the baking powder a head start and lightens them."
+    },
+    {
+      "step": 7,
+      "text": "Move the chicken to a board and let it cool about 5 minutes. Remove the bay leaves and skim the yellow fat from the surface with a ladle. Discard the skin and bones, shred the meat into 1-inch pieces with two forks and return it to the pot."
+    },
+    {
+      "step": 8,
+      "text": "Cover and bring the soup back to a simmer over high heat, about 5 minutes."
+    },
+    {
+      "step": 9,
+      "text": "Add the dumplings 4 or 5 at a time, pausing a few seconds between rounds so each set firms and they don't stick together. Lower the heat, cover and cook 15 to 18 minutes without lifting the lid; the steam cooks them. A toothpick in the middle of a dumpling comes out clean when they're done."
+    },
+    {
+      "step": 10,
+      "text": "Stir in the cream gently so the dumplings stay whole. Top with the parsley and thyme and season with salt and pepper to taste."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, low · Dumplings covered 15–18 min · Don't lift the lid",
+    "done_when": "A toothpick in the center of a dumpling comes out clean",
+    "gear": "6 qt or larger Dutch oven with lid + sheet pan with parchment"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown chicken",
+      "heat": "Dutch oven, medium-high",
+      "time": "~4 min per side",
+      "done_when": "Golden all over"
+    },
+    {
+      "stage": "Cook vegetables",
+      "heat": "Dutch oven, medium",
+      "time": "6–8 min + 1 min",
+      "done_when": "Onion soft"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, medium-high",
+      "time": "~8 min",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Simmer chicken",
+      "heat": "Dutch oven, low, lid on",
+      "time": "20–25 min",
+      "done_when": "165°F (74°C) in the thickest piece"
+    },
+    {
+      "stage": "Return to a simmer",
+      "heat": "Dutch oven, high, lid on",
+      "time": "~5 min",
+      "done_when": "Simmering"
+    },
+    {
+      "stage": "Steam dumplings",
+      "heat": "Dutch oven, low, lid on",
+      "time": "15–18 min",
+      "done_when": "Toothpick comes out clean"
+    }
+  ],
+  "tips": [
+    "Leave the drippings in the pot after browning; they flavor the vegetables and the broth.",
+    "Bone-in thighs and drumsticks, 3 lb, work in place of a whole cut-up chicken.",
+    "The dumplings absorb broth overnight; add about ½ cup broth when reheating leftovers."
+  ],
+  "variations": [
+    "Lighter: use 2 lb boneless, skinless thighs browned without the flour coating, and whole milk in place of the cream.",
+    "Use dry white wine in place of the cider.",
+    "Pot pie from leftovers: spoon them into a baking dish, top with refrigerated biscuits and bake at 400°F (205°C) until the biscuits are browned, about 15 minutes."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/the-best-chicken-dumplings/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/chicken-and-dumplings/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "1 hr 55 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

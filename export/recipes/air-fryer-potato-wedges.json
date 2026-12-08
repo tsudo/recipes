@@ -1,0 +1,190 @@
+{
+  "name": "Air Fryer Potato Wedges",
+  "slug": "air-fryer-potato-wedges",
+  "description": "Skin-on russet wedges tossed in oil, garlic, paprika and onion powder and air fried until golden and crisp.",
+  "serves": 4,
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "total_time_min": 40
+  },
+  "equipment": [
+    "air-fryer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side",
+    "snack"
+  ],
+  "main_veg": [
+    "potatoes"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "russet potatoes",
+      "qty": "2 large",
+      "prep": "scrubbed, skins on",
+      "display": "2 large russet potatoes, scrubbed, skins on",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tablespoons",
+      "display": "2 tablespoons olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1 teaspoon",
+      "group": "Seasoning",
+      "display": "1 teaspoon garlic powder",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "smoked paprika",
+      "qty": "1 teaspoon",
+      "group": "Seasoning",
+      "prep": "or regular paprika",
+      "display": "1 teaspoon smoked paprika, or regular paprika",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "onion powder",
+      "qty": "½ teaspoon",
+      "group": "Seasoning",
+      "display": "½ teaspoon onion powder",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ teaspoon",
+      "group": "Seasoning",
+      "display": "½ teaspoon salt",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ teaspoon",
+      "group": "Seasoning",
+      "display": "¼ teaspoon black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "grated parmesan or ranch seasoning",
+      "qty": "1 tablespoon",
+      "optional": true,
+      "prep": "to finish",
+      "display": "1 tablespoon grated parmesan or ranch seasoning, to finish (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Scrub the potatoes well, leaving the skins on."
+    },
+    {
+      "step": 2,
+      "text": "Halve each potato lengthwise and cut each half into 4 to 6 wedges, depending on size."
+    },
+    {
+      "step": 3,
+      "text": "Optional: soak the wedges in cold water 15 to 30 minutes to rinse off surface starch, which helps them crisp."
+    },
+    {
+      "step": 4,
+      "text": "Drain the wedges and pat them very dry with paper towels."
+    },
+    {
+      "step": 5,
+      "text": "Toss the wedges in a bowl with the oil, garlic powder, paprika, onion powder, salt and pepper until evenly coated."
+    },
+    {
+      "step": 6,
+      "text": "Heat the air fryer to 400°F (205°C), 2 to 3 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Arrange the wedges in a single layer in the basket, cooking in batches if needed."
+    },
+    {
+      "step": 8,
+      "text": "Air fry at 400°F (205°C) for 15 to 20 minutes, shaking the basket or turning the wedges halfway through."
+    },
+    {
+      "step": 9,
+      "text": "Take them out when golden and crisp. If using, toss them with the Parmesan or ranch seasoning while hot."
+    }
+  ],
+  "cook_card": {
+    "headline": "Air fryer 400°F (205°C) · 15–20 min, shake halfway",
+    "done_when": "Golden and crispy",
+    "gear": "air fryer + mixing bowl"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soak (optional)",
+      "heat": "—",
+      "time": "15–30 min",
+      "done_when": "Excess starch removed"
+    },
+    {
+      "stage": "Preheat",
+      "heat": "Air fryer 400°F (205°C)",
+      "time": "2–3 min",
+      "done_when": "Air fryer hot"
+    },
+    {
+      "stage": "Air fry",
+      "heat": "Air fryer 400°F (205°C)",
+      "time": "15–20 min, shake halfway",
+      "done_when": "Golden and crispy"
+    }
+  ],
+  "tips": [
+    "The cold-water soak is optional but makes the wedges noticeably crisper; dry them well afterward.",
+    "Keep the wedges in a single layer; a crowded basket steams them instead of crisping them."
+  ],
+  "variations": [
+    "Finish with grated Parmesan or a dusting of ranch seasoning while hot."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/air-fryer-potato-wedges/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "40 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

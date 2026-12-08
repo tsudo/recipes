@@ -1,0 +1,190 @@
+{
+  "name": "Air Fryer Chicken Breast",
+  "slug": "air-fryer-chicken-breast",
+  "description": "Boneless chicken breasts pounded even, rubbed with paprika, garlic and onion powder, and cooked in the air fryer until juicy, with an optional dry brine.",
+  "serves": 2,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 35,
+    "cook_time_min": 8,
+    "total_time_min": 66,
+    "rest_time_min": 7
+  },
+  "equipment": [
+    "air-fryer",
+    "meat-thermometer",
+    "tongs"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "boneless, skinless chicken breasts",
+      "qty": "2",
+      "display": "2 boneless, skinless chicken breasts",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "½ teaspoon",
+      "optional": true,
+      "prep": "for the optional dry brine; otherwise add it to the spice mix",
+      "display": "½ teaspoon kosher salt, for the optional dry brine; otherwise add it to the spice mix (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 teaspoons",
+      "display": "2 teaspoons olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "teaspoons",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "1 teaspoon",
+      "group": "Spice mix",
+      "display": "1 teaspoon paprika",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "½ teaspoon",
+      "group": "Spice mix",
+      "display": "½ teaspoon garlic powder",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "onion powder",
+      "qty": "½ teaspoon",
+      "group": "Spice mix",
+      "display": "½ teaspoon onion powder",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ teaspoon",
+      "group": "Spice mix",
+      "display": "¼ teaspoon black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Lay the chicken on a cutting board, cover it with plastic wrap and pound it with a rolling pin, meat mallet or the heel of your hand to an even thickness."
+    },
+    {
+      "step": 2,
+      "text": "To dry brine (optional), set the chicken on a plate, salt it all over and refrigerate it uncovered at least 30 minutes or up to 1 day. Skip this step if not brining."
+    },
+    {
+      "step": 3,
+      "text": "Take the chicken out of the fridge and let it stand at room temperature for 15 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Stir the paprika, garlic powder, onion powder and pepper together in a small bowl, adding the salt now if you skipped the dry brine."
+    },
+    {
+      "step": 5,
+      "text": "Put the chicken in a large bowl, drizzle with the oil, sprinkle the spice mix over and rub it evenly into both sides."
+    },
+    {
+      "step": 6,
+      "text": "Heat the air fryer to 375°F (190°C), about 3 minutes. Lay the chicken in the basket smooth side down and cook 6 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Turn the chicken with tongs and cook until a thermometer in the thickest part reads 155°F (68°C) to 160°F (71°C), 2 to 8 minutes more. Chicken is safe at 165°F (74°C): pulling it a few degrees early lets carryover heat finish it during the rest without drying it out. Size and model change the time: about 8 minutes in all for 6 oz breasts, 14 or more for large ones. Check often near the end so it doesn't dry out."
+    },
+    {
+      "step": 8,
+      "text": "Move the chicken to a plate, cover it loosely and rest 5 to 10 minutes, then slice."
+    }
+  ],
+  "cook_card": {
+    "headline": "Air fryer 375°F (190°C) · 6 min, flip, then 2–8 min more · Rest 5–10 min",
+    "done_when": "155°F (68°C) to 160°F (71°C) in the thickest part; carryover finishes it to 165°F (74°C)",
+    "gear": "air fryer + meat thermometer + tongs"
+  },
+  "cook_stages": [
+    {
+      "stage": "Dry brine (optional)",
+      "heat": "—",
+      "time": "30 min – 1 day",
+      "done_when": "Salt absorbed into the surface"
+    },
+    {
+      "stage": "Stand at room temp",
+      "heat": "—",
+      "time": "15 min",
+      "done_when": "Fridge chill off the meat"
+    },
+    {
+      "stage": "Air fry side 1",
+      "heat": "Air fryer 375°F (190°C)",
+      "time": "6 min",
+      "done_when": "Ready to flip"
+    },
+    {
+      "stage": "Air fry side 2",
+      "heat": "Air fryer 375°F (190°C)",
+      "time": "2–8 min",
+      "done_when": "155°F (68°C) to 160°F (71°C) in the thickest part"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5–10 min",
+      "done_when": "Carryover to 165°F (74°C)"
+    }
+  ],
+  "tips": [
+    "The dry brine is optional, and the spices, temperature and times stay the same without it, but it makes the meat juicier and seasoned all the way through.",
+    "Cooking time varies with the air fryer and the size of the breasts; trust a thermometer and check often toward the end."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/air-fryer-chicken-breast/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "1 hr 6 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

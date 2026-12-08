@@ -1,0 +1,279 @@
+{
+  "name": "Beef Burgundy over Noodles",
+  "slug": "beef-burgundy-over-noodles",
+  "description": "Thin strips of sirloin simmered with mushrooms, onion, herbs and broth or red wine into a tender beef stew with gravy, served over egg noodles.",
+  "serves": 2,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 75,
+    "total_time_min": 90,
+    "active_time_min": 25
+  },
+  "equipment": [
+    "dutch-oven",
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "beef-sirloin"
+  ],
+  "main_veg": [
+    "mushrooms"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "beef top sirloin steak",
+      "qty": "½ lb",
+      "group": "Beef",
+      "prep": "cut into ¼-inch strips",
+      "display": "½ lb beef top sirloin steak, cut into ¼-inch strips",
+      "qty_num": 0.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "2 tsp",
+      "group": "Beef",
+      "display": "2 tsp butter",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "2 tbsp",
+      "group": "Beef",
+      "prep": "diced",
+      "display": "2 tbsp yellow onion, diced",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "mushrooms",
+      "qty": "1½ cups",
+      "group": "Beef",
+      "prep": "quartered (about 4 oz)",
+      "display": "1½ cups mushrooms, quartered (about 4 oz)",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "beef broth",
+      "qty": "¾ cup",
+      "group": "Beef",
+      "prep": "or ¾ cup Burgundy or another dry red wine",
+      "display": "¾ cup beef broth, or ¾ cup Burgundy or another dry red wine",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "6 tbsp",
+      "group": "Beef",
+      "prep": "¼ cup for the braise, 2 tbsp to thicken",
+      "display": "6 tbsp water, ¼ cup for the braise, 2 tbsp to thicken",
+      "qty_num": 6.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "3 tbsp",
+      "group": "Beef",
+      "prep": "minced; 2 tbsp for the braise, 1 tbsp to finish, or 1 tbsp dried parsley flakes in all",
+      "display": "3 tbsp fresh parsley, minced; 2 tbsp for the braise, 1 tbsp to finish, or 1 tbsp dried parsley flakes in all",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "bay leaf",
+      "qty": "1",
+      "group": "Beef",
+      "display": "1 bay leaf",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "whole clove",
+      "qty": "1",
+      "group": "Beef",
+      "prep": "or a pinch of ground cloves",
+      "display": "1 whole clove, or a pinch of ground cloves",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "¼ tsp",
+      "group": "Beef",
+      "display": "¼ tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "⅛ tsp",
+      "group": "Beef",
+      "display": "⅛ tsp black pepper",
+      "qty_num": 0.125,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "1 tbsp",
+      "group": "Gravy",
+      "display": "1 tbsp all-purpose flour",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "browning sauce",
+      "qty": "½ tsp",
+      "group": "Gravy",
+      "optional": true,
+      "prep": "darkens the gravy",
+      "display": "½ tsp browning sauce, darkens the gravy (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "egg noodles",
+      "qty": "4 oz",
+      "group": "To serve",
+      "prep": "medium (about 2 cups dry)",
+      "display": "4 oz egg noodles, medium (about 2 cups dry)",
+      "qty_num": 4.0,
+      "qty_unit": "oz",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Freeze the steak 15 minutes so it firms up and slices thinly. Meanwhile dice the onion, quarter the mushrooms and mince the parsley. Cut the steak against the grain (across the visible lines of muscle) into ¼-inch strips."
+    },
+    {
+      "step": 2,
+      "text": "Melt the butter in a small Dutch oven over medium-high heat. Stir the beef and onion in it for 2 minutes, just until the beef is browned outside; pink inside is fine at this stage."
+    },
+    {
+      "step": 3,
+      "text": "Add the mushrooms, the broth or wine, ¼ cup water, 2 tbsp parsley, the bay leaf, clove, salt and pepper. Bring to a boil over high heat, about 3 minutes, then cover, lower the heat to low and simmer 60 minutes, until a strip falls apart under a fork, well past the safe 145°F (63°C). Look in at 30 minutes and add a little water if the liquid has dropped below the meat."
+    },
+    {
+      "step": 4,
+      "text": "Meanwhile bring a saucepan of salted water to a boil, about 10 minutes, cook the noodles until tender, about 7 minutes, and drain."
+    },
+    {
+      "step": 5,
+      "text": "Whisk the flour into the remaining 2 tbsp water until smooth. Stir it into the pot, raise the heat to medium-high and cook, stirring, until the gravy is thick enough to coat a spoon, about 4 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Take the pot off the heat and remove the bay leaf and clove. Stir in the browning sauce, if using. Serve the beef and gravy over the noodles with the last of the parsley on top."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-high then low · Brown 2 min · Covered simmer 60 min · Thicken 4 min",
+    "done_when": "Beef breaks apart when pressed with a fork; gravy coats a spoon",
+    "gear": "Small Dutch oven (or a deep skillet with a lid) + saucepan for the noodles"
+  },
+  "cook_stages": [
+    {
+      "stage": "Chill steak",
+      "heat": "Freezer",
+      "time": "15 min",
+      "done_when": "Firm enough to slice thin"
+    },
+    {
+      "stage": "Brown beef and onion",
+      "heat": "Dutch oven, medium-high",
+      "time": "2 min",
+      "done_when": "Outside of the beef browned"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, high",
+      "time": "~3 min",
+      "done_when": "Bubbling across the surface"
+    },
+    {
+      "stage": "Braise",
+      "heat": "Dutch oven, low, covered",
+      "time": "60 min",
+      "done_when": "Beef breaks apart with a fork"
+    },
+    {
+      "stage": "Cook noodles",
+      "heat": "Saucepan, boiling",
+      "time": "~10 min to boil + 7 min",
+      "done_when": "Noodles tender"
+    },
+    {
+      "stage": "Thicken gravy",
+      "heat": "Dutch oven, medium-high",
+      "time": "~4 min",
+      "done_when": "Gravy coats a spoon"
+    }
+  ],
+  "tips": [
+    "Serves 2 as written. For 4, double everything and use a 5-quart Dutch oven; the timing stays the same.",
+    "With wine, an hour of covered simmering cooks off most, but not all, of the alcohol.",
+    "Partly freezing the steak makes thin, even slices much easier.",
+    "Leftovers keep 3 days in the fridge. Store the beef and noodles separately so the noodles don't go soft."
+  ],
+  "variations": [
+    "Lower carb: serve over roasted broccoli or mashed cauliflower.",
+    "Chuck roast in place of sirloin: cut it into 1-inch cubes, brown 5 minutes and simmer 90 minutes instead of 60."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/beef-burgundy-over-noodles/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/beef-burgundy-over-noodles/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "1 hr 30 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes.",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

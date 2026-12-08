@@ -1,0 +1,183 @@
+{
+  "name": "Grilled Chicken Marinade",
+  "slug": "grilled-chicken-marinade-recipe",
+  "description": "Thin chicken breasts soaked in a red wine vinegar, soy and herb marinade, then grilled over medium-low heat.",
+  "serves": 5,
+  "yield": "~3/4 cup marinade (for 5 chicken breasts)",
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 10,
+    "total_time_min": 260,
+    "active_time_min": 20
+  },
+  "equipment": [
+    "grill",
+    "meat-thermometer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "condiment",
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "summer"
+  },
+  "ingredients": [
+    {
+      "item": "red wine vinegar",
+      "qty": "1/4 cup",
+      "group": "Marinade",
+      "display": "1/4 cup red wine vinegar",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "reduced-sodium soy sauce",
+      "qty": "1/4 cup",
+      "group": "Marinade",
+      "display": "1/4 cup reduced-sodium soy sauce",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1/4 cup",
+      "group": "Marinade",
+      "display": "1/4 cup olive oil",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "dried parsley flakes",
+      "qty": "1 1/2 teaspoons",
+      "group": "Marinade",
+      "display": "1 1/2 teaspoons dried parsley flakes",
+      "qty_num": 1.5,
+      "qty_unit": "teaspoons",
+      "scalable": true
+    },
+    {
+      "item": "dried basil",
+      "qty": "1/2 teaspoon",
+      "group": "Marinade",
+      "display": "1/2 teaspoon dried basil",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "1/2 teaspoon",
+      "group": "Marinade",
+      "display": "1/2 teaspoon dried oregano",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1/4 teaspoon",
+      "group": "Marinade",
+      "display": "1/4 teaspoon garlic powder",
+      "qty_num": 0.25,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "ground black pepper",
+      "qty": "1/4 teaspoon",
+      "group": "Marinade",
+      "display": "1/4 teaspoon ground black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "chicken breasts",
+      "qty": "5",
+      "prep": "boneless, skinless, sliced thin",
+      "display": "5 chicken breasts, boneless, skinless, sliced thin",
+      "qty_num": 5.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "In a bowl, whisk the vinegar, soy sauce and oil with the parsley, basil, oregano, garlic powder and pepper. Pour it into a zip-top bag."
+    },
+    {
+      "step": 2,
+      "text": "Put the chicken in the bag, turn it to coat, press out the air and seal. Refrigerate 4 hours or longer."
+    },
+    {
+      "step": 3,
+      "text": "Heat the grill to medium-low and oil the grate. Lift the chicken out and throw the marinade away."
+    },
+    {
+      "step": 4,
+      "text": "Grill, turning once, until the center is no longer pink and an instant-read thermometer reads 165°F (74°C), 4 to 5 minutes per side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Marinate 4+ hr · Grill medium-low · 4–5 min per side",
+    "done_when": "165°F (74°C) internal; no longer pink in the center",
+    "gear": "grill + resealable bag + instant-read thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Marinate",
+      "heat": "— (refrigerator)",
+      "time": "at least 4 hr",
+      "done_when": "4 hr minimum; chicken coated, bag sealed"
+    },
+    {
+      "stage": "Preheat grill",
+      "heat": "Grill, medium-low",
+      "time": "~10–15 min",
+      "done_when": "Grate hot; lightly oiled"
+    },
+    {
+      "stage": "Grill",
+      "heat": "Grill, medium-low",
+      "time": "4–5 min per side",
+      "done_when": "165°F (74°C) internal; no pink in center"
+    }
+  ],
+  "tips": [
+    "Never reuse the marinade that held raw chicken as a sauce; mix a fresh half batch for that."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/241890/grilled-chicken-marinade/"
+    ],
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/grilled-chicken-marinade-recipe/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "4 hr 20 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "wheat",
+    "soybeans"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

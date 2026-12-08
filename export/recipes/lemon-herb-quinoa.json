@@ -1,0 +1,188 @@
+{
+  "name": "Lemon-Herb Quinoa",
+  "slug": "lemon-herb-quinoa",
+  "description": "Fluffy quinoa tossed with olive oil, lemon juice and zest, garlic and fresh parsley and dill.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 20,
+    "total_time_min": 25,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "side"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "quinoa",
+      "qty": "1 cup",
+      "prep": "rinsed",
+      "display": "1 cup quinoa, rinsed",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "water or chicken broth",
+      "qty": "2 cups",
+      "prep": "broth gives more flavor",
+      "display": "2 cups water or chicken broth, broth gives more flavor",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon salt",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tablespoon",
+      "display": "1 tablespoon olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "lemon juice",
+      "qty": "1 tablespoon",
+      "display": "1 tablespoon lemon juice",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "lemon zest",
+      "qty": "1 teaspoon",
+      "display": "1 teaspoon lemon zest",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "2 tablespoons",
+      "prep": "chopped",
+      "display": "2 tablespoons fresh parsley, chopped",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "fresh dill",
+      "qty": "1 tablespoon",
+      "optional": true,
+      "prep": "chopped",
+      "display": "1 tablespoon fresh dill, chopped (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "garlic",
+      "qty": "1 clove",
+      "prep": "minced",
+      "display": "1 clove garlic, minced",
+      "qty_num": 1.0,
+      "qty_unit": "clove",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ teaspoon",
+      "display": "¼ teaspoon black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Rinse the quinoa in a fine-mesh strainer under cold water to wash off its bitter coating."
+    },
+    {
+      "step": 2,
+      "text": "Bring the water or broth and the salt to a boil in a medium saucepan over high heat."
+    },
+    {
+      "step": 3,
+      "text": "Stir in the quinoa, cover, turn the heat to low and simmer until the liquid is absorbed, 12 to 15 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Take the pan off the heat and let it stand, covered, 5 minutes. Fluff with a fork."
+    },
+    {
+      "step": 5,
+      "text": "Stir in the olive oil, lemon juice and zest, garlic, parsley, dill if using, and pepper."
+    },
+    {
+      "step": 6,
+      "text": "Serve warm."
+    }
+  ],
+  "cook_card": {
+    "headline": "Stovetop, low · Simmer covered 12–15 min · Rest 5 min off heat",
+    "done_when": "Liquid absorbed; fluff with a fork after resting",
+    "gear": "medium saucepan with lid + fine-mesh strainer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil water and salt",
+      "heat": "Saucepan, high",
+      "time": "Until boiling",
+      "done_when": "Rolling boil"
+    },
+    {
+      "stage": "Simmer quinoa",
+      "heat": "Saucepan, low, covered",
+      "time": "12–15 min",
+      "done_when": "Liquid absorbed"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Ready to fluff with a fork"
+    }
+  ],
+  "tips": [
+    "Cooking in chicken broth instead of water gives a more savory result.",
+    "Keeps 3 to 4 days covered in the fridge."
+  ],
+  "variations": [
+    "Serve it chilled as the base of a grain salad."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/lemon-herb-quinoa/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "25 min",
+  "time_bucket": "30 min or less",
+  "contains": [],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

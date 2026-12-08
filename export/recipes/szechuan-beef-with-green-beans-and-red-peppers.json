@@ -1,0 +1,270 @@
+{
+  "name": "Szechuan Beef with Green Beans and Red Peppers",
+  "slug": "szechuan-beef-with-green-beans-and-red-peppers",
+  "description": "Cornstarch-coated flank steak seared in batches and tossed with green beans and red pepper in a sweet soy, hoisin and ginger sauce.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 37,
+    "total_time_min": 57,
+    "active_time_min": 47,
+    "rest_time_min": 10
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop"
+  ],
+  "cuisine": "chinese",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "flank-steak"
+  ],
+  "main_veg": [
+    "green-beans",
+    "red-bell-pepper",
+    "red-onion"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "flank steak",
+      "qty": "2 lb",
+      "group": "Beef",
+      "prep": "cut into 1-inch cubes",
+      "display": "2 lb flank steak, cut into 1-inch cubes",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "cornstarch",
+      "qty": "2 tbsp",
+      "group": "Beef",
+      "display": "2 tbsp cornstarch",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "group": "Beef",
+      "display": "½ tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "group": "Beef",
+      "display": "¼ tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "3 tbsp",
+      "group": "Beef",
+      "prep": "or peanut oil",
+      "display": "3 tbsp vegetable oil, or peanut oil",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "red onion",
+      "qty": "1 small",
+      "group": "Sauce",
+      "prep": "chopped",
+      "display": "1 small red onion, chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "3",
+      "group": "Sauce",
+      "prep": "minced",
+      "display": "3 garlic cloves, minced",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "ground ginger",
+      "qty": "2 tsp",
+      "group": "Sauce",
+      "display": "2 tsp ground ginger",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "reduced-sodium soy sauce",
+      "qty": "1 cup",
+      "group": "Sauce",
+      "display": "1 cup reduced-sodium soy sauce",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "brown sugar",
+      "qty": "⅓ cup",
+      "group": "Sauce",
+      "display": "⅓ cup brown sugar",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "hoisin sauce",
+      "qty": "3 tbsp",
+      "group": "Sauce",
+      "display": "3 tbsp hoisin sauce",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "frozen cut green beans",
+      "qty": "1 bag (12 oz)",
+      "group": "Vegetables",
+      "prep": "thawed",
+      "display": "1 bag (12 oz) frozen cut green beans, thawed",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "red bell pepper",
+      "qty": "1",
+      "group": "Vegetables",
+      "prep": "sliced into strips",
+      "display": "1 red bell pepper, sliced into strips",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "red pepper flakes",
+      "qty": "½ tsp",
+      "group": "To serve",
+      "prep": "for the table",
+      "display": "½ tsp red pepper flakes, for the table",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Put the beef cubes in a large bowl with the cornstarch, salt and pepper and toss until evenly coated. Cover and chill 10 minutes. Wash the cutting board and your hands after handling the raw meat."
+    },
+    {
+      "step": 2,
+      "text": "Meanwhile, chop the onion, mince the garlic and cut the bell pepper into strips. Thaw the green beans under warm running water, about 1 minute, then shake off the water."
+    },
+    {
+      "step": 3,
+      "text": "Heat 1½ tbsp oil in a 12-inch cast-iron skillet over medium-high for 2 minutes. Spread half the beef in a single layer and sear without stirring until the undersides brown, 3 to 4 minutes; turn and brown 3 to 4 minutes more, then lift the beef onto a plate. Repeat with the remaining oil and beef. Two batches give the meat room to brown instead of steaming."
+    },
+    {
+      "step": 4,
+      "text": "Lower the heat to medium. Cook the onion and garlic in the same pan, stirring, until the onion begins to soften, 2 minutes. Add the ginger and stir until it smells toasted, 1 minute."
+    },
+    {
+      "step": 5,
+      "text": "Add the soy sauce, brown sugar and hoisin and stir, scraping up the browned bits, until the sugar dissolves. Boil gently, stirring occasionally, until the sauce is thick enough to coat a spoon, 7 to 9 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Lower the heat to medium-low. Add the green beans, bell pepper, beef and its juices and toss in the sauce. Cook, stirring, until the beans are hot, the pepper is crisp-tender and the beef reads 145°F (63°C), about 5 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Serve the beef with plenty of beans and pepper, and pass the red pepper flakes for anyone who wants heat."
+    }
+  ],
+  "cook_card": {
+    "headline": "Cast iron, medium-high · Brown beef in 2 batches, 6–8 min each · Sauce 7–9 min",
+    "done_when": "Sauce coats a spoon; beef 145°F (63°C); beans hot; pepper crisp-tender",
+    "gear": "12-inch cast-iron skillet + slotted spoon + colander"
+  },
+  "cook_stages": [
+    {
+      "stage": "Chill coated beef",
+      "heat": "Fridge",
+      "time": "10 min",
+      "done_when": "Coating looks damp, not powdery"
+    },
+    {
+      "stage": "Brown beef, 2 batches",
+      "heat": "Cast iron, medium-high",
+      "time": "3–4 min per side, per batch",
+      "done_when": "Browned on two sides"
+    },
+    {
+      "stage": "Soften onion + garlic, toast ginger",
+      "heat": "Cast iron, medium",
+      "time": "2 min + 1 min",
+      "done_when": "Onion softening; ginger smells toasty"
+    },
+    {
+      "stage": "Simmer sauce",
+      "heat": "Cast iron, medium",
+      "time": "7–9 min",
+      "done_when": "Coats the back of a spoon"
+    },
+    {
+      "stage": "Heat through",
+      "heat": "Cast iron, medium-low",
+      "time": "5 min",
+      "done_when": "Beans hot; pepper crisp-tender; beef 145°F (63°C)"
+    }
+  ],
+  "tips": [
+    "A cup of soy sauce is most of a 10 oz bottle; make sure you have enough before you start.",
+    "Peanut oil works as well as vegetable oil at this heat.",
+    "Leftovers keep 3 to 4 days in the fridge. They also make quick fried rice: chop the beef and vegetables and stir-fry them with cooked rice and a scrambled egg."
+  ],
+  "variations": [
+    "Sichuan peppercorns: toast 1 tsp in a dry small skillet over medium heat until fragrant, 1 to 2 minutes, crush with the flat of a knife and sprinkle over each plate. They make the mouth tingle rather than burn.",
+    "Sweeter, thicker glaze: use ¾ cup brown sugar and reduce the sauce 5 to 7 minutes.",
+    "Fresh ginger: use 1 tbsp grated fresh ginger in place of the ground."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/266064/szechuan-beef-with-green-beans-and-red-bell-peppers/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/szechuan-beef-with-green-beans-and-red-peppers/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "57 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "wheat",
+    "soybeans"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

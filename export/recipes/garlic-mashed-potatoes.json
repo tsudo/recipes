@@ -1,0 +1,170 @@
+{
+  "name": "Garlic Mashed Potatoes",
+  "slug": "garlic-mashed-potatoes",
+  "description": "Potatoes boiled with minced garlic, then mashed with butter and warm milk.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "total_time_min": 50
+  },
+  "equipment": [
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "potatoes"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "potatoes",
+      "qty": "3 lbs",
+      "prep": "peeled and cut into ½-inch cubes",
+      "display": "3 lbs potatoes, peeled and cut into ½-inch cubes",
+      "qty_num": 3.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "garlic",
+      "qty": "3-4 cloves",
+      "prep": "minced",
+      "display": "3-4 cloves garlic, minced",
+      "scalable": false
+    },
+    {
+      "item": "salt",
+      "qty": "1 teaspoon",
+      "prep": "¾ tsp for the water, ¼ tsp for the mash",
+      "display": "1 teaspoon salt, ¾ tsp for the water, ¼ tsp for the mash",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "4 tablespoons",
+      "display": "4 tablespoons butter",
+      "qty_num": 4.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "½ to 1 cup",
+      "prep": "warmed",
+      "display": "½ to 1 cup milk, warmed",
+      "scalable": false
+    },
+    {
+      "item": "reserved cooking liquid",
+      "qty": "1 cup",
+      "optional": true,
+      "prep": "saved from the pot when draining, to thin the mash",
+      "display": "1 cup reserved cooking liquid, saved from the pot when draining, to thin the mash (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Put the potatoes and garlic in a large saucepan and add cold water to cover by 1 to 2 inches."
+    },
+    {
+      "step": 2,
+      "text": "Add ¾ tsp salt and bring to a boil over high heat."
+    },
+    {
+      "step": 3,
+      "text": "Turn the heat to medium-low, set the lid ajar and boil gently until a fork breaks the potatoes apart easily, 15 to 20 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Drain, saving 1 cup of the cooking water in case the mash needs thinning."
+    },
+    {
+      "step": 5,
+      "text": "Return the potatoes to the pan over low heat and shake for 1 to 2 minutes to dry them."
+    },
+    {
+      "step": 6,
+      "text": "Mash until smooth."
+    },
+    {
+      "step": 7,
+      "text": "Add the butter, the remaining ¼ tsp salt and the pepper, then mash in warm milk a little at a time until creamy."
+    },
+    {
+      "step": 8,
+      "text": "Taste, adjust the seasoning and serve hot."
+    }
+  ],
+  "cook_card": {
+    "headline": "Saucepan, high to a boil, then medium-low · Boil gently 15–20 min, loosely covered",
+    "done_when": "Potatoes break apart easily when pierced with a fork",
+    "gear": "large saucepan + potato masher"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bring to a boil",
+      "heat": "Saucepan, high",
+      "time": "Until boiling",
+      "done_when": "Water at a boil"
+    },
+    {
+      "stage": "Boil gently",
+      "heat": "Saucepan, medium-low, loosely covered",
+      "time": "15–20 min",
+      "done_when": "Potatoes break apart easily when pierced with a fork"
+    },
+    {
+      "stage": "Dry out",
+      "heat": "Saucepan, low",
+      "time": "1–2 min",
+      "done_when": "Excess moisture evaporated"
+    }
+  ],
+  "tips": [
+    "Warm milk keeps the potatoes hot and mashes in more smoothly than cold."
+  ],
+  "variations": [
+    "Use cream for some or all of the milk for a richer mash.",
+    "Mash in roasted garlic for a sweeter, deeper garlic flavor."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/garlic-mashed-potatoes/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "50 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

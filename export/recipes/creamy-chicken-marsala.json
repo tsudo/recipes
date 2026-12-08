@@ -1,0 +1,194 @@
+{
+  "name": "Creamy Chicken Marsala",
+  "slug": "creamy-chicken-marsala",
+  "description": "Thin chicken cutlets in a creamy Marsala wine and mushroom sauce seasoned with mustard and garlic.",
+  "serves": 5,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 25,
+    "total_time_min": 30
+  },
+  "equipment": [
+    "stovetop",
+    "cast-iron-skillet"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "mushrooms"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "boneless skinless chicken breasts",
+      "qty": "4",
+      "prep": "thinly sliced (see tips)",
+      "display": "4 boneless skinless chicken breasts, thinly sliced (see tips)",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt and pepper",
+      "qty": "to season",
+      "display": "to season salt and pepper",
+      "scalable": false
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tablespoons",
+      "display": "2 tablespoons olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "sliced mushrooms",
+      "qty": "1½ cups",
+      "display": "1½ cups sliced mushrooms",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "Marsala wine",
+      "qty": "½ cup",
+      "prep": "see variations for a non-alcoholic swap",
+      "display": "½ cup Marsala wine, see variations for a non-alcoholic swap",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "½ cup",
+      "display": "½ cup chicken broth",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "heavy whipping cream",
+      "qty": "1 cup",
+      "display": "1 cup heavy whipping cream",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "ground mustard",
+      "qty": "1 teaspoon",
+      "display": "1 teaspoon ground mustard",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1 teaspoon",
+      "display": "1 teaspoon garlic powder",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "chopped, to garnish",
+      "display": "chopped, to garnish fresh parsley",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat 1 tbsp oil in a large skillet over medium heat. Season the chicken lightly with salt and pepper and cook, turning once, until lightly browned and the thickest part reads 165°F (74°C), about 8 minutes. Set it aside on a plate."
+    },
+    {
+      "step": 2,
+      "text": "Add the remaining 1 tbsp oil and cook the mushrooms, stirring, until they begin to soften, 1 to 2 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Pour in the Marsala, raise the heat to medium-high and boil 1 to 2 minutes to cook off the alcohol."
+    },
+    {
+      "step": 4,
+      "text": "Stir in the broth, cream, mustard and garlic powder. Bring to a boil, then lower the heat and simmer until the sauce begins to thicken, about 10 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Return the chicken to the sauce and simmer until heated through, 1 to 2 minutes. Scatter the parsley over and serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium · Sear, then simmer sauce ~10 min · Chicken back in 1–2 min",
+    "done_when": "Chicken 165°F (74°C); sauce starting to thicken",
+    "gear": "large skillet"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown chicken",
+      "heat": "Skillet, medium",
+      "time": "~8 min",
+      "done_when": "Lightly browned; 165°F (74°C) in the thickest part"
+    },
+    {
+      "stage": "Sauté mushrooms",
+      "heat": "Skillet, medium",
+      "time": "1–2 min",
+      "done_when": "Mushrooms starting to soften"
+    },
+    {
+      "stage": "Boil Marsala",
+      "heat": "Skillet, medium-high",
+      "time": "1–2 min",
+      "done_when": "Alcohol burned off"
+    },
+    {
+      "stage": "Simmer cream sauce",
+      "heat": "Skillet, boil then reduce to simmer",
+      "time": "~10 min",
+      "done_when": "Starts to thicken"
+    },
+    {
+      "stage": "Finish chicken in sauce",
+      "heat": "Skillet, simmer",
+      "time": "1–2 min",
+      "done_when": "Chicken heated through"
+    }
+  ],
+  "tips": [
+    "Halve the breasts horizontally, or buy thin-sliced cutlets, so they cook quickly and evenly."
+  ],
+  "variations": [
+    "Non-alcoholic: replace the ½ cup Marsala with ¼ cup white grape juice, 1 tbsp vanilla extract and 2 tbsp sherry vinegar."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/creamy-chicken-marsala/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

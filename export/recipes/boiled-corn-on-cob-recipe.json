@@ -1,0 +1,110 @@
+{
+  "name": "Boiled Corn on the Cob (Milk & Butter)",
+  "slug": "boiled-corn-on-cob-recipe",
+  "description": "Corn on the cob simmered in water enriched with milk and butter for sweet, tender kernels.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 15,
+    "total_time_min": 20
+  },
+  "equipment": [
+    "stockpot",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "corn"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "summer"
+  },
+  "ingredients": [
+    {
+      "item": "corn on the cob",
+      "qty": "6–8 ears",
+      "prep": "husks and silks removed; halved if you like",
+      "display": "6–8 ears corn on the cob, husks and silks removed; halved if you like",
+      "scalable": false
+    },
+    {
+      "item": "milk",
+      "qty": "1 cup",
+      "display": "1 cup milk",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1 stick",
+      "display": "1 stick butter",
+      "qty_num": 1.0,
+      "qty_unit": "stick",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Fill a large pot about halfway with water."
+    },
+    {
+      "step": 2,
+      "text": "Bring the water to a boil over high heat."
+    },
+    {
+      "step": 3,
+      "text": "Stir in the milk and butter, add the corn and lower the heat to a simmer."
+    },
+    {
+      "step": 4,
+      "text": "Simmer until the kernels are bright and tender, 6 to 8 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Lift the corn out of the cooking liquid and serve hot."
+    }
+  ],
+  "cook_card": {
+    "headline": "Stovetop · Boil water, add milk and butter · Simmer corn 6–8 min",
+    "done_when": "Kernels bright and tender",
+    "gear": "large pot"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil water",
+      "heat": "Stockpot, high",
+      "time": "Until boiling",
+      "done_when": "Rolling boil"
+    },
+    {
+      "stage": "Simmer corn",
+      "heat": "Stockpot, reduced to a simmer",
+      "time": "6–8 min",
+      "done_when": "Kernels bright and tender"
+    }
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/boiled-corn-on-cob-recipe/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "20 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

@@ -1,0 +1,285 @@
+{
+  "name": "Taco-Stuffed Zucchini Boats",
+  "slug": "taco-stuffed-zucchini-boats",
+  "description": "Blanched zucchini halves filled with taco-seasoned ground turkey, peppers and tomatoes, topped with seasoned sour cream and cheese and baked.",
+  "serves": 4,
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 50,
+    "total_time_min": 70,
+    "active_time_min": 40
+  },
+  "equipment": [
+    "baking-dish",
+    "dutch-oven",
+    "cast-iron-skillet",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-turkey"
+  ],
+  "main_veg": [
+    "zucchini",
+    "red-bell-pepper"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "nonstick spray",
+      "qty": "as needed",
+      "prep": "for the baking dish",
+      "display": "as needed nonstick spray, for the baking dish",
+      "scalable": false
+    },
+    {
+      "item": "zucchini",
+      "qty": "4 medium",
+      "group": "Boats",
+      "prep": "halved lengthwise, seeds scooped out",
+      "display": "4 medium zucchini, halved lengthwise, seeds scooped out",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "ground turkey",
+      "qty": "1 lb",
+      "group": "Filling",
+      "display": "1 lb ground turkey",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "taco seasoning",
+      "qty": "1 packet (1.25 oz)",
+      "group": "Filling",
+      "prep": "mild; or 3 tbsp from a jar",
+      "display": "1 packet (1.25 oz) taco seasoning, mild; or 3 tbsp from a jar",
+      "qty_num": 1.0,
+      "qty_unit": "packet",
+      "scalable": false
+    },
+    {
+      "item": "water",
+      "qty": "¾ cup",
+      "group": "Filling",
+      "display": "¾ cup water",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "red bell peppers",
+      "qty": "2",
+      "group": "Filling",
+      "prep": "finely chopped",
+      "display": "2 red bell peppers, finely chopped",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "Rotel",
+      "qty": "1 can (10 oz)",
+      "group": "Filling",
+      "prep": "diced tomatoes with green chiles, mild, with their juice",
+      "display": "1 can (10 oz) Rotel, diced tomatoes with green chiles, mild, with their juice",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "white onion",
+      "qty": "½",
+      "group": "Filling",
+      "prep": "finely chopped",
+      "display": "½ white onion, finely chopped",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh cilantro",
+      "qty": "¼ cup",
+      "group": "Filling",
+      "prep": "chopped",
+      "display": "¼ cup fresh cilantro, chopped",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sour cream",
+      "qty": "1 cup",
+      "group": "Topping",
+      "display": "1 cup sour cream",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sour cream seasoning mix",
+      "qty": "1 packet (1 oz)",
+      "group": "Topping",
+      "display": "1 packet (1 oz) sour cream seasoning mix",
+      "qty_num": 1.0,
+      "qty_unit": "packet",
+      "scalable": false
+    },
+    {
+      "item": "green onions",
+      "qty": "1 bunch",
+      "group": "Topping",
+      "prep": "thinly sliced",
+      "display": "1 bunch green onions, thinly sliced",
+      "qty_num": 1.0,
+      "qty_unit": "bunch",
+      "scalable": false
+    },
+    {
+      "item": "Muenster cheese",
+      "qty": "½ cup",
+      "group": "Topping",
+      "prep": "shredded, or about 3 slices torn small",
+      "display": "½ cup Muenster cheese, shredded, or about 3 slices torn small",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "shredded cheddar cheese",
+      "qty": "½ cup",
+      "group": "Topping",
+      "display": "½ cup shredded cheddar cheese",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 400°F (205°C) with a rack in the middle and spray a 9x13 baking dish. Bring a Dutch oven two-thirds full of water to a boil over high heat, covered, about 12 minutes. Meanwhile, halve the zucchini lengthwise and spoon out the seeds, leaving walls about ¼ inch thick. Finely chop the peppers and onion, chop the cilantro and slice the green onions."
+    },
+    {
+      "step": 2,
+      "text": "Blanch the zucchini halves for 1 minute; blanching is a brief boil that softens them so they finish tender in the oven. Lift them out, let them drain, and arrange them cut side up in the baking dish. Turn off the burner under the pot."
+    },
+    {
+      "step": 3,
+      "text": "Crumble the turkey into a large cast-iron skillet over medium-high and cook, breaking it up with a spatula, until no pink remains and it reads 165°F (74°C), 5 to 7 minutes. Spoon off any fat that pools."
+    },
+    {
+      "step": 4,
+      "text": "Add the ¾ cup water and the taco seasoning and let it bubble, stirring a few times, until the liquid thickens and coats the meat, about 5 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Add the peppers, the tomatoes with their juice, the onion and the cilantro and cook, stirring often, until the peppers are soft, about 5 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Meanwhile, mix the sour cream with the seasoning mix in a small bowl."
+    },
+    {
+      "step": 7,
+      "text": "Spoon the filling into the zucchini with a slotted spoon so the juices stay behind, packing it down. Spread half the sour cream mixture over the filling and top with the green onions and both cheeses."
+    },
+    {
+      "step": 8,
+      "text": "Bake until the cheese is melted and the zucchini is fork-tender, 30 minutes."
+    },
+    {
+      "step": 9,
+      "text": "Top with the remaining sour cream mixture and serve two halves per person."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 400°F (205°C) · Bake 30 min",
+    "done_when": "Cheese melted; a fork slides easily into the zucchini",
+    "gear": "9x13 baking dish + Dutch oven for blanching + large cast-iron skillet"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil water",
+      "heat": "Dutch oven, high, covered",
+      "time": "~12 min",
+      "done_when": "Rolling boil"
+    },
+    {
+      "stage": "Blanch zucchini",
+      "heat": "Dutch oven, boiling",
+      "time": "1 min",
+      "done_when": "Slightly softened"
+    },
+    {
+      "stage": "Brown turkey",
+      "heat": "Skillet, medium-high",
+      "time": "5–7 min",
+      "done_when": "No pink; crumbly"
+    },
+    {
+      "stage": "Simmer with seasoning",
+      "heat": "Skillet, medium-high",
+      "time": "~5 min",
+      "done_when": "Liquid thick and clinging"
+    },
+    {
+      "stage": "Cook vegetables",
+      "heat": "Skillet, medium-high",
+      "time": "5 min",
+      "done_when": "Peppers soft"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 400°F (205°C)",
+      "time": "30 min",
+      "done_when": "Cheese melted; zucchini fork-tender"
+    }
+  ],
+  "tips": [
+    "Leave the skillet juices behind when filling; they would pool in the dish and make the zucchini watery.",
+    "Lean ground turkey gives off little fat, so there may be nothing to spoon off.",
+    "Leftovers keep 2 to 3 days in the fridge, though the zucchini softens each day. Reheat in an air fryer at 350°F (175°C) for 6 to 8 minutes so it doesn't go soggy."
+  ],
+  "variations": [
+    "Less processed: skip the sour cream seasoning packet and stir 1 tsp lime juice, ½ tsp garlic powder and ½ tsp cumin into the sour cream.",
+    "More protein: use plain Greek yogurt in place of the sour cream.",
+    "Ground beef: use 90% lean and cook until 160°F (71°C).",
+    "More heat: add sliced jalapeño before baking, or use the original-heat tomatoes with green chiles."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/242032/taco-stuffed-zucchini-boats/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/taco-stuffed-zucchini-boats/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 10 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

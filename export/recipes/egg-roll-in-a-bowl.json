@@ -1,0 +1,200 @@
+{
+  "name": "Egg Roll in a Bowl",
+  "slug": "egg-roll-in-a-bowl",
+  "description": "The filling of an egg roll without the wrapper: ground pork stir-fried with garlic, ginger and shredded cabbage, seasoned with soy sauce, rice vinegar and sesame oil.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 15,
+    "total_time_min": 20,
+    "active_time_min": 20
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop",
+    "tongs"
+  ],
+  "cuisine": "asian",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "ground-pork"
+  ],
+  "main_veg": [
+    "cabbage",
+    "carrot",
+    "green-onion"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "ground pork",
+      "qty": "1 lb",
+      "display": "1 lb ground pork",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "prep": "minced",
+      "display": "4 garlic cloves, minced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1 tbsp, grated",
+      "prep": "about a 1-inch piece; or ½ tsp ground ginger",
+      "display": "1 tbsp, grated fresh ginger, about a 1-inch piece; or ½ tsp ground ginger",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "4",
+      "prep": "sliced, white and green parts kept separate",
+      "display": "4 green onions, sliced, white and green parts kept separate",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "coleslaw mix",
+      "qty": "1 bag (14 oz)",
+      "prep": "shredded cabbage and carrot",
+      "display": "1 bag (14 oz) coleslaw mix, shredded cabbage and carrot",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "reduced-sodium soy sauce",
+      "qty": "3 tbsp",
+      "display": "3 tbsp reduced-sodium soy sauce",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "rice vinegar",
+      "qty": "1 tbsp",
+      "display": "1 tbsp rice vinegar",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "toasted sesame oil",
+      "qty": "2 tsp",
+      "prep": "stirred in at the end",
+      "display": "2 tsp toasted sesame oil, stirred in at the end",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "sriracha",
+      "qty": "to taste",
+      "group": "To serve",
+      "prep": "on the side",
+      "display": "to taste sriracha, on the side",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat a large cast-iron skillet over medium-high for 2 minutes. Add the pork, breaking it into small crumbles with a spatula, and cook until no pink remains, 160°F (71°C), 6 to 7 minutes. Pour off all but about 1 tbsp of fat into a heatproof cup."
+    },
+    {
+      "step": 2,
+      "text": "Stir in the garlic, ginger and green onion whites and cook until fragrant, about 1 minute."
+    },
+    {
+      "step": 3,
+      "text": "Add the coleslaw mix, soy sauce and vinegar. Toss with tongs for 3 to 5 minutes, until the cabbage wilts to about half its volume but still has some crunch."
+    },
+    {
+      "step": 4,
+      "text": "Off the heat, stir in the sesame oil and green onion tops. Taste, add a little more soy sauce if it needs salt, and pass the sriracha at the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium-high · Brown pork 6–7 min · Wilt cabbage 3–5 min",
+    "done_when": "Pork no longer pink, 160°F (71°C); cabbage softened but still a little crisp",
+    "gear": "Cast-iron skillet + tongs"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown pork",
+      "heat": "Skillet, medium-high",
+      "time": "6–7 min",
+      "done_when": "No pink; 160°F (71°C)"
+    },
+    {
+      "stage": "Garlic, ginger, onion whites",
+      "heat": "Skillet, medium-high",
+      "time": "1 min",
+      "done_when": "Fragrant"
+    },
+    {
+      "stage": "Wilt cabbage",
+      "heat": "Skillet, medium-high",
+      "time": "3–5 min",
+      "done_when": "Softened, still a little crisp"
+    }
+  ],
+  "tips": [
+    "Keeps 3 to 4 days in the fridge; the cabbage softens a little more each day.",
+    "Take the skillet off the heat while the cabbage still has bite; the hot pan keeps cooking it.",
+    "Leftovers reheat in 1 to 2 minutes in the microwave, or spoon them cold into lettuce leaves as wraps.",
+    "Bagged coleslaw mix keeps about a week in the fridge, so this works as a pantry dinner."
+  ],
+  "variations": [
+    "Ground turkey or chicken: both are lean, so heat 1 tbsp oil in the skillet before browning.",
+    "More vegetables: add a second bag of coleslaw mix and 1 more tbsp soy sauce, wilting it in two batches so the skillet doesn't overflow.",
+    "Eggs: push the filling to one side, scramble 2 eggs in the open space, then stir them through.",
+    "Sriracha mayonnaise for drizzling: 2 tbsp mayonnaise stirred with 1 to 2 tsp sriracha."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "Well Plated, University of Minnesota Extension and Skinnytaste",
+    "source_urls": [
+      "https://www.wellplated.com/egg-roll-in-a-bowl/",
+      "https://reallifegoodfood.umn.edu/main-dishes/egg-roll-bowl",
+      "https://www.skinnytaste.com/chicken-egg-roll-bowl"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/egg-roll-in-a-bowl/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by Well Plated, University of Minnesota Extension and Skinnytaste",
+  "total_text": "20 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "wheat",
+    "soybeans",
+    "sesame"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

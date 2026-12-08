@@ -1,0 +1,229 @@
+{
+  "name": "Mexican Chicken Bowl",
+  "slug": "mexican-chicken-rice-bowl",
+  "description": "Brown rice, black beans with cumin and chopped romaine topped with grilled chicken, pico de gallo, guacamole and cheddar, with lime and salsa verde.",
+  "serves": 4,
+  "cook_temp_f": 380,
+  "timing": {
+    "prep_time_min": 7,
+    "cook_time_min": 8,
+    "total_time_min": 15,
+    "active_time_min": 12
+  },
+  "equipment": [
+    "air-fryer",
+    "microwave"
+  ],
+  "cuisine": "mexican",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "proteins": [
+    "grilled-chicken"
+  ],
+  "main_veg": [
+    "romaine",
+    "tomatoes"
+  ],
+  "tags": [
+    "low-carb",
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "romaine hearts",
+      "qty": "2",
+      "group": "Bowls",
+      "prep": "chopped, about 8 cups",
+      "display": "2 romaine hearts, chopped, about 8 cups",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "grilled chicken bites",
+      "qty": "1¼ lb",
+      "group": "Bowls",
+      "prep": "fully cooked, frozen",
+      "display": "1¼ lb grilled chicken bites, fully cooked, frozen",
+      "qty_num": 1.25,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "microwave brown rice",
+      "qty": "2 pouches (8.8 oz each)",
+      "group": "Bowls",
+      "prep": "about ⅔ cup per bowl",
+      "display": "2 pouches (8.8 oz each) microwave brown rice, about ⅔ cup per bowl",
+      "qty_num": 2.0,
+      "qty_unit": "pouch",
+      "scalable": true
+    },
+    {
+      "item": "black beans",
+      "qty": "2 cans (15 oz each)",
+      "group": "Bowls",
+      "prep": "drained and rinsed",
+      "display": "2 cans (15 oz each) black beans, drained and rinsed",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "cumin",
+      "qty": "½ tsp",
+      "group": "Bowls",
+      "prep": "for the beans",
+      "display": "½ tsp cumin, for the beans",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "pico de gallo",
+      "qty": "½ cup",
+      "group": "Toppings",
+      "prep": "fresh salsa; 2 tbsp per bowl",
+      "display": "½ cup pico de gallo, fresh salsa; 2 tbsp per bowl",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "guacamole",
+      "qty": "¼ cup",
+      "group": "Toppings",
+      "prep": "1 tbsp per bowl",
+      "display": "¼ cup guacamole, 1 tbsp per bowl",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "shredded reduced-fat cheddar",
+      "qty": "¼ cup",
+      "group": "Toppings",
+      "prep": "1 tbsp per bowl",
+      "display": "¼ cup shredded reduced-fat cheddar, 1 tbsp per bowl",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "lime",
+      "qty": "1",
+      "group": "Toppings",
+      "prep": "cut into wedges",
+      "display": "1 lime, cut into wedges",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salsa verde",
+      "qty": "to taste",
+      "group": "Toppings",
+      "prep": "on the side",
+      "display": "to taste salsa verde, on the side",
+      "scalable": false
+    },
+    {
+      "item": "sliced black olives",
+      "qty": "2 tbsp",
+      "group": "Toppings",
+      "display": "2 tbsp sliced black olives",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Slice the romaine crosswise into ½-inch strips, rinse and pat dry."
+    },
+    {
+      "step": 2,
+      "text": "Spread the frozen chicken in one layer in the air fryer and cook at 380°F (195°C) for 8 minutes, shaking the basket or swapping the shelves halfway, until hot all the way through, 165°F (74°C)."
+    },
+    {
+      "step": 3,
+      "text": "Put the beans in a microwave-safe bowl with the cumin and a pinch of salt, cover and microwave 2 minutes. Stir."
+    },
+    {
+      "step": 4,
+      "text": "Heat the rice pouches in the microwave one at a time following the package, about 90 seconds each."
+    },
+    {
+      "step": 5,
+      "text": "Divide among four bowls: about 2 cups romaine, ⅔ cup rice and ½ cup beans each, then a quarter of the chicken. Top each with 2 tbsp pico de gallo, 1 tbsp guacamole and 1 tbsp cheddar, add a lime wedge and serve the salsa verde on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Air fryer 380°F (195°C) · Chicken 8 min · Beans and rice in the microwave",
+    "done_when": "Chicken hot through (165°F (74°C)); beans and rice steaming",
+    "gear": "Air fryer + microwave + 4 bowls or lunch containers"
+  },
+  "cook_stages": [
+    {
+      "stage": "Heat chicken bites",
+      "heat": "Air fryer 380°F (195°C)",
+      "time": "8 min, swap shelves halfway",
+      "done_when": "Hot through; 165°F (74°C)"
+    },
+    {
+      "stage": "Heat beans",
+      "heat": "Microwave, high, covered",
+      "time": "2 min",
+      "done_when": "Steaming"
+    },
+    {
+      "stage": "Heat rice",
+      "heat": "Microwave, high",
+      "time": "~90 sec per pouch",
+      "done_when": "Hot through"
+    }
+  ],
+  "tips": [
+    "For packed lunches, keep the rice, beans and chicken in one container and the romaine, pico and cheese in another; they keep 3 days in the fridge. Microwave the warm half 1½ to 2 minutes, then add the cold half. Add the guacamole the day you eat it, since it browns.",
+    "Approximate conversions: 100 g chopped lettuce is about 2 cups, 100 g cooked rice about ⅔ cup, half a can of beans about ¾ cup drained.",
+    "Two rice pouches make about 4 cups, a little more than four portions; save the rest for another meal.",
+    "To start from raw chicken, cook about 1½ lb boneless breasts until 165°F (74°C) and slice them."
+  ],
+  "variations": [
+    "Set everything out as a build-your-own bowl bar.",
+    "Lower carb: use microwaved riced cauliflower in place of the rice, or skip the rice and double the romaine.",
+    "Warm a drained can of corn with the beans.",
+    "Seasoned taco meat works in place of the chicken."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "pacharanero's recipes on GitHub",
+    "source_urls": [
+      "https://github.com/pacharanero/recipes/blob/main/recipes/savoury/mexican-chicken-bowl.md"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/mexican-chicken-rice-bowl/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from pacharanero's recipes on GitHub",
+  "total_text": "15 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

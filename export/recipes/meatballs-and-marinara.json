@@ -1,0 +1,340 @@
+{
+  "name": "Meatballs and Marinara",
+  "slug": "meatballs-and-marinara",
+  "description": "A big batch of beef and sausage meatballs browned in the oven, then simmered in a slow-cooked tomato sauce and served with spaghetti.",
+  "serves": 10,
+  "cook_temp_f": 475,
+  "timing": {
+    "prep_time_min": 30,
+    "cook_time_min": 90,
+    "total_time_min": 120,
+    "active_time_min": 60
+  },
+  "equipment": [
+    "dutch-oven",
+    "sheet-pan",
+    "stockpot",
+    "oven-standard",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-beef",
+    "italian-sausage"
+  ],
+  "main_veg": [
+    "tomatoes"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "olive oil",
+      "qty": "1/4 cup",
+      "group": "Sauce",
+      "display": "1/4 cup olive oil",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "3",
+      "group": "Sauce",
+      "prep": "finely chopped",
+      "display": "3 onion, finely chopped",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "10",
+      "group": "Sauce",
+      "prep": "minced; 8 for the sauce, 2 for the meatballs",
+      "display": "10 garlic cloves, minced; 8 for the sauce, 2 for the meatballs",
+      "qty_num": 10.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "display": "1 tbsp dried oregano",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "red pepper flakes",
+      "qty": "1/2 tsp",
+      "group": "Sauce",
+      "optional": true,
+      "display": "1/2 tsp red pepper flakes (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "tomato paste",
+      "qty": "1 can (6 oz)",
+      "group": "Sauce",
+      "display": "1 can (6 oz) tomato paste",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "dry red wine",
+      "qty": "1 cup",
+      "group": "Sauce",
+      "display": "1 cup dry red wine",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "1 cup",
+      "group": "Sauce",
+      "display": "1 cup water",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "crushed tomatoes",
+      "qty": "4 cans (28 oz)",
+      "group": "Sauce",
+      "display": "4 cans (28 oz) crushed tomatoes",
+      "qty_num": 4.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "Parmesan cheese",
+      "qty": "1 1/2 cups",
+      "group": "Sauce",
+      "prep": "grated; 1/2 cup for the sauce, 1 cup (2 oz) for the meatballs",
+      "display": "1 1/2 cups Parmesan cheese, grated; 1/2 cup for the sauce, 1 cup (2 oz) for the meatballs",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "fresh basil",
+      "qty": "1/4 cup",
+      "group": "Sauce",
+      "optional": true,
+      "prep": "chopped",
+      "display": "1/4 cup fresh basil, chopped (optional)",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sliced bread",
+      "qty": "4 slices",
+      "group": "Meatballs",
+      "prep": "hearty white sandwich bread, torn into pieces",
+      "display": "4 slices sliced bread, hearty white sandwich bread, torn into pieces",
+      "qty_num": 4.0,
+      "qty_unit": "slices",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "3/4 cup",
+      "group": "Meatballs",
+      "display": "3/4 cup milk",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sweet Italian sausage",
+      "qty": "8 oz",
+      "group": "Meatballs",
+      "prep": "casings removed",
+      "display": "8 oz sweet Italian sausage, casings removed",
+      "qty_num": 8.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "1/2 cup",
+      "group": "Meatballs",
+      "prep": "minced",
+      "display": "1/2 cup fresh parsley, minced",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "large eggs",
+      "qty": "2",
+      "group": "Meatballs",
+      "display": "2 large eggs",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 1/2 tsp",
+      "group": "Meatballs",
+      "prep": "plus 2 tbsp for the pasta water and more for the sauce",
+      "display": "1 1/2 tsp salt, plus 2 tbsp for the pasta water and more for the sauce",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground beef",
+      "qty": "2 1/2 lb",
+      "group": "Meatballs",
+      "prep": "80 percent lean ground chuck",
+      "display": "2 1/2 lb ground beef, 80 percent lean ground chuck",
+      "qty_num": 2.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "nonstick spray",
+      "qty": "1",
+      "group": "Meatballs",
+      "prep": "for the baking sheets",
+      "display": "1 nonstick spray, for the baking sheets",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "spaghetti",
+      "qty": "2 lb",
+      "group": "Pasta",
+      "display": "2 lb spaghetti",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Warm the oil in a Dutch oven on medium-high until it shimmers, then cook the onions until golden, about 12 minutes. Stir in 8 cloves of garlic, the oregano and pepper flakes until fragrant, about 30 seconds. Scoop half the onion mixture into a large bowl for the meatballs."
+    },
+    {
+      "step": 2,
+      "text": "Stir the tomato paste into the onions left in the pot and cook 1 minute. Add the wine and let it bubble and reduce for about 2 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Stir in the water and crushed tomatoes and simmer over low heat, stirring now and then, until the sauce is no longer watery, about 50 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Meanwhile, heat the oven to 475°F (245°C) with one rack above center and one below. Line two rimmed baking sheets with foil and coat with nonstick spray. In the bowl with the reserved onions, mash the bread and milk into a paste. Mix in the sausage, 1 cup Parmesan, the parsley, eggs, the remaining 2 garlic cloves and 1 1/2 tsp salt. Add the beef and mix with your hands until evenly combined."
+    },
+    {
+      "step": 5,
+      "text": "Shape the mixture into 30 meatballs, about 1/4 cup each, and space them evenly on the baking sheets."
+    },
+    {
+      "step": 6,
+      "text": "Roast until well browned, about 20 minutes, swapping the sheets between racks halfway."
+    },
+    {
+      "step": 7,
+      "text": "Finish the sauce with the last 1/2 cup Parmesan and the basil, then taste for salt and pepper. Add the meatballs and simmer 15 minutes, until they reach 160°F (71°C) at the center."
+    },
+    {
+      "step": 8,
+      "text": "While the meatballs simmer, bring 8 quarts of water to a boil in a large stockpot, about 20 minutes. Salt the water with 2 tbsp salt, add the spaghetti, and boil, stirring now and then, to al dente. Save 1/2 cup of the cooking water, then drain and return the pasta to the pot."
+    },
+    {
+      "step": 9,
+      "text": "Toss the spaghetti with a few ladles of sauce (no meatballs), adding cooking water as needed to loosen it. Serve with the meatballs and the rest of the sauce."
+    }
+  ],
+  "cook_card": {
+    "headline": "Sauce 50 min low · Meatballs oven 475°F (245°C) 20 min · Simmer together 15 min",
+    "done_when": "Meatballs browned and 160°F (71°C) at the center",
+    "gear": "Dutch oven + 2 rimmed baking sheets + large stockpot"
+  },
+  "cook_stages": [
+    {
+      "stage": "Cook onions",
+      "heat": "Dutch oven, medium-high",
+      "time": "~12 min",
+      "done_when": "Golden"
+    },
+    {
+      "stage": "Simmer sauce",
+      "heat": "Dutch oven, low",
+      "time": "~50 min",
+      "done_when": "No longer watery"
+    },
+    {
+      "stage": "Roast meatballs",
+      "heat": "Oven 475°F (245°C)",
+      "time": "~20 min",
+      "done_when": "Well browned"
+    },
+    {
+      "stage": "Simmer meatballs",
+      "heat": "Dutch oven, low",
+      "time": "15 min",
+      "done_when": "160°F (71°C) at center"
+    },
+    {
+      "stage": "Boil pasta",
+      "heat": "Stockpot, high",
+      "time": "~20 min to boil + package time",
+      "done_when": "Al dente"
+    }
+  ],
+  "tips": [
+    "Sauce and meatballs keep 3 days in the fridge or 1 month in the freezer. Freeze them without the pasta.",
+    "Half batch: halve everything and use one baking sheet and a 5-quart pot. (Added.)"
+  ],
+  "variations": [
+    "Meatball subs: split hoagie rolls, fill with meatballs and sauce, top with provolone and broil until melted. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/meatballs-and-marinara/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "2 hr",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C).",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

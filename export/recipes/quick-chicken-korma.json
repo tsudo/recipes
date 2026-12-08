@@ -1,0 +1,329 @@
+{
+  "name": "Quick Chicken Korma",
+  "slug": "quick-chicken-korma",
+  "description": "A mild, creamy chicken curry: chicken simmered in a blended onion, ginger and garlic base with korma paste, ground almonds and yogurt, served with rice and green beans.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "total_time_min": 35,
+    "active_time_min": 30
+  },
+  "equipment": [
+    "dutch-oven",
+    "blender",
+    "saucepan",
+    "stovetop",
+    "microwave",
+    "meat-thermometer"
+  ],
+  "cuisine": "indian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "green-beans",
+    "onion"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "nonstick spray",
+      "qty": "as needed",
+      "group": "Korma",
+      "display": "as needed nonstick spray",
+      "scalable": false
+    },
+    {
+      "item": "chicken breast",
+      "qty": "1½ lb",
+      "group": "Korma",
+      "prep": "about 3 breasts, cut into 1-inch cubes",
+      "display": "1½ lb chicken breast, about 3 breasts, cut into 1-inch cubes",
+      "qty_num": 1.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1 large",
+      "group": "Korma",
+      "prep": "peeled and roughly chopped",
+      "display": "1 large yellow onion, peeled and roughly chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1 tbsp",
+      "group": "Korma",
+      "prep": "peeled and chopped, about a 1-inch piece",
+      "display": "1 tbsp fresh ginger, peeled and chopped, about a 1-inch piece",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "group": "Korma",
+      "prep": "peeled and roughly chopped",
+      "display": "2 garlic cloves, peeled and roughly chopped",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cinnamon stick",
+      "qty": "1",
+      "group": "Korma",
+      "display": "1 cinnamon stick",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "ground cardamom",
+      "qty": "¼ tsp",
+      "group": "Korma",
+      "display": "¼ tsp ground cardamom",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "korma curry paste",
+      "qty": "¼ cup",
+      "group": "Korma",
+      "display": "¼ cup korma curry paste",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "1⅔ cups",
+      "group": "Korma",
+      "display": "1⅔ cups chicken broth",
+      "qty_num": 1.6667,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "almond flour",
+      "qty": "⅓ cup",
+      "group": "Korma",
+      "prep": "finely ground almonds",
+      "display": "⅓ cup almond flour, finely ground almonds",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "mango chutney",
+      "qty": "2 tsp",
+      "group": "Korma",
+      "display": "2 tsp mango chutney",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "plain nonfat Greek yogurt",
+      "qty": "⅓ cup",
+      "group": "Korma",
+      "display": "⅓ cup plain nonfat Greek yogurt",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fresh green beans",
+      "qty": "1 lb",
+      "group": "To serve",
+      "prep": "trimmed",
+      "display": "1 lb fresh green beans, trimmed",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "microwave brown rice",
+      "qty": "2 pouches (8.8 oz each)",
+      "group": "To serve",
+      "display": "2 pouches (8.8 oz each) microwave brown rice",
+      "qty_num": 2.0,
+      "qty_unit": "pouch",
+      "scalable": true
+    },
+    {
+      "item": "sliced almonds",
+      "qty": "3 tbsp",
+      "group": "To serve",
+      "prep": "toasted",
+      "display": "3 tbsp sliced almonds, toasted",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "group": "Korma",
+      "prep": "for the chicken",
+      "display": "½ tsp salt, for the chicken",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "group": "Korma",
+      "prep": "for the chicken",
+      "display": "¼ tsp black pepper, for the chicken",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "red pepper flakes",
+      "qty": "to taste",
+      "group": "To serve",
+      "prep": "at the table, for anyone who wants heat",
+      "display": "to taste red pepper flakes, at the table, for anyone who wants heat",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Cut the chicken into 1-inch cubes and toss them in a bowl with the salt and pepper. Wash the board and your hands before peeling and roughly chopping the onion, ginger and garlic."
+    },
+    {
+      "step": 2,
+      "text": "Blend the onion, ginger and garlic with 2½ tbsp water until smooth, about 1 minute, scraping down the jar once or twice."
+    },
+    {
+      "step": 3,
+      "text": "Toast the sliced almonds in the dry Dutch oven over medium heat, stirring, until light golden, 2 to 3 minutes. Tip them onto a plate at once so they stop browning."
+    },
+    {
+      "step": 4,
+      "text": "Spray the same pot, set it over medium-high heat for 2 minutes, then add the chicken in a single layer. Stir every minute until golden outside, about 5 minutes; it is not cooked through yet. Lift it onto a clean plate."
+    },
+    {
+      "step": 5,
+      "text": "Lower the heat to medium. Add the onion paste, cinnamon stick and cardamom and cook, scraping up the browned bits, until fragrant and no longer smelling of raw onion, 2 to 3 minutes. Stir in the curry paste and cook 1 minute more."
+    },
+    {
+      "step": 6,
+      "text": "Meanwhile, bring a saucepan of lightly salted water to a boil over high heat, about 8 minutes, trimming the green beans as it heats. Boil them until tender but still bright green, 4 to 5 minutes, then drain."
+    },
+    {
+      "step": 7,
+      "text": "Whisk the broth and almond flour into the pot until smooth, then add back the chicken and its juices. Bring to a gentle simmer and cook uncovered, stirring now and then, until the thickest cube reads 165°F (74°C) and the sauce coats a spoon, about 10 minutes."
+    },
+    {
+      "step": 8,
+      "text": "Heat the rice pouches in the microwave one at a time as the package directs, about 90 seconds each."
+    },
+    {
+      "step": 9,
+      "text": "Take the pot off the heat and remove the cinnamon stick. Stir in the chutney and yogurt; adding yogurt off the heat stops it from curdling into grainy bits."
+    },
+    {
+      "step": 10,
+      "text": "Serve the korma with the rice and green beans, scatter the toasted almonds over and pass red pepper flakes at the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-high then simmer · Sear 5 min · Simmer 10 min",
+    "done_when": "Chicken 165°F (74°C) in the thickest piece; sauce coats a spoon",
+    "gear": "Dutch oven + blender + saucepan for beans + microwave for rice"
+  },
+  "cook_stages": [
+    {
+      "stage": "Toast almonds",
+      "heat": "Dutch oven, medium, dry",
+      "time": "2–3 min",
+      "done_when": "Light golden"
+    },
+    {
+      "stage": "Sear chicken",
+      "heat": "Dutch oven, medium-high",
+      "time": "5 min",
+      "done_when": "Golden outside; not cooked through yet"
+    },
+    {
+      "stage": "Cook onion paste + spices",
+      "heat": "Dutch oven, medium",
+      "time": "2–3 min + 1 min with korma paste",
+      "done_when": "Fragrant; raw onion smell gone"
+    },
+    {
+      "stage": "Simmer korma",
+      "heat": "Dutch oven, simmer, uncovered",
+      "time": "10 min",
+      "done_when": "Chicken 165°F (74°C); sauce coats a spoon"
+    },
+    {
+      "stage": "Boil green beans",
+      "heat": "Saucepan, high boil",
+      "time": "4–5 min",
+      "done_when": "Tender, still bright green"
+    },
+    {
+      "stage": "Heat rice",
+      "heat": "Microwave, high",
+      "time": "~90 sec per pouch",
+      "done_when": "Hot through"
+    }
+  ],
+  "tips": [
+    "If the sauce is still thin after 10 minutes, simmer 2 to 3 minutes longer before the yogurt goes in.",
+    "Refrigerate leftovers up to 3 days. Reheat gently over medium-low with a splash of water; boiling can split the yogurt.",
+    "Whole cardamom works too: crush 1 tsp pods under the flat of a knife and remove them along with the cinnamon stick."
+  ],
+  "variations": [
+    "Use boneless chicken thighs and simmer 12 to 15 minutes.",
+    "Lower carb: serve over riced cauliflower in place of the rice, or add a second vegetable.",
+    "A mild jarred curry paste can stand in for korma paste; it is a little hotter.",
+    "For more heat, stir a pinch of cayenne into individual portions."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "pacharanero/recipes",
+    "source_urls": [
+      "https://github.com/pacharanero/recipes/blob/main/recipes/savoury/quick-chicken-korma.md"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/quick-chicken-korma/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from pacharanero/recipes",
+  "total_text": "35 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "tree nuts"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "name": "Baked Chicken Parmesan",
+  "slug": "baked-chicken-parmesan",
+  "description": "Chicken breasts coated in seasoned breadcrumbs and Parmesan, baked, then topped with marinara and melted mozzarella.",
+  "serves": 5,
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 25,
+    "total_time_min": 47,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "oven-standard",
+    "sheet-pan"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "boneless, skinless chicken breasts",
+      "qty": "5",
+      "group": "Chicken",
+      "prep": "boneless, skinless",
+      "display": "5 boneless, skinless chicken breasts, boneless, skinless",
+      "qty_num": 5.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "Italian-style breadcrumbs",
+      "qty": "1 cup",
+      "group": "Coating",
+      "display": "1 cup Italian-style breadcrumbs",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "grated Parmesan cheese",
+      "qty": "½ cup",
+      "group": "Coating",
+      "display": "½ cup grated Parmesan cheese",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1 teaspoon",
+      "group": "Coating",
+      "display": "1 teaspoon garlic powder",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "Italian seasoning",
+      "qty": "1 teaspoon",
+      "group": "Coating",
+      "display": "1 teaspoon Italian seasoning",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ teaspoon",
+      "group": "Coating",
+      "display": "½ teaspoon salt",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ teaspoon",
+      "group": "Coating",
+      "display": "½ teaspoon black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "eggs",
+      "qty": "2",
+      "group": "Egg wash",
+      "display": "2 eggs",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "2 tablespoons",
+      "group": "Egg wash",
+      "display": "2 tablespoons milk",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "marinara sauce",
+      "qty": "1 cup",
+      "group": "Topping",
+      "display": "1 cup marinara sauce",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "shredded mozzarella cheese",
+      "qty": "1½ cups",
+      "group": "Topping",
+      "display": "1½ cups shredded mozzarella cheese",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tablespoons",
+      "group": "Chicken",
+      "prep": "for drizzling",
+      "display": "2 tablespoons olive oil, for drizzling",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "roasted red potatoes",
+      "qty": "as a side",
+      "group": "To serve",
+      "optional": true,
+      "display": "as a side roasted red potatoes (optional)",
+      "scalable": false
+    },
+    {
+      "item": "garlic bread or a simple salad",
+      "qty": "as a side",
+      "group": "To serve",
+      "optional": true,
+      "display": "as a side garlic bread or a simple salad (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 400°F (205°C). Line a baking sheet with parchment or grease it lightly."
+    },
+    {
+      "step": 2,
+      "text": "Whisk the eggs and milk together in a shallow bowl."
+    },
+    {
+      "step": 3,
+      "text": "In a second shallow bowl, stir together the breadcrumbs, Parmesan, garlic powder, Italian seasoning, salt and pepper."
+    },
+    {
+      "step": 4,
+      "text": "Dip each breast in the egg mixture, let the excess drip off, then press it into the crumbs to coat both sides."
+    },
+    {
+      "step": 5,
+      "text": "Lay the chicken on the baking sheet and drizzle it with the olive oil."
+    },
+    {
+      "step": 6,
+      "text": "Bake until the chicken reaches 160°F (71°C) in the thickest part, about 20 minutes. It climbs to the safe 165°F (74°C) as it rests."
+    },
+    {
+      "step": 7,
+      "text": "Take the pan out and spoon the marinara over each piece."
+    },
+    {
+      "step": 8,
+      "text": "Scatter the mozzarella evenly over the sauce."
+    },
+    {
+      "step": 9,
+      "text": "Bake until the cheese is melted and bubbling, about 5 minutes more."
+    },
+    {
+      "step": 10,
+      "text": "Rest 5 minutes before serving."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 400°F (205°C) · Bake 20 min + 5 min with cheese · Rest 5 min",
+    "done_when": "160°F (71°C) in the thickest part, rising to 165°F (74°C) as it rests; cheese melted and bubbly",
+    "gear": "baking sheet (parchment-lined or greased) + 2 shallow bowls"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bake breaded chicken",
+      "heat": "Oven 400°F (205°C)",
+      "time": "20 min",
+      "done_when": "160°F (71°C) in the thickest part"
+    },
+    {
+      "stage": "Bake with sauce and cheese",
+      "heat": "Oven 400°F (205°C)",
+      "time": "5 min",
+      "done_when": "Cheese melted and bubbly"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Cheese settled; juices stay in"
+    }
+  ],
+  "tips": [
+    "For a browner top, broil 1 to 2 minutes after the cheese melts, watching closely.",
+    "Thick breasts cook more evenly if you slice them in half horizontally first; start checking the temperature a few minutes early."
+  ],
+  "variations": [
+    "Lower carb: use almond flour in place of the breadcrumbs and a no-sugar-added marinara."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/baked-chicken-parmesan/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "47 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

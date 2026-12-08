@@ -1,0 +1,191 @@
+{
+  "name": "Roast Pork Tenderloin with Maple Glaze",
+  "slug": "roast-pork-tenderloin-with-maple-glaze",
+  "description": "Pork tenderloins browned on the stove, then roasted in the same skillet with a spiced maple glaze until just pink inside.",
+  "serves": 6,
+  "cook_temp_f": 450,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 25,
+    "total_time_min": 35,
+    "active_time_min": 20,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "oven-standard",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "pork-tenderloin"
+  ],
+  "tags": [
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "pork tenderloin",
+      "qty": "1 package (2 lb)",
+      "group": "Pork",
+      "prep": "2 tenderloins, about 1 lb each, silverskin removed",
+      "display": "1 package (2 lb) pork tenderloin, 2 tenderloins, about 1 lb each, silverskin removed",
+      "qty_num": 1.0,
+      "qty_unit": "package",
+      "scalable": false
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "group": "Pork",
+      "display": "1 tsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "group": "Pork",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "group": "Pork",
+      "display": "1 tbsp vegetable oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "maple syrup",
+      "qty": "1 cup",
+      "group": "Glaze",
+      "display": "1 cup maple syrup",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "ground cinnamon",
+      "qty": "1/2 tsp",
+      "group": "Glaze",
+      "display": "1/2 tsp ground cinnamon",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground cloves",
+      "qty": "1/4 tsp",
+      "group": "Glaze",
+      "display": "1/4 tsp ground cloves",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "1/8 tsp",
+      "group": "Glaze",
+      "optional": true,
+      "display": "1/8 tsp cayenne pepper (optional)",
+      "qty_num": 0.125,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set a rack in the lower-middle position and heat the oven to 450°F (230°C). Remove the silverskin: slide a thin knife under the shiny membrane, angle the blade slightly up, and saw gently along. Pat the pork dry and season with the salt and pepper. Stir the maple syrup, cinnamon, cloves and cayenne together in a bowl."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oil in a 12-inch oven-safe skillet over medium-high heat until it just starts to smoke. Brown the tenderloins on all sides, about 10 minutes, and move them to a plate."
+    },
+    {
+      "step": 3,
+      "text": "Pour off the fat. Pour the glaze into the hot skillet and stir, scraping up the browned bits, until it bubbles and thickens slightly, about 30 seconds. Return the pork and turn it to coat."
+    },
+    {
+      "step": 4,
+      "text": "Roast in the skillet, turning the pork and brushing it with the glaze halfway, until the thickest part reads 145°F (63°C), about 12 minutes. If the glaze starts to scorch, stir 1/4 cup warm water into the pan."
+    },
+    {
+      "step": 5,
+      "text": "Move the pork to a cutting board, tent with foil and let rest 5 minutes. Slice and serve with the glaze from the pan."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 450°F (230°C) · Roast 12 min · Rest 5 min",
+    "done_when": "Thickest part 145°F (63°C); faint pink center",
+    "gear": "12-inch oven-safe skillet + instant-read thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown",
+      "heat": "Skillet, medium-high",
+      "time": "~10 min",
+      "done_when": "Browned all over"
+    },
+    {
+      "stage": "Glaze",
+      "heat": "Skillet, medium-high",
+      "time": "~30 sec",
+      "done_when": "Bubbling, slightly thick"
+    },
+    {
+      "stage": "Roast",
+      "heat": "Oven 450°F (230°C)",
+      "time": "~12 min",
+      "done_when": "145°F (63°C)"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Juices settled"
+    }
+  ],
+  "tips": [
+    "Pork at 145°F (63°C) with a short rest is safe and will look faintly pink; past 150°F (66°C) the lean tenderloin turns dry.",
+    "For juicier pork, brine the tenderloins in 3 tbsp table salt dissolved in 1 1/2 quarts cold water for 30 minutes to 1 hour, then pat dry and skip the salt. Do not brine pork labeled enhanced.",
+    "No oven-safe skillet: brown in any skillet, then roast the pork and glaze in a 13x9 pan."
+  ],
+  "variations": [
+    "Spicy honey glaze: use 3/4 cup honey, 1/3 cup lime juice, 1 tsp minced chipotle in adobo and 1 1/2 tsp ground cumin. Simmer it in the skillet about 2 minutes.",
+    "Apricot-orange glaze: use 1 cup apricot preserves, 1/2 cup orange juice, 1/4 cup quartered dried apricots and 3 tbsp lemon juice. Simmer it about 3 minutes."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/roast-pork-tenderloin-with-maple-glaze/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "35 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

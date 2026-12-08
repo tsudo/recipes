@@ -1,0 +1,316 @@
+{
+  "name": "Sheet-Pan Shrimp Fajitas",
+  "slug": "sheet-pan-shrimp-fajitas",
+  "description": "Shrimp and sliced peppers and onion roasted on one sheet pan with a chili-cumin rub, served in warm tortillas with lime.",
+  "serves": 4,
+  "cook_temp_f": 425,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "total_time_min": 40,
+    "active_time_min": 20
+  },
+  "equipment": [
+    "sheet-pan",
+    "oven-standard",
+    "microwave"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "shrimp"
+  ],
+  "main_veg": [
+    "bell-pepper",
+    "onion"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "frozen raw shrimp",
+      "qty": "1½ lb (about ¾ of a 2 lb bag)",
+      "group": "Shrimp",
+      "prep": "large (21/25 or 26/30 per lb), peeled and deveined, tails off",
+      "display": "1½ lb (about ¾ of a 2 lb bag) frozen raw shrimp, large (21/25 or 26/30 per lb), peeled and deveined, tails off",
+      "qty_num": 1.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "lime",
+      "qty": "2",
+      "group": "Shrimp",
+      "prep": "juice of 1 for the shrimp; the other cut into wedges",
+      "display": "2 lime, juice of 1 for the shrimp; the other cut into wedges",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "3 tbsp",
+      "group": "Vegetables",
+      "prep": "2 tbsp for the vegetables, 1 tbsp for the shrimp",
+      "display": "3 tbsp olive oil, 2 tbsp for the vegetables, 1 tbsp for the shrimp",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "bell peppers",
+      "qty": "3",
+      "group": "Vegetables",
+      "prep": "mixed colors, cut into ½-inch strips",
+      "display": "3 bell peppers, mixed colors, cut into ½-inch strips",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1 large",
+      "group": "Vegetables",
+      "prep": "sliced into thin half-moons",
+      "display": "1 large yellow onion, sliced into thin half-moons",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chili powder",
+      "qty": "2 tsp",
+      "group": "Seasoning",
+      "display": "2 tsp chili powder",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1½ tsp",
+      "group": "Seasoning",
+      "prep": "ground",
+      "display": "1½ tsp cumin, ground",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "1 tsp",
+      "group": "Seasoning",
+      "prep": "smoked if you have it",
+      "display": "1 tsp paprika, smoked if you have it",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1 tsp",
+      "group": "Seasoning",
+      "display": "1 tsp garlic powder",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "onion powder",
+      "qty": "½ tsp",
+      "group": "Seasoning",
+      "display": "½ tsp onion powder",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "½ tsp",
+      "group": "Seasoning",
+      "display": "½ tsp dried oregano",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "1 tsp",
+      "group": "Seasoning",
+      "display": "1 tsp kosher salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "flour tortillas",
+      "qty": "8 fajita-size (8-inch)",
+      "group": "To serve",
+      "display": "8 fajita-size (8-inch) flour tortillas",
+      "qty_num": 8.0,
+      "qty_unit": "fajita",
+      "scalable": true
+    },
+    {
+      "item": "Mexican-style shredded cheese",
+      "qty": "1 cup",
+      "group": "To serve",
+      "display": "1 cup Mexican-style shredded cheese",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sour cream",
+      "qty": "½ cup",
+      "group": "To serve",
+      "display": "½ cup sour cream",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "salsa",
+      "qty": "½ cup",
+      "group": "To serve",
+      "display": "½ cup salsa",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "jalapeño",
+      "qty": "1",
+      "group": "To serve",
+      "prep": "sliced, for the table",
+      "display": "1 jalapeño, sliced, for the table",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "nonstick spray",
+      "qty": "for the pan",
+      "group": "To serve",
+      "prep": "for the pan",
+      "display": "for the pan nonstick spray, for the pan",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Thaw the shrimp overnight in a covered bowl in the fridge, or the same day in a colander under cold running water, tossing now and then, 5 to 10 minutes, until they bend easily. Never use warm water or the counter. Peel any with shells left on."
+    },
+    {
+      "step": 2,
+      "text": "Put a rack in the upper-middle of the oven and heat it to 425°F (220°C). Cover a rimmed baking sheet with foil and spray it."
+    },
+    {
+      "step": 3,
+      "text": "Mix the spices and salt in a small bowl. Cut the peppers into ½-inch strips and the onion into thin half-moons, toss them on the pan with 2 tbsp oil and two-thirds of the spice mix, and spread them out in one layer."
+    },
+    {
+      "step": 4,
+      "text": "Roast the vegetables until they soften and brown at the edges, about 12 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Meanwhile, pat the shrimp very dry (wet shrimp steam rather than roast) and toss them with 1 tbsp oil, the rest of the spice mix and the juice of 1 lime."
+    },
+    {
+      "step": 6,
+      "text": "Stir the vegetables, nestle the shrimp among them in one layer and roast until the shrimp are pink, opaque and 145°F (63°C), curled into a loose C, 6 to 8 minutes. A tight O means overcooked."
+    },
+    {
+      "step": 7,
+      "text": "Warm the tortillas in a damp paper towel in the microwave for 30 to 45 seconds, or in foil in the oven for the last 5 minutes."
+    },
+    {
+      "step": 8,
+      "text": "Serve the shrimp and vegetables with the tortillas, cheese, sour cream, salsa and lime wedges, with the jalapeño and hot sauce on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 425°F (220°C) · Vegetables 12 min · Shrimp 6–8 min more",
+    "done_when": "Shrimp pink and opaque, curled into a loose C",
+    "gear": "Rimmed sheet pan lined with foil + colander for thawing"
+  },
+  "cook_stages": [
+    {
+      "stage": "Thaw shrimp",
+      "heat": "— (fridge overnight, or cold running water)",
+      "time": "12–24 hr, or 5–10 min",
+      "done_when": "Shrimp bend easily"
+    },
+    {
+      "stage": "Preheat",
+      "heat": "Oven 425°F (220°C)",
+      "time": "~15 min",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Roast vegetables",
+      "heat": "Oven 425°F (220°C)",
+      "time": "12 min",
+      "done_when": "Softening, browned at the edges"
+    },
+    {
+      "stage": "Roast shrimp",
+      "heat": "Oven 425°F (220°C)",
+      "time": "6–8 min",
+      "done_when": "Pink, opaque, loose C shape"
+    },
+    {
+      "stage": "Warm tortillas",
+      "heat": "Microwave, high (or oven 425°F (220°C) in foil)",
+      "time": "30–45 sec (or 5 min)",
+      "done_when": "Soft and pliable"
+    }
+  ],
+  "tips": [
+    "Leftover shrimp keeps 2 to 3 days in the fridge, the vegetables 3 to 4. Warm shrimp for no more than a minute or two or it turns rubbery.",
+    "Thawing overnight in the fridge is the most even method; warm water starts cooking the outside.",
+    "Peeled, deveined shrimp saves about 10 minutes of prep."
+  ],
+  "variations": [
+    "Chicken: use 1½ lb chicken breast in thin strips, roasted with the vegetables from the start until 165°F (74°C), 18 to 20 minutes.",
+    "Lower carb: serve over chopped romaine or cauliflower rice instead of tortillas.",
+    "Spicier: add ¼ tsp cayenne to the spice mix."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "Laylita's Recipes, Seafood Nutrition Partnership and Eating on a Dime",
+    "source_urls": [
+      "https://www.laylita.com/recipes/wprm_print/sheet-pan-shrimp-fajitas",
+      "https://seafoodnutrition.org/project/sheetpan-shrimp-fajitas",
+      "https://www.eatingonadime.com/sheet-pan-shrimp-fajitas-recipe/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/sheet-pan-shrimp-fajitas/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by Laylita's Recipes, Seafood Nutrition Partnership and Eating on a Dime",
+  "total_text": "40 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "shellfish",
+    "wheat"
+  ],
+  "safety": [
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

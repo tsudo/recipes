@@ -1,0 +1,235 @@
+{
+  "name": "Mexican-Style Steak Burrito Bowls",
+  "slug": "mexican-style-steak-burrito-bowls",
+  "description": "Lime rice topped with chipotle-seasoned seared steak strips and a fresh tomato and scallion salsa.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "total_time_min": 45,
+    "active_time_min": 25
+  },
+  "equipment": [
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "mexican",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "sirloin-steak-tips"
+  ],
+  "main_veg": [
+    "tomatoes"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "white rice",
+      "qty": "1 1/2 cups",
+      "group": "Rice",
+      "prep": "long-grain, rinsed",
+      "display": "1 1/2 cups white rice, long-grain, rinsed",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "2 1/4 cups",
+      "group": "Rice",
+      "display": "2 1/4 cups water",
+      "qty_num": 2.25,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "2 tsp",
+      "group": "Rice",
+      "prep": "1 tsp for the rice, 1/2 tsp for the salsa, 1/2 tsp for the beef",
+      "display": "2 tsp salt, 1 tsp for the rice, 1/2 tsp for the salsa, 1/2 tsp for the beef",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "lime juice",
+      "qty": "2 tbsp",
+      "group": "Rice",
+      "prep": "from 2 limes; 1 tbsp for the rice, 1 tbsp for the salsa",
+      "display": "2 tbsp lime juice, from 2 limes; 1 tbsp for the rice, 1 tbsp for the salsa",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "cherry tomatoes",
+      "qty": "12 oz",
+      "group": "Salsa",
+      "prep": "quartered",
+      "display": "12 oz cherry tomatoes, quartered",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "scallions",
+      "qty": "5",
+      "group": "Salsa",
+      "prep": "thinly sliced",
+      "display": "5 scallions, thinly sliced",
+      "qty_num": 5.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh cilantro",
+      "qty": "1/4 cup",
+      "group": "Salsa",
+      "prep": "minced",
+      "display": "1/4 cup fresh cilantro, minced",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "3 tbsp",
+      "group": "Salsa",
+      "prep": "2 tsp for the salsa, 1 tsp for the beef, 2 tbsp for searing",
+      "display": "3 tbsp vegetable oil, 2 tsp for the salsa, 1 tsp for the beef, 2 tbsp for searing",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "group": "Salsa",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "sirloin steak tips",
+      "qty": "1 lb",
+      "group": "Beef",
+      "prep": "trimmed, cut into strips and sliced thin across the grain",
+      "display": "1 lb sirloin steak tips, trimmed, cut into strips and sliced thin across the grain",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "chipotle chile powder",
+      "qty": "2 tsp",
+      "group": "Beef",
+      "prep": "or regular chili powder",
+      "display": "2 tsp chipotle chile powder, or regular chili powder",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "avocado",
+      "qty": "1",
+      "group": "To serve",
+      "optional": true,
+      "prep": "diced",
+      "display": "1 avocado, diced (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "Monterey Jack cheese",
+      "qty": "1 cup",
+      "group": "To serve",
+      "optional": true,
+      "prep": "shredded",
+      "display": "1 cup Monterey Jack cheese, shredded (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Bring the rice, water and 1 tsp salt to a boil in a medium saucepan. Cover, drop the heat to low and cook 20 minutes, until the rice has soaked up all the water. Fluff with a fork, fold in 1 tbsp lime juice, and cover to keep warm."
+    },
+    {
+      "step": 2,
+      "text": "Toss the tomatoes, scallions, cilantro, 2 tsp oil, the remaining 1 tbsp lime juice, 1/2 tsp salt and 1/4 tsp pepper in a bowl. Set aside."
+    },
+    {
+      "step": 3,
+      "text": "Toss the beef with 1 tsp oil, the chipotle powder, 1/2 tsp salt and 1/4 tsp pepper."
+    },
+    {
+      "step": 4,
+      "text": "Get 1 tbsp oil smoking-hot in a 12-inch nonstick skillet on high. Add half the beef, spread it out and leave it 1 minute, then stir until browned, about 2 minutes more. Move it to a bowl. Repeat with the last 1 tbsp oil and the rest of the beef."
+    },
+    {
+      "step": 5,
+      "text": "Divide the rice among 4 bowls. Top with the beef and its juices, the salsa, and the avocado and cheese if using."
+    }
+  ],
+  "cook_card": {
+    "headline": "Saucepan, low · Rice 20 min · Skillet, high · Beef 3 min per batch",
+    "done_when": "Rice tender; beef browned",
+    "gear": "Medium saucepan with lid + 12-inch nonstick skillet"
+  },
+  "cook_stages": [
+    {
+      "stage": "Rice",
+      "heat": "Saucepan, low, covered",
+      "time": "~20 min",
+      "done_when": "Water absorbed"
+    },
+    {
+      "stage": "Sear beef",
+      "heat": "Skillet, high",
+      "time": "2 x ~3 min",
+      "done_when": "Browned"
+    }
+  ],
+  "tips": [
+    "Serve with lime wedges, sour cream and hot sauce at the table.",
+    "Chipotle powder is smoky and moderately hot; chili powder is milder."
+  ],
+  "variations": [
+    "Chicken: use 1 lb boneless, skinless chicken thighs, sliced thin, cooked until no longer pink. (Added.)",
+    "Black beans: add a can (15 oz) of rinsed, warmed black beans to the bowls. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/mexican-style-steak-burrito-bowls/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

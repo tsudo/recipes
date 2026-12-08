@@ -1,0 +1,289 @@
+{
+  "name": "White Chicken Chili",
+  "slug": "white-chicken-chili",
+  "description": "Shredded chicken and cannellini beans in a green chile broth thickened with a puree of the beans and vegetables, brightened with lime and cilantro.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 25,
+    "cook_time_min": 60,
+    "total_time_min": 85,
+    "active_time_min": 45
+  },
+  "equipment": [
+    "dutch-oven",
+    "blender",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast-bone-in"
+  ],
+  "main_veg": [
+    "poblano",
+    "beans"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "bone-in split chicken breasts",
+      "qty": "3 lb",
+      "prep": "trimmed",
+      "display": "3 lb bone-in split chicken breasts, trimmed",
+      "qty_num": 3.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 1/2 tsp",
+      "prep": "1 tsp for the chicken, 1/2 tsp for the vegetables",
+      "display": "1 1/2 tsp salt, 1 tsp for the chicken, 1/2 tsp for the vegetables",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "display": "1 tbsp vegetable oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "poblano chiles",
+      "qty": "3",
+      "prep": "stemmed, seeded and cut into large pieces",
+      "display": "3 poblano chiles, stemmed, seeded and cut into large pieces",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "Anaheim chiles",
+      "qty": "3",
+      "prep": "New Mexican or Anaheim, stemmed, seeded and cut into large pieces",
+      "display": "3 Anaheim chiles, New Mexican or Anaheim, stemmed, seeded and cut into large pieces",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "2",
+      "prep": "cut into large pieces",
+      "display": "2 onion, cut into large pieces",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "jalapeño chiles",
+      "qty": "3",
+      "prep": "stemmed and minced, seeds saved",
+      "display": "3 jalapeño chiles, stemmed and minced, seeds saved",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "6",
+      "prep": "minced",
+      "display": "6 garlic cloves, minced",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1 tbsp",
+      "prep": "ground",
+      "display": "1 tbsp cumin, ground",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "ground coriander",
+      "qty": "1 1/2 tsp",
+      "display": "1 1/2 tsp ground coriander",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cannellini beans",
+      "qty": "2 cans (15 oz)",
+      "prep": "rinsed",
+      "display": "2 cans (15 oz) cannellini beans, rinsed",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "chicken broth",
+      "qty": "3 cups",
+      "display": "3 cups chicken broth",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "lime juice",
+      "qty": "3 tbsp",
+      "prep": "from 2 limes",
+      "display": "3 tbsp lime juice, from 2 limes",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh cilantro",
+      "qty": "1/4 cup",
+      "prep": "minced",
+      "display": "1/4 cup fresh cilantro, minced",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "scallions",
+      "qty": "4",
+      "prep": "thinly sliced",
+      "display": "4 scallions, thinly sliced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "sour cream",
+      "qty": "1 cup",
+      "optional": true,
+      "prep": "to serve",
+      "display": "1 cup sour cream, to serve (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "tortilla chips",
+      "qty": "1 bag (13 oz)",
+      "optional": true,
+      "prep": "to serve",
+      "display": "1 bag (13 oz) tortilla chips, to serve (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Pat the chicken dry and season with 1 tsp salt and the pepper. Get the oil smoking-hot in a Dutch oven on medium-high. Sear the chicken until deep golden, about 3 minutes a side. Move it to a plate, then pull off and discard the skin."
+    },
+    {
+      "step": 2,
+      "text": "While the chicken browns, chop the poblanos, Anaheims and onions into 1/4-inch pieces, about the texture of chunky salsa. Mince the jalapeños and keep their seeds in a small bowl."
+    },
+    {
+      "step": 3,
+      "text": "Pour off all but 1 tbsp fat from the pot. Add two-thirds of the minced jalapeños, the chopped chiles and onions, the garlic, cumin, coriander and 1/2 tsp salt. Put the lid on and let the vegetables sweat on medium for about 10 minutes, stirring now and then, until soft. Take the pot off the heat."
+    },
+    {
+      "step": 4,
+      "text": "Put 1 cup of the cooked vegetables, 1 cup of the beans and 1 cup of the broth in a blender. Blend until smooth, about 30 seconds, with the lid's center cap removed and a towel over the opening so steam can escape. Stir the puree back into the pot; it thickens the chili."
+    },
+    {
+      "step": 5,
+      "text": "Add the remaining 2 cups broth and the chicken with its juices, bring to a boil, and drop to medium-low with the lid on. Keep it at a gentle bubble until the thickest part of the chicken reads 165°F (74°C), about 18 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Move the chicken to a cutting board. Stir the rest of the beans into the pot and simmer uncovered until the chili thickens slightly, about 10 minutes. While it simmers, shred the chicken into bite-size pieces and discard the bones."
+    },
+    {
+      "step": 7,
+      "text": "Stir in the chicken, lime juice, cilantro, scallions and the remaining jalapeño, and give it 2 minutes to heat through. Taste for salt and pepper, adding jalapeño seeds for more heat. Serve with sour cream and tortilla chips."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-low · Simmer covered 18 min · Thicken 10 min",
+    "done_when": "Chicken 165°F (74°C); chili slightly thickened",
+    "gear": "Dutch oven + blender"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown chicken",
+      "heat": "Dutch oven, medium-high",
+      "time": "~6 min",
+      "done_when": "Well browned"
+    },
+    {
+      "stage": "Soften vegetables",
+      "heat": "Dutch oven, medium, covered",
+      "time": "~10 min",
+      "done_when": "Soft"
+    },
+    {
+      "stage": "Simmer chicken",
+      "heat": "Dutch oven, medium-low, covered",
+      "time": "~18 min",
+      "done_when": "Chicken 165°F (74°C)"
+    },
+    {
+      "stage": "Thicken",
+      "heat": "Dutch oven, medium-low",
+      "time": "~10 min",
+      "done_when": "Slightly thickened"
+    }
+  ],
+  "tips": [
+    "Heat lives in the jalapeño seeds and ribs. For a mild pot, use 1 jalapeño and leave out the seeds; pass hot sauce instead.",
+    "Keeps 3 days in the fridge or 2 months frozen; add a little water when reheating."
+  ],
+  "variations": [
+    "Turkey: use one 2 1/2 lb bone-in turkey breast in place of the chicken and simmer it bone side down until 165°F (74°C), about 30 minutes."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/white-chicken-chili/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "1 hr 25 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

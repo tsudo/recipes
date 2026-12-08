@@ -1,0 +1,251 @@
+{
+  "name": "Coconut Lentils with Rice",
+  "slug": "coconut-lentils-with-rice",
+  "description": "Brown or green lentils simmered with ginger, garlic, green onions and turmeric, finished with tomato, coconut and mint and served with rice and yogurt.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 40,
+    "total_time_min": 60,
+    "active_time_min": 25
+  },
+  "equipment": [
+    "dutch-oven",
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "indian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "lentils"
+  ],
+  "main_veg": [
+    "tomatoes",
+    "green onions"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "prep": "canola or vegetable",
+      "display": "1 tbsp vegetable oil, canola or vegetable",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "6",
+      "prep": "chopped (about 1 bunch)",
+      "display": "6 green onions, chopped (about 1 bunch)",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1 tbsp",
+      "prep": "minced (about a 2-inch piece)",
+      "display": "1 tbsp fresh ginger, minced (about a 2-inch piece)",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "prep": "minced",
+      "display": "2 garlic cloves, minced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "dried lentils",
+      "qty": "1½ cups",
+      "prep": "brown or green, rinsed",
+      "display": "1½ cups dried lentils, brown or green, rinsed",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "ground turmeric",
+      "qty": "1 tsp",
+      "display": "1 tsp ground turmeric",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "display": "½ tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable broth",
+      "qty": "5½ cups",
+      "prep": "or stock",
+      "display": "5½ cups vegetable broth, or stock",
+      "qty_num": 5.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "tomatoes",
+      "qty": "2",
+      "prep": "large, chopped",
+      "display": "2 tomatoes, large, chopped",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "flaked coconut",
+      "qty": "½ cup",
+      "prep": "sweetened or unsweetened",
+      "display": "½ cup flaked coconut, sweetened or unsweetened",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fresh mint",
+      "qty": "2 tbsp",
+      "prep": "minced",
+      "display": "2 tbsp fresh mint, minced",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "white rice",
+      "qty": "1 cup",
+      "prep": "uncooked; makes about 3 cups cooked",
+      "display": "1 cup white rice, uncooked; makes about 3 cups cooked",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "plain Greek yogurt",
+      "qty": "⅓ cup",
+      "display": "⅓ cup plain Greek yogurt",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "crushed red pepper flakes",
+      "qty": "¼ tsp",
+      "prep": "for the table",
+      "display": "¼ tsp crushed red pepper flakes, for the table",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Chop the green onions, white and green parts. Scrape the skin off the ginger with the edge of a spoon, then mince it along with the garlic. Chop the tomatoes and mince the mint. Rinse the lentils in a strainer under cold water, picking out any small stones."
+    },
+    {
+      "step": 2,
+      "text": "Warm the oil in a Dutch oven over medium heat. Cook the green onions, ginger and garlic, stirring, until the onions soften and smell fragrant, about 3 minutes; keep the garlic from browning."
+    },
+    {
+      "step": 3,
+      "text": "Add the lentils, turmeric, salt and broth, raise the heat to high and bring to a boil, about 5 minutes. Cover, lower the heat and simmer 30 minutes, stirring every 10, until the lentils are tender through but still whole."
+    },
+    {
+      "step": 4,
+      "text": "Meanwhile, combine the rice, 2 cups water and a pinch of salt in a saucepan and bring to a boil over high heat, about 3 minutes. Cover and cook on low for 18 minutes, then take it off the heat and leave it covered 5 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Turn off the heat under the lentils and stir in the tomatoes, coconut and mint."
+    },
+    {
+      "step": 6,
+      "text": "Spoon the lentils into bowls with about ½ cup rice alongside and a spoonful of yogurt on top. Pass the pepper flakes at the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium then low · Soften aromatics 3 min · Covered simmer 30 min",
+    "done_when": "Lentils soft all the way through but still holding their shape",
+    "gear": "Dutch oven + saucepan for the rice"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soften aromatics",
+      "heat": "Dutch oven, medium",
+      "time": "3 min",
+      "done_when": "Onions soft; fragrant"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, high",
+      "time": "~5 min",
+      "done_when": "Full boil"
+    },
+    {
+      "stage": "Simmer lentils",
+      "heat": "Dutch oven, low, covered",
+      "time": "30 min",
+      "done_when": "Lentils soft through, still whole"
+    },
+    {
+      "stage": "Cook rice",
+      "heat": "Saucepan, high then low, covered",
+      "time": "3 min + 18 min + 5 min rest",
+      "done_when": "Water absorbed; rice tender"
+    }
+  ],
+  "tips": [
+    "Brown or green lentils hold their shape; red lentils break down to mush in 30 minutes.",
+    "The lentils thicken as they stand; loosen them with a splash of broth when reheating. They keep 5 days in the fridge.",
+    "Leftovers make a quick soup: thin with 1 cup broth, simmer 5 minutes and stir in a handful of spinach."
+  ],
+  "variations": [
+    "More protein: stir 2 cups cooked chicken in with the tomatoes and heat through, 3 minutes.",
+    "Unsweetened coconut flakes keep the dish less sweet.",
+    "Chicken broth works in place of vegetable broth.",
+    "Lower carb: serve over cauliflower rice, or use half the rice."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/coconut-lentils-with-rice/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/coconut-lentils-with-rice/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "1 hr",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

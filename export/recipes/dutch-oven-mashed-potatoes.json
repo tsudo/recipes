@@ -1,0 +1,168 @@
+{
+  "name": "Dutch Oven Mashed Potatoes",
+  "slug": "dutch-oven-mashed-potatoes",
+  "description": "Russet potatoes simmered with garlic in a Dutch oven, then mashed with butter, sour cream and half-and-half.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "total_time_min": 50
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "potatoes"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "russet potatoes",
+      "qty": "4 pounds",
+      "prep": "peeled and cut into 1-inch cubes",
+      "display": "4 pounds russet potatoes, peeled and cut into 1-inch cubes",
+      "qty_num": 4.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "garlic",
+      "qty": "4 cloves",
+      "prep": "peeled",
+      "display": "4 cloves garlic, peeled",
+      "qty_num": 4.0,
+      "qty_unit": "cloves",
+      "scalable": true
+    },
+    {
+      "item": "unsalted butter",
+      "qty": "½ cup",
+      "prep": "cubed, at room temperature",
+      "display": "½ cup unsalted butter, cubed, at room temperature",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sour cream",
+      "qty": "1 cup",
+      "prep": "at room temperature",
+      "display": "1 cup sour cream, at room temperature",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "half and half",
+      "qty": "1 cup",
+      "prep": "at room temperature",
+      "display": "1 cup half and half, at room temperature",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt and freshly ground black pepper",
+      "qty": "to taste",
+      "display": "to taste kosher salt and freshly ground black pepper",
+      "scalable": false
+    },
+    {
+      "item": "fresh chives",
+      "qty": "2 tablespoons",
+      "optional": true,
+      "prep": "chopped, for garnish",
+      "display": "2 tablespoons fresh chives, chopped, for garnish (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Put the potatoes and garlic in a Dutch oven, cover with cold salted water by 1 inch and bring to a boil. Lower the heat, cover and simmer until a fork slides in with little resistance, about 15 minutes. Drain well and return them to the pot over low heat."
+    },
+    {
+      "step": 2,
+      "text": "Stir with a wooden spoon until the steam stops and the potatoes look dry, about 1 minute."
+    },
+    {
+      "step": 3,
+      "text": "Move the potatoes and garlic to a large bowl and mash them until smooth."
+    },
+    {
+      "step": 4,
+      "text": "Add the butter, sour cream and half-and-half and stir just until combined; overworking makes them gluey. Season well with salt and pepper."
+    },
+    {
+      "step": 5,
+      "text": "Serve right away topped with chives, or hold covered in the Dutch oven up to 30 minutes."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, boil then simmer covered · ~15 min · Hold warm, covered, up to 30 min",
+    "done_when": "Potatoes just tender",
+    "gear": "Dutch oven + large bowl"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, to a boil",
+      "time": "Until boiling",
+      "done_when": "Water at a boil"
+    },
+    {
+      "stage": "Simmer, covered",
+      "heat": "Dutch oven, reduced heat",
+      "time": "~15 min",
+      "done_when": "Potatoes just tender"
+    },
+    {
+      "stage": "Dry out",
+      "heat": "Dutch oven, low",
+      "time": "~1 min",
+      "done_when": "Potatoes dried out"
+    },
+    {
+      "stage": "Keep warm (optional)",
+      "heat": "Dutch oven, covered",
+      "time": "Up to 30 min",
+      "done_when": "Serve within 30 min"
+    }
+  ],
+  "tips": [
+    "A potato ricer gives the smoothest, fluffiest texture without overworking the starch.",
+    "Room-temperature dairy keeps the potatoes hot and blends in evenly.",
+    "Potatoes take a lot of salt; taste and adjust before serving."
+  ],
+  "variations": [
+    "Use whole milk in place of the half-and-half for a lighter mash."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/dutch-oven-mashed-potatoes/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "50 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

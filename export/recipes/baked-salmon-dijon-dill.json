@@ -1,0 +1,193 @@
+{
+  "name": "Baked Salmon Dijon",
+  "slug": "baked-salmon-dijon-dill",
+  "description": "Salmon fillets baked under a tangy sauce of sour cream, Dijon mustard, dill, green onion and lemon.",
+  "serves": 6,
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "total_time_min": 30
+  },
+  "equipment": [
+    "sheet-pan",
+    "oven-standard",
+    "meat-thermometer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "salmon"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": true,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "fat-free sour cream",
+      "qty": "1 cup",
+      "group": "Sauce",
+      "display": "1 cup fat-free sour cream",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "dried dill",
+      "qty": "2 tsp",
+      "group": "Sauce",
+      "display": "2 tsp dried dill",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "3 tbsp",
+      "group": "Sauce",
+      "prep": "rinsed and finely chopped",
+      "display": "3 tbsp green onions, rinsed and finely chopped",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "dijon mustard",
+      "qty": "2 tbsp",
+      "group": "Sauce",
+      "display": "2 tbsp dijon mustard",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "lemon juice",
+      "qty": "2 tbsp",
+      "group": "Sauce",
+      "prep": "from about 1 lemon",
+      "display": "2 tbsp lemon juice, from about 1 lemon",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salmon fillet",
+      "qty": "1½ lb",
+      "group": "Salmon",
+      "prep": "skin on, cut into 6 portions of 4 oz each",
+      "display": "1½ lb salmon fillet, skin on, cut into 6 portions of 4 oz each",
+      "qty_num": 1.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "½ tsp",
+      "group": "Salmon",
+      "display": "½ tsp garlic powder",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "group": "Salmon",
+      "prep": "ground",
+      "display": "½ tsp black pepper, ground",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cooking spray",
+      "qty": "for the pan",
+      "group": "Salmon",
+      "display": "for the pan cooking spray",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 400°F (205°C)."
+    },
+    {
+      "step": 2,
+      "text": "Whisk the sour cream, dill, green onions, mustard and lemon juice together in a small bowl until smooth."
+    },
+    {
+      "step": 3,
+      "text": "Lightly coat a sheet pan with cooking spray."
+    },
+    {
+      "step": 4,
+      "text": "Lay the salmon skin side down on the pan, season it with the garlic powder and pepper and spread the sauce over the top."
+    },
+    {
+      "step": 5,
+      "text": "Bake at 400°F (205°C) until the salmon is opaque in the center, flakes easily with a fork and reads 145°F (63°C) in the thickest part, about 20 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Serve right away."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 400°F (205°C) · Bake ~20 min · Serve right away",
+    "done_when": "Opaque in the center, flakes easily in the thickest part; 145°F (63°C)",
+    "gear": "Sheet pan + small bowl and whisk"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat",
+      "heat": "Oven 400°F (205°C)",
+      "time": "~10 min",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Bake salmon",
+      "heat": "Oven 400°F (205°C)",
+      "time": "~20 min",
+      "done_when": "Opaque in the center, flakes easily; 145°F (63°C)"
+    }
+  ],
+  "tips": [
+    "Thin tail pieces cook faster than thick center cuts. Check the thinnest piece at 15 minutes and take it out early if it flakes.",
+    "Line the sheet pan with foil before spraying it for easier cleanup.",
+    "Serve with steamed broccoli and a rice or pasta pilaf.",
+    "Leftovers are good warmed gently or at room temperature, or flaked cold over a salad."
+  ],
+  "variations": [
+    "Use regular or light sour cream, or plain Greek yogurt, in place of fat-free sour cream.",
+    "Use about 2 tbsp chopped fresh dill in place of dried."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/baked-salmon-dijon-dill/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "fish"
+  ],
+  "safety": [
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

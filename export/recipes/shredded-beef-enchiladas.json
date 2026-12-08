@@ -1,0 +1,295 @@
+{
+  "name": "Shredded Beef Enchiladas",
+  "slug": "shredded-beef-enchiladas",
+  "description": "Chuck roast braised with chili powder, cumin and vinegar until it shreds, rolled in corn tortillas with a sour cream, green chile and Monterey Jack sauce, and baked.",
+  "serves": 10,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 40,
+    "cook_time_min": 230,
+    "total_time_min": 270,
+    "active_time_min": 85,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop",
+    "cast-iron-skillet",
+    "baking-dish",
+    "oven-standard",
+    "tongs"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "beef-chuck-roast"
+  ],
+  "main_veg": [
+    "onion",
+    "green-chiles"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "beef chuck roast",
+      "qty": "3 lb",
+      "group": "Beef",
+      "display": "3 lb beef chuck roast",
+      "qty_num": 3.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "¼ cup",
+      "group": "Beef",
+      "display": "¼ cup water",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "beef broth",
+      "qty": "1½ cups",
+      "group": "Beef",
+      "display": "1½ cups beef broth",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "red wine vinegar",
+      "qty": "3 tbsp",
+      "group": "Beef",
+      "display": "3 tbsp red wine vinegar",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "chili powder",
+      "qty": "2 tbsp",
+      "group": "Beef",
+      "prep": "mild American-style blend",
+      "display": "2 tbsp chili powder, mild American-style blend",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1 tbsp",
+      "group": "Beef",
+      "prep": "ground",
+      "display": "1 tbsp cumin, ground",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1",
+      "group": "Sauce",
+      "prep": "large, chopped",
+      "display": "1 yellow onion, large, chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chopped green chiles",
+      "qty": "2 cans (4 oz each)",
+      "group": "Sauce",
+      "prep": "mild",
+      "display": "2 cans (4 oz each) chopped green chiles, mild",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "display": "1 tbsp all-purpose flour",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "sour cream",
+      "qty": "2 cups",
+      "group": "Sauce",
+      "display": "2 cups sour cream",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "shredded Monterey Jack cheese",
+      "qty": "3 cups (12 oz)",
+      "prep": "2 cups for the sauce, 1 cup for the top",
+      "display": "3 cups (12 oz) shredded Monterey Jack cheese, 2 cups for the sauce, 1 cup for the top",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 cup",
+      "group": "Assembly",
+      "prep": "for softening the tortillas; see Variations for a lower-oil method",
+      "display": "1 cup vegetable oil, for softening the tortillas; see Variations for a lower-oil method",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "corn tortillas",
+      "qty": "20 (6 inch)",
+      "group": "Assembly",
+      "display": "20 (6 inch) corn tortillas",
+      "qty_num": 20.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Chop the onion, open the green chiles and pat the roast dry with paper towels."
+    },
+    {
+      "step": 2,
+      "text": "Set the roast in a Dutch oven with ¼ cup water, cover and cook over low heat 30 minutes so it steams and begins to render fat."
+    },
+    {
+      "step": 3,
+      "text": "Uncover and raise the heat to medium-high. When the water has cooked off, brown the roast on every side in its own fat, turning it with tongs every 2 to 3 minutes, about 10 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Add the broth and vinegar, stir in the chili powder and cumin and scrape up the browned bits. Cover, lower the heat to low and simmer 2 hours, until a fork pulls the meat apart easily; give it 15 to 20 minutes more if it resists. The beef passes the safe 145°F (63°C) early but needs the full braise to shred."
+    },
+    {
+      "step": 5,
+      "text": "Move the roast to a board, shred it with two forks and discard any large pieces of fat. Return the meat to the juices in the pot, off the heat, to cool while you make the sauce."
+    },
+    {
+      "step": 6,
+      "text": "In a large cast-iron skillet over medium heat, soften the onion in 1 tsp of the oil, stirring, about 5 minutes, without browning. Stir in the flour and chiles for 2 minutes. Lower the heat, add the sour cream and 2 cups of the cheese and stir often until smooth and melted, about 10 minutes. Transfer to a bowl and wipe the skillet clean."
+    },
+    {
+      "step": 7,
+      "text": "Heat the oven to 375°F (190°C). Heat the remaining oil in the skillet over medium-high until a tortilla edge sizzles in it, about 3 minutes. Using tongs, soften the tortillas one at a time, 30 seconds per side, until pliable but not crisp, and drain them on paper towels."
+    },
+    {
+      "step": 8,
+      "text": "Set out a 9x13 baking dish and an 8x8 dish. Spoon about 4 tbsp sauce and the same amount of beef down the center of each tortilla, roll it up and place it seam side down in a dish. Continue until the tortillas or filling are used up, then sprinkle the last cup of cheese over."
+    },
+    {
+      "step": 9,
+      "text": "Bake uncovered at 375°F (190°C) until the cheese melts and bubbles at the edges, 30 minutes."
+    },
+    {
+      "step": 10,
+      "text": "Rest 5 minutes so the sauce sets, then serve with a spatula."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, low · Braise 2 hr · Oven 375°F (190°C) · Bake 30 min · Rest 5 min",
+    "done_when": "Beef pulls apart with a fork; cheese melted and bubbling at the edges",
+    "gear": "Dutch oven + cast-iron skillet + 9x13 and 8x8 baking dishes"
+  },
+  "cook_stages": [
+    {
+      "stage": "Steam roast",
+      "heat": "Dutch oven, low, lid on",
+      "time": "30 min",
+      "done_when": "Water nearly gone; fat starting to render"
+    },
+    {
+      "stage": "Brown roast",
+      "heat": "Dutch oven, medium-high",
+      "time": "~10 min",
+      "done_when": "Browned on all sides"
+    },
+    {
+      "stage": "Braise",
+      "heat": "Dutch oven, low, lid on",
+      "time": "2 hr",
+      "done_when": "A fork pulls a chunk away with no resistance"
+    },
+    {
+      "stage": "Cool beef in juices",
+      "heat": "—",
+      "time": "~15 min",
+      "done_when": "Cool enough to handle"
+    },
+    {
+      "stage": "Make sauce",
+      "heat": "Skillet, medium then low",
+      "time": "5 min + 2 min + 10 min",
+      "done_when": "Cheese melted; sauce smooth"
+    },
+    {
+      "stage": "Soften tortillas",
+      "heat": "Skillet with oil, medium-high",
+      "time": "30 sec per side, each",
+      "done_when": "Soft and pliable, not crisp"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 375°F (190°C)",
+      "time": "30 min",
+      "done_when": "Cheese melted and bubbling at the edges"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Sauce settled"
+    }
+  ],
+  "tips": [
+    "Make ahead: braise and shred the beef a day early and refrigerate it in its juices. On the day, the enchiladas take about 75 minutes.",
+    "Twenty 6-inch enchiladas fill a 9x13 dish (about 13) and an 8x8 dish (about 7).",
+    "Cool the frying oil completely, seal it in a container and throw it out; never pour it down the drain.",
+    "Reheat leftovers covered at 350°F (175°C) for 20 minutes, or by the plate in the microwave."
+  ],
+  "variations": [
+    "Slow cooker: brown the roast as in step 3, then cook it in a slow cooker with the broth, vinegar, chili powder and cumin on low 8 hours or high 5, until it shreds. Skip the 30-minute steaming.",
+    "Less oil: brush the tortillas lightly with oil on both sides and warm them in one layer on a sheet pan at 375°F (190°C) for 3 to 4 minutes, or microwave 5 at a time in a damp paper towel for 45 seconds. They are a little less sturdy but still roll.",
+    "Lighter sauce: use plain nonfat Greek yogurt for half the sour cream, stirred in off the heat at the end so it doesn't split.",
+    "For heat, add a diced jalapeño to the sauce or serve hot sauce at the table."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/22286/shredded-beef-enchiladas/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/shredded-beef-enchiladas/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "4 hr 30 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

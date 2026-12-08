@@ -1,0 +1,155 @@
+{
+  "name": "Banana Pudding",
+  "slug": "banana-pudding",
+  "description": "A no-bake layered dessert of vanilla wafers, sliced bananas and a creamy banana pudding made with condensed milk and whipped topping.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 0,
+    "total_time_min": 140,
+    "active_time_min": 20,
+    "rest_time_min": 120
+  },
+  "equipment": [
+    "baking-dish"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dessert"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "ripe bananas",
+      "qty": "4–5",
+      "prep": "sliced",
+      "display": "4–5 ripe bananas, sliced",
+      "scalable": false
+    },
+    {
+      "item": "instant banana pudding mix",
+      "qty": "1 box (5.1 oz)",
+      "display": "1 box (5.1 oz) instant banana pudding mix",
+      "qty_num": 1.0,
+      "qty_unit": "box",
+      "scalable": false
+    },
+    {
+      "item": "milk",
+      "qty": "2 cups",
+      "prep": "cold",
+      "display": "2 cups milk, cold",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "sweetened condensed milk",
+      "qty": "1 can (14 oz)",
+      "display": "1 can (14 oz) sweetened condensed milk",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "vanilla extract",
+      "qty": "1 tsp",
+      "display": "1 tsp vanilla extract",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "whipped topping (Cool Whip)",
+      "qty": "1 container (8 oz)",
+      "prep": "thawed",
+      "display": "1 container (8 oz) whipped topping (Cool Whip), thawed",
+      "qty_num": 1.0,
+      "qty_unit": "container",
+      "scalable": false
+    },
+    {
+      "item": "vanilla wafers (Nilla Wafers or similar)",
+      "qty": "1 box (11 oz)",
+      "display": "1 box (11 oz) vanilla wafers (Nilla Wafers or similar)",
+      "qty_num": 1.0,
+      "qty_unit": "box",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Whisk the pudding mix and cold milk in a large bowl until it begins to thicken, about 2 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Whisk in the condensed milk and vanilla until smooth."
+    },
+    {
+      "step": 3,
+      "text": "Gently fold in the whipped topping until no streaks remain. To fold, cut down through the middle with a spatula and lift the mixture up and over itself."
+    },
+    {
+      "step": 4,
+      "text": "In an 8x8 or similar dish, layer wafers, banana slices and pudding, and repeat until everything is used, finishing with pudding."
+    },
+    {
+      "step": 5,
+      "text": "If you like, top with whole or crushed wafers."
+    },
+    {
+      "step": 6,
+      "text": "Cover and refrigerate until set and the wafers have softened, at least 2 to 4 hours or overnight for the best texture."
+    }
+  ],
+  "cook_card": {
+    "headline": "No-bake · Chill 2–4 hr (overnight is best)",
+    "done_when": "Pudding set and chilled through; wafers softened",
+    "gear": "large mixing bowl + whisk + 8x8 (or similar) dish",
+    "total_text": "~2 hr 20 min – 4 hr 20 min"
+  },
+  "cook_stages": [
+    {
+      "stage": "Thicken pudding",
+      "heat": "—",
+      "time": "~2 min, whisking",
+      "done_when": "Starts to thicken"
+    },
+    {
+      "stage": "Chill",
+      "heat": "—",
+      "time": "2–4 hr (overnight is best)",
+      "done_when": "Set and chilled through; wafers softened"
+    }
+  ],
+  "tips": [
+    "Very ripe bananas give the sweetest flavor.",
+    "Keep leftovers covered in the fridge; the bananas darken after a day or two."
+  ],
+  "variations": [
+    "Use heavy cream for half the milk for a richer pudding.",
+    "If making it ahead, add a final layer of fresh banana slices just before serving so they don't brown."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/banana-pudding/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "2 hr 20 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

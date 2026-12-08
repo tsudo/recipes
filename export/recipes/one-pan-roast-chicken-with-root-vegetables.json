@@ -1,0 +1,235 @@
+{
+  "name": "One-Pan Roast Chicken with Root Vegetables",
+  "slug": "one-pan-roast-chicken-with-root-vegetables",
+  "description": "Bone-in chicken pieces roasted on a single sheet pan over Brussels sprouts, red potatoes, carrots and shallots, brushed with herb butter.",
+  "serves": 4,
+  "cook_temp_f": 475,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 40,
+    "total_time_min": 70,
+    "active_time_min": 20,
+    "rest_time_min": 10
+  },
+  "equipment": [
+    "sheet-pan",
+    "oven-standard",
+    "meat-thermometer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-bone-in"
+  ],
+  "main_veg": [
+    "brussels-sprouts",
+    "carrots",
+    "potatoes"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "Brussels sprouts",
+      "qty": "12 oz",
+      "group": "Vegetables",
+      "prep": "trimmed and halved",
+      "display": "12 oz Brussels sprouts, trimmed and halved",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "red potatoes",
+      "qty": "12 oz",
+      "group": "Vegetables",
+      "prep": "unpeeled, cut into 1-inch pieces",
+      "display": "12 oz red potatoes, unpeeled, cut into 1-inch pieces",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "shallots",
+      "qty": "8 oz",
+      "group": "Vegetables",
+      "prep": "peeled and halved",
+      "display": "8 oz shallots, peeled and halved",
+      "qty_num": 8.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "4",
+      "group": "Vegetables",
+      "prep": "peeled, cut into 2-inch pieces, thick ends halved lengthwise",
+      "display": "4 carrots, peeled, cut into 2-inch pieces, thick ends halved lengthwise",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "6",
+      "group": "Vegetables",
+      "prep": "peeled",
+      "display": "6 garlic cloves, peeled",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh thyme",
+      "qty": "4 tsp",
+      "group": "Vegetables",
+      "prep": "minced; 2 tsp for the vegetables, 2 tsp for the butter",
+      "display": "4 tsp fresh thyme, minced; 2 tsp for the vegetables, 2 tsp for the butter",
+      "qty_num": 4.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh rosemary",
+      "qty": "2 tsp",
+      "group": "Vegetables",
+      "prep": "minced; 1 tsp for the vegetables, 1 tsp for the butter",
+      "display": "2 tsp fresh rosemary, minced; 1 tsp for the vegetables, 1 tsp for the butter",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "group": "Vegetables",
+      "display": "1 tbsp vegetable oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "1 tsp",
+      "group": "Vegetables",
+      "display": "1 tsp sugar",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 1/2 tsp",
+      "group": "Vegetables",
+      "prep": "3/4 tsp for the vegetables, 1/4 tsp for the butter, the rest for the chicken",
+      "display": "1 1/2 tsp salt, 3/4 tsp for the vegetables, 1/4 tsp for the butter, the rest for the chicken",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "group": "Vegetables",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "2 tbsp",
+      "group": "Chicken",
+      "prep": "melted",
+      "display": "2 tbsp butter, melted",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "bone-in chicken pieces",
+      "qty": "3 1/2 lb",
+      "group": "Chicken",
+      "prep": "2 split breasts cut in half crosswise, 2 drumsticks and 2 thighs, trimmed",
+      "display": "3 1/2 lb bone-in chicken pieces, 2 split breasts cut in half crosswise, 2 drumsticks and 2 thighs, trimmed",
+      "qty_num": 3.5,
+      "qty_unit": "lb",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set a rack in the upper-middle position and heat the oven to 475°F (245°C). In a large bowl, toss the Brussels sprouts, potatoes, shallots, carrots and garlic with the oil, sugar, 2 tsp thyme, 1 tsp rosemary, 3/4 tsp salt and 1/4 tsp pepper."
+    },
+    {
+      "step": 2,
+      "text": "In a small bowl, stir the melted butter with the remaining 2 tsp thyme, 1 tsp rosemary, 1/4 tsp salt and a pinch of pepper."
+    },
+    {
+      "step": 3,
+      "text": "Lay the vegetables out flat on a rimmed baking sheet, with the Brussels sprouts in the middle. Pat the chicken dry and season lightly with salt and pepper. Set the pieces skin side up on top of the vegetables: breast pieces in the center, where the heat is gentler, and thighs and drumsticks around the edges. Leave some vegetables uncovered so they roast instead of steaming."
+    },
+    {
+      "step": 4,
+      "text": "Brush the herb butter over the chicken skin. Roast, turning the pan front to back halfway through, until the breast pieces read 165°F (74°C) and the thighs and drumsticks 175°F (79°C), about 40 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Move the chicken to a platter and drape foil loosely over it (tenting: covering without sealing, so the skin stays crisp) for 10 minutes. Stir the vegetables through the pan juices and pile them around the chicken."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 475°F (245°C) · Roast 40 min · Rest 10 min",
+    "done_when": "Breasts 165°F (74°C); thighs and drumsticks 175°F (79°C)",
+    "gear": "Rimmed baking sheet + instant-read thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Roast",
+      "heat": "Oven 475°F (245°C)",
+      "time": "~40 min",
+      "done_when": "Breasts 165°F (74°C); legs 175°F (79°C)"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "10 min",
+      "done_when": "Juices settled"
+    }
+  ],
+  "tips": [
+    "Pick Brussels sprouts no bigger than a golf ball; large ones stay tough in the time the chicken takes.",
+    "Cutting the breasts in half crosswise makes them cook in about the same time as the thighs and drumsticks.",
+    "For juicier chicken, soak the pieces in a brine of 1/2 cup table salt dissolved in 2 quarts cold water for 30 minutes to 1 hour, then pat dry and skip the salt on the chicken."
+  ],
+  "variations": [
+    "Sweet potatoes: use 12 oz peeled sweet potatoes, cut into 1-inch pieces, in place of the red potatoes. (Added.)",
+    "No Brussels sprouts: leave them out and scatter 8 oz trimmed green beans over the pan for the last 15 minutes. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/one-pan-roast-chicken-with-root-vegetables/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "1 hr 10 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

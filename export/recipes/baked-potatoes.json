@@ -1,0 +1,142 @@
+{
+  "name": "Baked Potatoes",
+  "slug": "baked-potatoes",
+  "description": "Russet potatoes rubbed with olive oil and salt and baked until the skin is crisp and the inside is fluffy.",
+  "serves": 4,
+  "cook_temp_f": 425,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 60,
+    "total_time_min": 70
+  },
+  "equipment": [
+    "oven-standard"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "potatoes"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "russet potatoes",
+      "qty": "4 large",
+      "display": "4 large russet potatoes",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tablespoons",
+      "display": "2 tablespoons olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 teaspoon",
+      "display": "1 teaspoon salt",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "toppings: butter, sour cream, chives, cheese, bacon bits",
+      "qty": "as desired",
+      "group": "To serve",
+      "optional": true,
+      "display": "as desired toppings: butter, sour cream, chives, cheese, bacon bits (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 425°F (220°C)."
+    },
+    {
+      "step": 2,
+      "text": "Scrub the potatoes well under running water and dry them with a towel."
+    },
+    {
+      "step": 3,
+      "text": "Prick each potato several times with a fork so steam can escape."
+    },
+    {
+      "step": 4,
+      "text": "Rub the potatoes with the oil and season them generously with salt and pepper."
+    },
+    {
+      "step": 5,
+      "text": "Set them directly on the oven rack."
+    },
+    {
+      "step": 6,
+      "text": "Bake until the skin is crisp and a fork slides easily into the center, 45 to 60 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Split each potato open, fluff the inside with a fork and add toppings."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 425°F (220°C) · Bake 45–60 min",
+    "done_when": "Skin crispy; inside tender when pierced with a fork",
+    "gear": "oven (rack or baking sheet)"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat oven",
+      "heat": "Oven 425°F (220°C)",
+      "time": "During prep",
+      "done_when": "Oven at 425°F (220°C)"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 425°F (220°C)",
+      "time": "45–60 min",
+      "done_when": "Skin crispy; inside fork-tender"
+    }
+  ],
+  "tips": [
+    "Baking directly on the rack gives the crispest skin; a baking sheet works too, with softer skin.",
+    "To shorten the bake, microwave the potatoes for 5 minutes first."
+  ],
+  "variations": [
+    "Top with chili, crumbled bacon, shredded cheese, sour cream or chives."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/baked-potatoes/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "1 hr 10 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

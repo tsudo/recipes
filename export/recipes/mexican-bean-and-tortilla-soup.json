@@ -1,0 +1,244 @@
+{
+  "name": "Mexican Bean and Tortilla Soup (Sopa Tarasca)",
+  "slug": "mexican-bean-and-tortilla-soup",
+  "description": "A smooth Mexican black bean soup with a charred tomato base, topped with crisp fried tortilla strips, toasted pasilla chile and Cotija.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 40,
+    "total_time_min": 50,
+    "active_time_min": 40
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "saucepan",
+    "blender",
+    "stovetop",
+    "tongs"
+  ],
+  "cuisine": "mexican",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "black-beans"
+  ],
+  "main_veg": [
+    "tomatoes",
+    "onion"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "vegetable oil",
+      "qty": "3 tbsp",
+      "prep": "2 tbsp for frying, 1 tbsp for the soup",
+      "display": "3 tbsp vegetable oil, 2 tbsp for frying, 1 tbsp for the soup",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "dried pasilla chiles",
+      "qty": "2",
+      "prep": "stems, seeds and veins removed; mild and smoky",
+      "display": "2 dried pasilla chiles, stems, seeds and veins removed; mild and smoky",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "corn tortillas",
+      "qty": "4 (6 inch)",
+      "prep": "cut into thin strips",
+      "display": "4 (6 inch) corn tortillas, cut into thin strips",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "Roma tomato",
+      "qty": "1",
+      "display": "1 Roma tomato",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "serrano peppers",
+      "qty": "2",
+      "prep": "charred and served on the side",
+      "display": "2 serrano peppers, charred and served on the side",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "1½ cups",
+      "prep": "1 cup for the tomato purée, ½ cup to thin the beans",
+      "display": "1½ cups water, 1 cup for the tomato purée, ½ cup to thin the beans",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "½",
+      "prep": "small, sliced",
+      "display": "½ yellow onion, small, sliced",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "black beans",
+      "qty": "2 cans (15.5 oz each)",
+      "prep": "with their liquid, not drained",
+      "display": "2 cans (15.5 oz each) black beans, with their liquid, not drained",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "dried oregano",
+      "qty": "1 pinch",
+      "display": "1 pinch dried oregano",
+      "qty_num": 1.0,
+      "qty_unit": "pinch",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "to taste",
+      "display": "to taste salt",
+      "scalable": false
+    },
+    {
+      "item": "Cotija cheese",
+      "qty": "3 tbsp",
+      "prep": "crumbled",
+      "display": "3 tbsp Cotija cheese, crumbled",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Pull the stems off the pasillas, split them open, shake out the seeds and tear away the pale veins. Slice the tortillas into ¼-inch strips and thinly slice the onion."
+    },
+    {
+      "step": 2,
+      "text": "Warm 2 tbsp oil in a cast-iron skillet over medium-low. Press the chiles flat into the oil and toast, turning once, until a shade darker and smelling toasty, 1 to 2 minutes; burnt chiles taste bitter. Set them on a plate."
+    },
+    {
+      "step": 3,
+      "text": "Raise the heat to medium-high and fry the tortilla strips, stirring, until golden and crisp, about 3 minutes. Drain on paper towels and salt them lightly."
+    },
+    {
+      "step": 4,
+      "text": "Wipe out the skillet and return it, dry, to medium-high heat. Char the tomato and serranos, turning them with tongs every couple of minutes, until blackened in spots and the tomato is soft, 8 to 10 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Cool the tomato 2 to 3 minutes, peel it, and blend it with 1 cup water until smooth. Keep the serranos for the table."
+    },
+    {
+      "step": 6,
+      "text": "Heat the remaining 1 tbsp oil in a saucepan over medium and cook the onion, stirring, until translucent, about 5 minutes. Add the tomato purée and cook, stirring, until a little thicker, 5 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Blend the beans and their liquid with ½ cup water until smooth; the blender needs no rinsing first. Pour into the saucepan with the oregano and a pinch of salt and heat to a gentle simmer, stirring so it does not stick, about 5 minutes."
+    },
+    {
+      "step": 8,
+      "text": "Season with salt to taste. Ladle into bowls and top with the tortilla strips, crumbled pasilla and Cotija. Chop the charred serranos and serve them on the side for heat."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet then saucepan, medium · Char tomato 8–10 min · Simmer soup 5 min",
+    "done_when": "Soup hot and smooth; tortilla strips crisp",
+    "gear": "Cast-iron skillet + saucepan + blender"
+  },
+  "cook_stages": [
+    {
+      "stage": "Toast pasillas",
+      "heat": "Skillet with oil, medium-low",
+      "time": "1–2 min",
+      "done_when": "Slightly darker; smells toasty, not burnt"
+    },
+    {
+      "stage": "Fry tortilla strips",
+      "heat": "Skillet with oil, medium-high",
+      "time": "~3 min",
+      "done_when": "Crisp and golden"
+    },
+    {
+      "stage": "Char tomato and serranos",
+      "heat": "Dry skillet, medium-high",
+      "time": "8–10 min",
+      "done_when": "Skins blackened in spots; tomato soft"
+    },
+    {
+      "stage": "Soften onion",
+      "heat": "Saucepan, medium",
+      "time": "~5 min",
+      "done_when": "See-through"
+    },
+    {
+      "stage": "Cook tomato purée",
+      "heat": "Saucepan, medium",
+      "time": "5 min",
+      "done_when": "Slightly thickened"
+    },
+    {
+      "stage": "Simmer soup",
+      "heat": "Saucepan, medium",
+      "time": "~5 min",
+      "done_when": "Gently bubbling and hot through"
+    }
+  ],
+  "tips": [
+    "For a spicier pot, blend one serrano in with the tomato.",
+    "Two 15.5 oz cans of beans hold about 3½ cups; the ½ cup water brings it up to the 4 cups the soup needs.",
+    "Store the soup and the tortilla strips separately. The soup keeps 4 days in the fridge and thickens as it stands, so thin it with water or broth when reheating. The strips stay crisp 2 days in a sealed bag.",
+    "When blending hot liquid, take the center cap out of the blender lid and hold a folded towel over the opening so steam can escape."
+  ],
+  "variations": [
+    "Main-course bowl: top with shredded chicken, or serve a cheese quesadilla alongside.",
+    "Ancho chiles can stand in for pasillas; they are a little sweeter.",
+    "Quicker: skip the frying and break plain tortilla chips over the bowls."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/262299/mexican-bean-and-tortilla-soup-sopa-tarasca/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/mexican-bean-and-tortilla-soup/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "50 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

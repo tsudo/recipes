@@ -1,0 +1,183 @@
+{
+  "name": "Hot Water Cornbread",
+  "slug": "hot-water-cornbread",
+  "description": "Southern fried cornbread patties: cornmeal scalded with boiling water and butter, shaped by hand and fried crisp in a cast-iron skillet.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 8,
+    "cook_time_min": 18,
+    "total_time_min": 40,
+    "active_time_min": 25,
+    "rest_time_min": 10
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "side"
+  ],
+  "tags": [
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "cornmeal",
+      "qty": "2 cups",
+      "prep": "plain yellow, not self-rising",
+      "display": "2 cups cornmeal, plain yellow, not self-rising",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "display": "1 tsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "3 tbsp",
+      "prep": "melted",
+      "display": "3 tbsp butter, melted",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "2 cups",
+      "prep": "at a full rolling boil, plus ¼ cup more to adjust",
+      "display": "2 cups water, at a full rolling boil, plus ¼ cup more to adjust",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "whole milk",
+      "qty": "¼ cup",
+      "prep": "stirred in after the rest",
+      "display": "¼ cup whole milk, stirred in after the rest",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "avocado oil",
+      "qty": "1½ cups",
+      "prep": "for frying, about ½ inch deep in the skillet; vegetable shortening works too",
+      "display": "1½ cups avocado oil, for frying, about ½ inch deep in the skillet; vegetable shortening works too",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Bring 2¼ cups water to a full rolling boil; you need 2 cups plus a little to adjust. It must be boiling, because boiling water is what softens the cornmeal inside. Melt the butter, and stir the cornmeal and salt together in a mixing bowl."
+    },
+    {
+      "step": 2,
+      "text": "Stir 2 cups of the boiling water into the cornmeal with a sturdy spoon, then stir in the butter. It looks loose at first and thickens as it stands."
+    },
+    {
+      "step": 3,
+      "text": "Cover the bowl with a plate and let it stand 10 minutes so the cornmeal absorbs the water and the center cooks up soft."
+    },
+    {
+      "step": 4,
+      "text": "Meanwhile, heat about ½ inch of oil in a cast-iron skillet over medium to medium-high to 375°F (190°C), or until a pinch of batter sizzles at once and floats."
+    },
+    {
+      "step": 5,
+      "text": "Stir the milk into the batter. It should feel like thick mashed potatoes and hold a shape when pressed; if the edges crack, add boiling water 1 tbsp at a time."
+    },
+    {
+      "step": 6,
+      "text": "With wet hands, shape about 2 tbsp of batter into a patty about 3 inches across and ½ inch thick. Keep a bowl of water nearby and rewet your hands as you go."
+    },
+    {
+      "step": 7,
+      "text": "Fry 4 or 5 patties at a time, turning once, until deep golden and crisp, about 3 minutes per side. Golden rather than dark brown keeps the inside moist."
+    },
+    {
+      "step": 8,
+      "text": "Drain on paper towels and salt lightly while hot. Hold finished batches on a rack in a 200°F (95°C) oven while the rest fry."
+    }
+  ],
+  "cook_card": {
+    "headline": "Cast-iron skillet, oil at 375°F (190°C) · Rest batter 10 min covered · Fry 3 min per side",
+    "done_when": "Deep golden and crisp outside; soft and moist inside",
+    "gear": "Cast-iron skillet + saucepan or kettle + mixing bowl + spatula"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil water",
+      "heat": "Saucepan or kettle, high",
+      "time": "~5 min",
+      "done_when": "Full rolling boil"
+    },
+    {
+      "stage": "Rest batter",
+      "heat": "—",
+      "time": "10 min, covered",
+      "done_when": "Thick like mashed potatoes"
+    },
+    {
+      "stage": "Heat oil",
+      "heat": "Cast-iron skillet, medium to medium-high",
+      "time": "~8 min",
+      "done_when": "375°F (190°C); a pinch of batter sizzles right away"
+    },
+    {
+      "stage": "Fry",
+      "heat": "Cast-iron skillet, oil at 375°F (190°C)",
+      "time": "3 min per side",
+      "done_when": "Deep golden and crisp"
+    }
+  ],
+  "tips": [
+    "The batter firms as it cools; work another tablespoon of boiling water into the last of it before shaping.",
+    "Cool the oil completely, strain it through a paper towel into a jar and reuse it once or twice.",
+    "There is no sugar, as in most Southern versions."
+  ],
+  "variations": [
+    "Fry in bacon grease, or add 1 tbsp to the oil, for a smoky flavor.",
+    "Stir 2 tbsp finely grated onion or 1 minced, seeded jalapeño into the batter with the milk.",
+    "Sweeter: add 1 tsp sugar with the salt."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "Lana's Cooking, Melissa's Southern Style Kitchen and Grandbaby Cakes",
+    "source_urls": [
+      "https://www.lanascooking.com/wprm_print/easy-hot-water-cornbread",
+      "https://www.melissassouthernstylekitchen.com/wprm_print/hot-water-cornbread",
+      "https://grandbaby-cakes.com/wprm_print/hot-water-cornbread-recipe"
+    ],
+    "created": "2026-10-19",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/hot-water-cornbread/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by Lana's Cooking, Melissa's Southern Style Kitchen and Grandbaby Cakes",
+  "total_text": "40 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

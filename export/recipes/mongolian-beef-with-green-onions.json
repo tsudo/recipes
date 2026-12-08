@@ -1,0 +1,234 @@
+{
+  "name": "Mongolian Beef with Green Onions",
+  "slug": "mongolian-beef-with-green-onions",
+  "description": "Thin slices of cornstarch-coated flank steak shallow-fried until crisp, then tossed with green onions in a sweet soy, garlic and ginger sauce.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "total_time_min": 35,
+    "active_time_min": 30
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "saucepan",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "chinese",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "flank-steak"
+  ],
+  "main_veg": [
+    "green-onions"
+  ],
+  "tags": [
+    "freezer-friendly"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "vegetable oil",
+      "qty": "2 tsp",
+      "group": "Sauce",
+      "prep": "for cooking the garlic and ginger",
+      "display": "2 tsp vegetable oil, for cooking the garlic and ginger",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "3",
+      "group": "Sauce",
+      "prep": "finely chopped, about 1 tbsp",
+      "display": "3 garlic cloves, finely chopped, about 1 tbsp",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "½ tsp",
+      "group": "Sauce",
+      "prep": "grated, from about a ½-inch piece",
+      "display": "½ tsp fresh ginger, grated, from about a ½-inch piece",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "soy sauce",
+      "qty": "½ cup",
+      "group": "Sauce",
+      "prep": "plus ½ cup water",
+      "display": "½ cup soy sauce, plus ½ cup water",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "brown sugar",
+      "qty": "⅓ cup",
+      "group": "Sauce",
+      "prep": "packed, light or dark",
+      "display": "⅓ cup brown sugar, packed, light or dark",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "flank steak",
+      "qty": "1 lb",
+      "group": "Beef",
+      "prep": "sliced ¼ inch thick across the grain, on a slant",
+      "display": "1 lb flank steak, sliced ¼ inch thick across the grain, on a slant",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "cornstarch",
+      "qty": "¼ cup",
+      "group": "Beef",
+      "prep": "for coating",
+      "display": "¼ cup cornstarch, for coating",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 cup",
+      "group": "Beef",
+      "prep": "for frying",
+      "display": "1 cup vegetable oil, for frying",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "2 bunches",
+      "prep": "cut into 2-inch lengths",
+      "display": "2 bunches green onions, cut into 2-inch lengths",
+      "qty_num": 2.0,
+      "qty_unit": "bunches",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Cut the flank steak against the grain into slanted ¼-inch slices. The grain is the set of long muscle lines running through the meat; cutting across them keeps each slice tender. Wash the board and your hands, then cut the green onions into 2-inch pieces, chop the garlic and grate the ginger."
+    },
+    {
+      "step": 2,
+      "text": "Toss the beef with the cornstarch in a bowl until coated all over. Leave it 10 minutes, until the coating looks pasty from the meat juices instead of dry and powdery."
+    },
+    {
+      "step": 3,
+      "text": "While the beef rests, warm 2 tsp oil in a saucepan over medium heat and cook the garlic and ginger, stirring, until fragrant, about 30 seconds. Stir in the soy sauce, ½ cup water and brown sugar, raise the heat to medium-high and cook, stirring, until the sugar melts and the sauce boils and thickens slightly, about 4 minutes. Set it off the heat."
+    },
+    {
+      "step": 4,
+      "text": "Pour the 1 cup frying oil into a 12-inch cast-iron skillet, about ¼ inch deep, and heat it over medium-high until a thermometer held in the oil, clear of the pan, reads 375°F (190°C), about 8 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Knock the loose cornstarch off the beef. Slide in a handful of slices, laying them away from you so any splatter goes forward, stir once to separate them and fry until the edges are crisp and browning and the beef is cooked through, at least 145°F (63°C), about 2 minutes. Lift onto a paper-towel-lined plate with a slotted spoon. Fry the rest in 3 or 4 batches, letting the oil come back up to temperature each time."
+    },
+    {
+      "step": 6,
+      "text": "Switch off the burner and carefully pour the hot oil into a heatproof metal bowl or an empty can to cool; never pour it down the drain. Leave a thin film in the skillet and return it to medium heat."
+    },
+    {
+      "step": 7,
+      "text": "Add the beef back to the skillet and toss, then pour in the sauce, stir once or twice and add the green onions. Bring to a boil and cook until the onions are soft and bright green, about 2 minutes."
+    },
+    {
+      "step": 8,
+      "text": "Serve right away with steamed rice and a green vegetable."
+    }
+  ],
+  "cook_card": {
+    "headline": "Cast iron, oil at 375°F (190°C) · Fry in batches, ~2 min each · Boil with sauce 2 min",
+    "done_when": "Beef edges crisp and browned; green onions bright green",
+    "gear": "12-inch cast-iron skillet + saucepan + thermometer + slotted spoon"
+  },
+  "cook_stages": [
+    {
+      "stage": "Rest coated beef",
+      "heat": "—",
+      "time": "10 min",
+      "done_when": "Cornstarch looks pasty, not powdery"
+    },
+    {
+      "stage": "Make sauce",
+      "heat": "Saucepan, medium then medium-high",
+      "time": "30 sec + 4 min",
+      "done_when": "Sugar dissolved; boiling; a little thicker"
+    },
+    {
+      "stage": "Heat frying oil",
+      "heat": "Cast iron, medium-high",
+      "time": "~8 min",
+      "done_when": "375°F (190°C)"
+    },
+    {
+      "stage": "Fry beef in batches",
+      "heat": "Cast iron, oil at 375°F (190°C)",
+      "time": "~2 min per batch",
+      "done_when": "Edges crisp, starting to brown"
+    },
+    {
+      "stage": "Finish with sauce + onions",
+      "heat": "Cast iron, medium, to a boil",
+      "time": "2 min",
+      "done_when": "Onions soft and bright green"
+    }
+  ],
+  "tips": [
+    "Dark brown sugar gives the sauce a hint of molasses; light brown works too.",
+    "Fifteen minutes in the freezer firms the steak so it slices more cleanly.",
+    "An instant-read thermometer that reaches 400°F (205°C) can check the oil. Without one, test with a single slice: it should sizzle hard the moment it goes in.",
+    "Once the oil is cool, strain it and save it for one more fry, or seal it in the can and throw it away.",
+    "The crisp coating softens in the fridge, so it is best eaten the day it is made."
+  ],
+  "variations": [
+    "Less oil: skip the frying and sear the coated beef in 2 tbsp vegetable oil in the skillet over medium-high, in 2 batches, about 2 minutes per side. Less crisp, but far less oil.",
+    "Add red pepper flakes for heat.",
+    "To serve 6, double everything and fry in 6 to 8 batches."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/201849/mongolian-beef-and-spring-onions/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/mongolian-beef-with-green-onions/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "35 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "wheat",
+    "soybeans"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

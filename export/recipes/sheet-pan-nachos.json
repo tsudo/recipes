@@ -1,0 +1,259 @@
+{
+  "name": "Sheet Pan Nachos",
+  "slug": "sheet-pan-nachos",
+  "description": "Tortilla chips spread on a sheet pan, layered with taco-seasoned beef, black beans, corn and cheese, baked until bubbling and finished with fresh toppings.",
+  "serves": 4,
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "total_time_min": 30
+  },
+  "equipment": [
+    "oven-standard",
+    "sheet-pan",
+    "stovetop"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner",
+    "snack"
+  ],
+  "proteins": [
+    "ground-beef"
+  ],
+  "main_veg": [
+    "corn"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "ground beef",
+      "qty": "1 lb",
+      "group": "Beef",
+      "display": "1 lb ground beef",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "taco seasoning",
+      "qty": "1 packet (1 oz)",
+      "group": "Beef",
+      "display": "1 packet (1 oz) taco seasoning",
+      "qty_num": 1.0,
+      "qty_unit": "packet",
+      "scalable": false
+    },
+    {
+      "item": "water",
+      "qty": "1/2 cup",
+      "group": "Beef",
+      "display": "1/2 cup water",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "black beans",
+      "qty": "1 cup",
+      "group": "Nachos",
+      "prep": "drained and rinsed",
+      "display": "1 cup black beans, drained and rinsed",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "corn kernels",
+      "qty": "1 cup",
+      "group": "Nachos",
+      "prep": "fresh, frozen or canned",
+      "display": "1 cup corn kernels, fresh, frozen or canned",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "tortilla chips",
+      "qty": "1 bag (13 oz)",
+      "group": "Nachos",
+      "display": "1 bag (13 oz) tortilla chips",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "shredded Mexican blend cheese",
+      "qty": "2 cups",
+      "group": "Nachos",
+      "display": "2 cups shredded Mexican blend cheese",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "tomatoes",
+      "qty": "1/2 cup",
+      "group": "Toppings",
+      "prep": "diced",
+      "display": "1/2 cup tomatoes, diced",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "red onion",
+      "qty": "1/4 cup",
+      "group": "Toppings",
+      "prep": "diced",
+      "display": "1/4 cup red onion, diced",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "black olives",
+      "qty": "1/4 cup",
+      "group": "Toppings",
+      "prep": "sliced",
+      "display": "1/4 cup black olives, sliced",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "jalapeños",
+      "qty": "1/4 cup",
+      "group": "Toppings",
+      "prep": "sliced",
+      "display": "1/4 cup jalapeños, sliced",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fresh cilantro",
+      "qty": "1/4 cup",
+      "group": "Toppings",
+      "prep": "chopped",
+      "display": "1/4 cup fresh cilantro, chopped",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sour cream",
+      "qty": "to serve",
+      "group": "To serve",
+      "display": "to serve sour cream",
+      "scalable": false
+    },
+    {
+      "item": "guacamole",
+      "qty": "to serve",
+      "group": "To serve",
+      "display": "to serve guacamole",
+      "scalable": false
+    },
+    {
+      "item": "salsa",
+      "qty": "to serve",
+      "group": "To serve",
+      "display": "to serve salsa",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 400°F (205°C). Line a large sheet pan with parchment or grease it lightly."
+    },
+    {
+      "step": 2,
+      "text": "Brown the beef in a large pan over medium heat, breaking it up, until no pink remains and it reaches 160°F (71°C), 8 to 10 minutes. Spoon off the fat, stir in the taco seasoning and ½ cup water and simmer until thick, about 5 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Warm the beans and corn together in a second pan over medium heat until hot, about 5 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Spread the chips over the sheet pan. Spoon the beef evenly over them, then the beans and corn, and cover everything with the cheese."
+    },
+    {
+      "step": 5,
+      "text": "Bake until the cheese is melted and bubbling, 10 to 15 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Take the pan out and scatter the tomatoes, onion, olives, jalapeños and cilantro over the top."
+    },
+    {
+      "step": 7,
+      "text": "Serve hot, with sour cream, guacamole and salsa on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 400°F (205°C) · Bake 10–15 min",
+    "done_when": "Cheese melted and bubbly",
+    "gear": "large sheet pan + 2 stovetop pans"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown beef",
+      "heat": "Skillet, medium",
+      "time": "Until browned",
+      "done_when": "Browned; excess fat drained"
+    },
+    {
+      "stage": "Simmer with seasoning",
+      "heat": "Skillet, medium",
+      "time": "Until thickened",
+      "done_when": "Mixture thickens"
+    },
+    {
+      "stage": "Warm beans and corn",
+      "heat": "Pan, medium",
+      "time": "Until heated through",
+      "done_when": "Heated through"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 400°F (205°C)",
+      "time": "10–15 min",
+      "done_when": "Cheese melted and bubbly"
+    }
+  ],
+  "tips": [
+    "Keep the chips close to one layer so each one catches topping and cheese.",
+    "Add the fresh toppings after baking so they stay crisp and cool."
+  ],
+  "variations": [
+    "Use ground turkey or shredded cooked chicken in place of the beef."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/sheet-pan-nachos/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "name": "Stir-Fried Beef and Broccoli with Oyster Sauce",
+  "slug": "stir-fried-beef-and-broccoli-with-oyster-sauce",
+  "description": "Thin-sliced flank steak and crisp-tender broccoli with red bell pepper in a light oyster sauce glaze.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 25,
+    "cook_time_min": 15,
+    "total_time_min": 50,
+    "active_time_min": 35
+  },
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "chinese",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "flank-steak"
+  ],
+  "main_veg": [
+    "broccoli",
+    "bell-pepper"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "oyster sauce",
+      "qty": "5 tbsp",
+      "group": "Sauce",
+      "display": "5 tbsp oyster sauce",
+      "qty_num": 5.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "2 tbsp",
+      "group": "Sauce",
+      "display": "2 tbsp chicken broth",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "dry sherry",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "optional": true,
+      "display": "1 tbsp dry sherry (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "brown sugar",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "prep": "packed light",
+      "display": "1 tbsp brown sugar, packed light",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "toasted sesame oil",
+      "qty": "1 tsp",
+      "group": "Sauce",
+      "display": "1 tsp toasted sesame oil",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cornstarch",
+      "qty": "1 tsp",
+      "group": "Sauce",
+      "display": "1 tsp cornstarch",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "flank steak",
+      "qty": "1 lb",
+      "group": "Stir-fry",
+      "prep": "trimmed",
+      "display": "1 lb flank steak, trimmed",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "soy sauce",
+      "qty": "3 tbsp",
+      "group": "Stir-fry",
+      "display": "3 tbsp soy sauce",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "6",
+      "group": "Stir-fry",
+      "prep": "minced",
+      "display": "6 garlic cloves, minced",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1 tbsp",
+      "group": "Stir-fry",
+      "prep": "grated",
+      "display": "1 tbsp fresh ginger, grated",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "3 tbsp",
+      "group": "Stir-fry",
+      "prep": "divided",
+      "display": "3 tbsp vegetable oil, divided",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "broccoli",
+      "qty": "1 1/4 lb",
+      "group": "Stir-fry",
+      "prep": "florets cut bite-size, stalks peeled and sliced 1/8 inch thick on an angle",
+      "display": "1 1/4 lb broccoli, florets cut bite-size, stalks peeled and sliced 1/8 inch thick on an angle",
+      "qty_num": 1.25,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "1/3 cup",
+      "group": "Stir-fry",
+      "display": "1/3 cup water",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "red bell pepper",
+      "qty": "1",
+      "group": "Stir-fry",
+      "prep": "small, seeded and cut into 1/4-inch pieces",
+      "display": "1 red bell pepper, small, seeded and cut into 1/4-inch pieces",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "scallions",
+      "qty": "3",
+      "group": "Stir-fry",
+      "prep": "sliced 1/2 inch thick on an angle",
+      "display": "3 scallions, sliced 1/2 inch thick on an angle",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Put the steak in the freezer for 15 minutes so it firms up and slices thin. Meanwhile, whisk the oyster sauce, broth, sherry, brown sugar, sesame oil and cornstarch in a small bowl."
+    },
+    {
+      "step": 2,
+      "text": "Slice the steak thin across the grain (perpendicular to the lines of muscle, which keeps it tender) into 2-inch pieces. Toss with the soy sauce and marinate at least 10 minutes (refrigerate it if longer, up to an hour). Cut the broccoli and bell pepper. In a small bowl, mix the garlic, ginger and 1 1/2 tsp oil."
+    },
+    {
+      "step": 3,
+      "text": "Drain the beef. Get 1 1/2 tsp oil smoking-hot in a 12-inch nonstick skillet on high. Add half the beef, spread it out and leave it untouched for 1 minute, then stir until browned, about 2 minutes more. Move it to a bowl. Repeat with another 1 1/2 tsp oil and the rest of the beef."
+    },
+    {
+      "step": 4,
+      "text": "Heat 1 tbsp oil in the empty skillet over medium-high heat until it just smokes. Add the broccoli and stir for 30 seconds, then add the water, cover, and turn the heat to medium. Steam until crisp-tender, bright green and still with some bite, about 2 minutes. Move it to a paper towel-lined plate and wipe out the skillet."
+    },
+    {
+      "step": 5,
+      "text": "Heat the last 1 1/2 tsp oil over high heat until it just smokes. Cook the bell pepper, stirring, until spotty brown, about 1 1/2 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Push the pepper to the edges, add the garlic mixture to the center and mash it into the pan until fragrant, about 30 seconds. Return the beef with its juices and the broccoli, re-whisk the sauce and pour it in. Stir until the sauce thickens and coats everything, about 30 seconds. Scatter the scallions on top."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, high · Beef 3 min per batch · Broccoli 2 min steam · Sauce 30 sec",
+    "done_when": "Beef browned; broccoli crisp-tender; sauce glossy",
+    "gear": "12-inch nonstick skillet with lid"
+  },
+  "cook_stages": [
+    {
+      "stage": "Freeze steak",
+      "heat": "— (freezer)",
+      "time": "15 min",
+      "done_when": "Firm enough to slice thin"
+    },
+    {
+      "stage": "Sear beef",
+      "heat": "Skillet, high",
+      "time": "2 x ~3 min",
+      "done_when": "Browned"
+    },
+    {
+      "stage": "Steam broccoli",
+      "heat": "Skillet, medium, covered",
+      "time": "~2 min",
+      "done_when": "Crisp-tender, bright green"
+    },
+    {
+      "stage": "Brown pepper",
+      "heat": "Skillet, high",
+      "time": "~1½ min",
+      "done_when": "Spotty brown"
+    },
+    {
+      "stage": "Sauce",
+      "heat": "Skillet, high",
+      "time": "~30 sec",
+      "done_when": "Thick and glossy"
+    }
+  ],
+  "tips": [
+    "Serve with steamed white rice.",
+    "Cooking the beef in two batches keeps the pan hot enough to brown it; crowded meat steams and turns gray.",
+    "Have every ingredient cut and measured before the pan goes on; the cooking takes under 10 minutes."
+  ],
+  "variations": [
+    "Chicken: use 1 lb boneless, skinless chicken thighs sliced thin, cooked until no longer pink, about 4 minutes per batch. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/stir-fried-beef-and-broccoli-with-oyster-sauce/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "50 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "shellfish",
+    "wheat",
+    "soybeans",
+    "sesame"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

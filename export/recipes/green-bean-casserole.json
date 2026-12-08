@@ -1,0 +1,163 @@
+{
+  "name": "Green Bean Casserole",
+  "slug": "green-bean-casserole",
+  "description": "The classic holiday side, doubled for a 9x13 pan: green beans baked in mushroom soup with soy sauce and topped with crisp fried onions.",
+  "serves": 12,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 40,
+    "total_time_min": 50,
+    "rest_time_min": 0
+  },
+  "equipment": [
+    "oven-standard",
+    "baking-dish",
+    "sheet-pan"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "green-beans"
+  ],
+  "tags": [
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "canned green beans",
+      "qty": "4 cans (14.5 oz)",
+      "prep": "cut, drained well",
+      "display": "4 cans (14.5 oz) canned green beans, cut, drained well",
+      "qty_num": 4.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "cream of mushroom soup",
+      "qty": "2 cans (10.5 oz)",
+      "prep": "condensed",
+      "display": "2 cans (10.5 oz) cream of mushroom soup, condensed",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "milk",
+      "qty": "1 cup",
+      "display": "1 cup milk",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "soy sauce",
+      "qty": "2 tsp",
+      "display": "2 tsp soy sauce",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/4 tsp",
+      "display": "1/4 tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "french fried onions",
+      "qty": "1 can (6 oz)",
+      "prep": "half stirred in, half on top",
+      "display": "1 can (6 oz) french fried onions, half stirred in, half on top",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C) with a rack in the middle. A disposable foil pan should sit on a baking sheet so it doesn't buckle when lifted."
+    },
+    {
+      "step": 2,
+      "text": "Drain the green beans well; extra liquid makes the casserole watery."
+    },
+    {
+      "step": 3,
+      "text": "Stir the soup, milk, soy sauce and pepper together in a 9x13 pan until smooth. Gently fold in the green beans and half the onions, lifting from the bottom so the beans don't break, and spread it level."
+    },
+    {
+      "step": 4,
+      "text": "Bake uncovered until bubbling at the edges, about 30 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Stir once, scatter the remaining onions on top and bake until golden brown, about 10 minutes more. Watch the last few minutes; the onions burn quickly."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Bake uncovered 30 min · Top with onions · Bake 10 min more",
+    "done_when": "Bubbling at the edges; onions on top golden brown",
+    "gear": "9x13 baking dish or foil pan on a sheet pan + colander"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bake",
+      "heat": "Oven 350°F (175°C), uncovered",
+      "time": "30 min",
+      "done_when": "Bubbling at the edges"
+    },
+    {
+      "stage": "Brown the onions",
+      "heat": "Oven 350°F (175°C)",
+      "time": "10 min",
+      "done_when": "Onions golden brown"
+    }
+  ],
+  "tips": [
+    "This is the classic recipe doubled. For the original size, halve everything, use a 1½-quart dish and bake 25 minutes plus 5 with the onions.",
+    "To take it somewhere, bake it in a foil pan, let it stand 10 minutes, then put the lid on. A cardboard lid goes on after baking, never in the oven.",
+    "Make ahead: assemble without the topping onions, cover and refrigerate up to a day. Add 5 to 10 minutes to the first bake.",
+    "One 6 oz can of fried onions is about 2⅔ cups, the right amount for the doubled recipe."
+  ],
+  "variations": [
+    "Fresh green beans: 3 lb, trimmed and boiled 5 minutes, in place of the cans.",
+    "Frozen cut green beans: two 16 oz bags, thawed and drained.",
+    "Stir in 1 cup shredded cheddar with the beans.",
+    "Add ½ cup cooked bacon pieces with the beans."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "the classic Campbell's recipe, via Louisiana Kitchen & Culture and Jessica Gavin",
+    "source_urls": [
+      "https://louisiana.kitchenandculture.com/print/recipes/campbells-classic-green-bean-casserole",
+      "https://www.jessicagavin.com/campbells-green-bean-casserole/"
+    ],
+    "created": "2026-11-17",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/green-bean-casserole/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from the classic Campbell's recipe, via Louisiana Kitchen & Culture and Jessica Gavin",
+  "total_text": "50 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat",
+    "soybeans"
+  ],
+  "safety": []
+}

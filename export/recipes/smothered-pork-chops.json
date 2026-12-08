@@ -1,0 +1,253 @@
+{
+  "name": "Smothered Pork Chops",
+  "slug": "smothered-pork-chops",
+  "description": "Thick bone-in pork chops browned in cast iron, then simmered in a slow-cooked onion and buttermilk gravy until tender.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 60,
+    "total_time_min": 70,
+    "active_time_min": 35
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop",
+    "meat-thermometer",
+    "tongs"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "pork-chops"
+  ],
+  "main_veg": [
+    "onion"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "bone-in pork chops",
+      "qty": "4",
+      "group": "Chops",
+      "prep": "bone-in, about 1 inch thick",
+      "display": "4 bone-in pork chops, bone-in, about 1 inch thick",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "poultry seasoning",
+      "qty": "1 tsp",
+      "group": "Chops",
+      "display": "1 tsp poultry seasoning",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "to taste",
+      "group": "Chops",
+      "prep": "for the chops, plus a pinch for the onion",
+      "display": "to taste salt, for the chops, plus a pinch for the onion",
+      "scalable": false
+    },
+    {
+      "item": "black pepper",
+      "qty": "to taste",
+      "group": "Chops",
+      "display": "to taste black pepper",
+      "scalable": false
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "2 tbsp",
+      "group": "Chops",
+      "display": "2 tbsp vegetable oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1 tbsp",
+      "group": "Gravy",
+      "display": "1 tbsp butter",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1",
+      "group": "Gravy",
+      "prep": "large, halved and thinly sliced",
+      "display": "1 yellow onion, large, halved and thinly sliced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "group": "Gravy",
+      "prep": "minced",
+      "display": "4 garlic cloves, minced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "1½ tbsp",
+      "group": "Gravy",
+      "display": "1½ tbsp all-purpose flour",
+      "qty_num": 1.5,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "1½ cups",
+      "group": "Gravy",
+      "display": "1½ cups chicken broth",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "buttermilk",
+      "qty": "¼ cup",
+      "group": "Gravy",
+      "prep": "or the milk-and-vinegar swap in Tips",
+      "display": "¼ cup buttermilk, or the milk-and-vinegar swap in Tips",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "¼ cup",
+      "group": "Gravy",
+      "display": "¼ cup water",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Dry the chops with paper towels and season both sides with the poultry seasoning, salt and pepper. Cut the onion in half through the root, slice it into thin half-moons, and mince the garlic."
+    },
+    {
+      "step": 2,
+      "text": "Warm the oil in a large cast-iron skillet over medium-high heat until it shimmers, about 2 minutes. Brown the chops without moving them for 5 minutes, flip with tongs and brown the other side 5 minutes; the centers are still underdone. Set them on a plate."
+    },
+    {
+      "step": 3,
+      "text": "Leave only a thin film of fat in the skillet. Lower the heat to medium, melt the butter and add the onion with a pinch of salt. Stir every couple of minutes until soft and a deep golden color, about 15 minutes, turning the heat down if the edges start to scorch."
+    },
+    {
+      "step": 4,
+      "text": "Add the garlic and stir 1 minute. Dust the flour over the onion and stir 2 minutes longer to cook out the raw flour taste."
+    },
+    {
+      "step": 5,
+      "text": "Add the broth and scrape the browned bits from the pan bottom with a wooden spoon; this is deglazing, and those bits flavor the gravy. Add any juices from the plate, whisk in the buttermilk and the water, and bring to a gentle simmer. Lower the heat and cook, stirring now and then, until the onion is very soft and the gravy coats a spoon, about 20 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Return the chops to the skillet and spoon gravy over them. Simmer on low until the meat is tender and a thermometer in the thickest part, not touching the bone, reads 145°F (63°C), about 10 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Take the skillet off the heat and rest the chops in the gravy 2 minutes. Season the gravy with salt and pepper to taste and serve each chop with gravy over it."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium-high then low · Brown 5 min per side · Gravy 20 min · Chops back 10 min",
+    "done_when": "Chops read 145°F (63°C) in the thickest part; gravy coats a spoon",
+    "gear": "Large cast-iron skillet + meat thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown chops",
+      "heat": "Skillet, medium-high",
+      "time": "5 min per side",
+      "done_when": "Deep brown crust; not cooked through yet"
+    },
+    {
+      "stage": "Brown onion",
+      "heat": "Skillet, medium",
+      "time": "~15 min",
+      "done_when": "Soft and deep golden brown"
+    },
+    {
+      "stage": "Cook garlic and flour",
+      "heat": "Skillet, medium",
+      "time": "1 min + 2 min",
+      "done_when": "Flour no longer smells raw"
+    },
+    {
+      "stage": "Simmer gravy",
+      "heat": "Skillet, low",
+      "time": "20 min",
+      "done_when": "Onion falling apart; gravy coats a spoon"
+    },
+    {
+      "stage": "Simmer chops in gravy",
+      "heat": "Skillet, low",
+      "time": "~10 min",
+      "done_when": "145°F (63°C) in the thickest part"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "2 min",
+      "done_when": "Ready to plate"
+    }
+  ],
+  "tips": [
+    "No buttermilk: stir ¾ tsp white vinegar or lemon juice into ¼ cup milk and let it stand 5 minutes.",
+    "Thick bone-in chops stay juicy through the long simmer; thin chops dry out, so see Variations for boneless.",
+    "Give the onion the full 15 minutes. Pale onion makes a thin, sharp gravy; well-browned onion makes it sweet and savory.",
+    "Refrigerate leftover chops in their gravy up to 3 days. Reheat covered over low, with a splash of broth if the gravy has set."
+  ],
+  "variations": [
+    "Leaner: use boneless center-cut loin chops about ¾ inch thick. Brown 3 to 4 minutes per side and shorten the final simmer to 5 or 6 minutes, still to 145°F (63°C).",
+    "Slow cooker: after making the gravy, put the browned chops in a slow cooker, pour the gravy over and cook on low 4 hours until tender. Boil the gravy in a skillet 5 minutes to thicken it before serving.",
+    "No poultry seasoning: use ½ tsp dried thyme and ½ tsp dried sage."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/234803/chef-johns-smothered-pork-chops/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/smothered-pork-chops/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 10 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "name": "Red Beans and Rice",
+  "slug": "red-beans-and-rice",
+  "description": "Kidney beans and instant brown rice simmered with onion, green pepper, garlic, cumin and oregano in one pot.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 25,
+    "total_time_min": 30
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "beans"
+  ],
+  "main_veg": [
+    "onion",
+    "green-bell-pepper"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "olive oil",
+      "qty": "1 tbsp",
+      "display": "1 tbsp olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1 cup, cut into ½-inch pieces (about 1 medium)",
+      "display": "1 cup, cut into ½-inch pieces (about 1 medium) onion",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "green bell pepper",
+      "qty": "1 cup diced (about 1 large)",
+      "prep": "rinsed, cut into ¼-inch dice",
+      "display": "1 cup diced (about 1 large) green bell pepper, rinsed, cut into ¼-inch dice",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "1 tbsp minced or pressed (2–3 cloves)",
+      "display": "1 tbsp minced or pressed (2–3 cloves) garlic cloves",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1½ tsp",
+      "prep": "ground",
+      "display": "1½ tsp cumin, ground",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "1½ tsp",
+      "display": "1½ tsp dried oregano",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "1 can (14.5 oz), or 1¾ cups from a 32 oz carton",
+      "prep": "low-sodium; vegetable broth also works",
+      "display": "1 can (14.5 oz), or 1¾ cups from a 32 oz carton chicken broth, low-sodium; vegetable broth also works",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "instant brown rice",
+      "qty": "½ cup uncooked",
+      "prep": "must be instant; regular brown rice won't cook in 10 minutes",
+      "display": "½ cup uncooked instant brown rice, must be instant; regular brown rice won't cook in 10 minutes",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "red kidney beans",
+      "qty": "2 cans (15 oz each)",
+      "prep": "low-sodium if available, drained and rinsed",
+      "display": "2 cans (15 oz each) red kidney beans, low-sodium if available, drained and rinsed",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oil in a Dutch oven, or a 12-inch sauté pan with a lid, over medium heat. Cook the onion, stirring now and then, until it starts to soften but has not browned, about 5 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Meanwhile, cut the green pepper into ¼-inch dice: slice it lengthwise into ¼-inch strips, hold the strips together and cut across them. Add the pepper to the onion, cover and cook 5 minutes, stirring now and then."
+    },
+    {
+      "step": 3,
+      "text": "While the vegetables cook, mince the garlic. Stir the garlic, cumin and oregano into the pot and cook 1 minute, until fragrant."
+    },
+    {
+      "step": 4,
+      "text": "Stir in the broth and rice, cover and simmer until the rice is tender, 10 minutes. A simmer is small, steady bubbles, not a hard boil."
+    },
+    {
+      "step": 5,
+      "text": "Meanwhile, drain the beans in a colander and rinse them well."
+    },
+    {
+      "step": 6,
+      "text": "Stir in the beans, cover and simmer 5 minutes, until the beans are hot and the flavors blend."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, covered simmer · Rice 10 min + beans 5 min",
+    "done_when": "Rice tender and most of the broth absorbed; beans hot",
+    "gear": "Dutch oven (or 12-inch sauté pan with a lid) + colander"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soften onion",
+      "heat": "Dutch oven, medium",
+      "time": "5 min",
+      "done_when": "Starting to soften, not brown"
+    },
+    {
+      "stage": "Cook pepper",
+      "heat": "Dutch oven, medium, covered",
+      "time": "5 min",
+      "done_when": "Pepper softened"
+    },
+    {
+      "stage": "Cook garlic + spices",
+      "heat": "Dutch oven, medium",
+      "time": "1 min",
+      "done_when": "Fragrant"
+    },
+    {
+      "stage": "Simmer rice",
+      "heat": "Dutch oven, covered simmer",
+      "time": "10 min",
+      "done_when": "Rice tender"
+    },
+    {
+      "stage": "Simmer with beans",
+      "heat": "Dutch oven, covered simmer",
+      "time": "5 min",
+      "done_when": "Beans hot through"
+    }
+  ],
+  "tips": [
+    "The rice keeps absorbing liquid as it stands, so add a splash of broth or water when reheating. Keeps 4 days in the fridge.",
+    "The recipe makes 4 servings of 2 cups. A doubled batch fits a Dutch oven; add 2 to 3 minutes to the rice simmer and check that it is tender.",
+    "Steamed or roasted broccoli goes well alongside."
+  ],
+  "variations": [
+    "Smoked sausage: brown 12 oz sliced smoked turkey sausage or andouille in the pot before the onion, set it aside and stir it back in with the beans.",
+    "Cajun: add 1 tsp Cajun seasoning with the cumin and oregano and serve with hot sauce.",
+    "Add 1 chopped celery rib with the onion for the onion, pepper and celery base of Louisiana cooking."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/red-beans-and-rice/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

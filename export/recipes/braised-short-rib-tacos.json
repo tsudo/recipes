@@ -1,0 +1,258 @@
+{
+  "name": "Braised Short Rib Tacos",
+  "slug": "braised-short-rib-tacos",
+  "description": "Bone-in beef short ribs braised in the oven in a tomato and cocoa sauce, then shredded for corn tortilla tacos topped with crumbled queso fresco and pico de gallo.",
+  "serves": 6,
+  "cook_temp_f": 325,
+  "timing": {
+    "prep_time_min": 30,
+    "cook_time_min": 225,
+    "total_time_min": 255,
+    "active_time_min": 60,
+    "rest_time_min": 15
+  },
+  "equipment": [
+    "dutch-oven",
+    "oven-standard",
+    "stovetop",
+    "tongs"
+  ],
+  "cuisine": "mexican",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "beef-short-ribs"
+  ],
+  "main_veg": [
+    "carrots"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "vegetable oil",
+      "qty": "2 tbsp",
+      "prep": "or canola oil",
+      "display": "2 tbsp vegetable oil, or canola oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "bone-in beef short ribs",
+      "qty": "6 (about 3½ lb)",
+      "display": "6 (about 3½ lb) bone-in beef short ribs",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "¼ tsp",
+      "display": "¼ tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "display": "¼ tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "2 medium",
+      "prep": "finely chopped",
+      "display": "2 medium carrots, finely chopped",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1 small",
+      "prep": "finely chopped",
+      "display": "1 small yellow onion, finely chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "unsweetened cocoa powder",
+      "qty": "2 tbsp",
+      "display": "2 tbsp unsweetened cocoa powder",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "tomato sauce",
+      "qty": "1 can (15 oz)",
+      "display": "1 can (15 oz) tomato sauce",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "beef broth",
+      "qty": "1½ cups",
+      "prep": "or a 12 oz bottle of dark beer",
+      "display": "1½ cups beef broth, or a 12 oz bottle of dark beer",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "as needed",
+      "prep": "only if needed to cover the ribs",
+      "display": "as needed water, only if needed to cover the ribs",
+      "scalable": false
+    },
+    {
+      "item": "corn tortillas",
+      "qty": "12",
+      "group": "To serve",
+      "prep": "6-inch, warmed",
+      "display": "12 corn tortillas, 6-inch, warmed",
+      "qty_num": 12.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "pico de gallo",
+      "qty": "¾ cup",
+      "group": "To serve",
+      "display": "¾ cup pico de gallo",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "queso fresco",
+      "qty": "¾ cup",
+      "group": "To serve",
+      "prep": "crumbled; or feta",
+      "display": "¾ cup queso fresco, crumbled; or feta",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 325°F (165°C), about 15 minutes. Finely chop the carrots and onion. Pat the ribs dry with paper towels and season them all over with the salt and pepper."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oil in an ovenproof Dutch oven over medium-high heat. Sear the ribs in 2 batches, turning with tongs, until each side is a deep brown, 8 to 10 minutes per batch; this browning gives the sauce most of its flavor and color. Set the ribs aside on a plate."
+    },
+    {
+      "step": 3,
+      "text": "Lower the heat to medium. Cook the carrots and onion in the remaining fat, stirring often, until they begin to brown, 3 to 5 minutes. Add the cocoa and stir until it smells toasted, 1 to 2 minutes. Pour in the tomato sauce and broth and scrape up the browned bits stuck to the pot (this is deglazing; the bits hold a lot of flavor). Bring to a boil and let it bubble gently 2 to 3 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Return the ribs to the pot, adding water only if needed to just cover them. Cover and braise (cook slowly in liquid) in the oven until a fork slides in easily and the meat comes away from the bone, 2½ to 3 hours, well past the safe 145°F (63°C). Begin checking at 2½ hours."
+    },
+    {
+      "step": 5,
+      "text": "Take the pot out of the oven. Transfer the ribs to a cutting board with tongs and leave them until cool enough to handle, about 15 minutes. Meanwhile, strain the braising liquid into a bowl or large measuring cup, let the fat rise for a few minutes and spoon it off. Discard the fat in the trash, not the drain."
+    },
+    {
+      "step": 6,
+      "text": "Pull the meat from the bones, discard the bones and shred the meat with two forks. To warm the tortillas, wrap them in a damp paper towel and microwave 45 to 60 seconds, or heat them one at a time in a dry cast-iron skillet."
+    },
+    {
+      "step": 7,
+      "text": "Return the shredded meat and skimmed juices to the Dutch oven over medium heat and stir until hot through, about 5 minutes. Spoon the beef onto the tortillas and finish each taco with queso fresco and pico de gallo."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 325°F (165°C) · Braise covered 2½–3 hr · Cool 15 min",
+    "done_when": "A fork slides in and the meat pulls off the bone",
+    "gear": "Ovenproof Dutch oven with lid + tongs + strainer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat oven",
+      "heat": "Oven 325°F (165°C)",
+      "time": "~15 min",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Brown ribs",
+      "heat": "Dutch oven, medium-high",
+      "time": "8–10 min per batch",
+      "done_when": "Deep brown on all sides"
+    },
+    {
+      "stage": "Build sauce",
+      "heat": "Dutch oven, medium",
+      "time": "3–5 min + 1–2 min + 2–3 min",
+      "done_when": "Vegetables browning; sauce bubbling"
+    },
+    {
+      "stage": "Braise",
+      "heat": "Oven 325°F (165°C), lid on",
+      "time": "2½–3 hr",
+      "done_when": "Fork-tender; meat off the bone"
+    },
+    {
+      "stage": "Cool",
+      "heat": "—",
+      "time": "~15 min",
+      "done_when": "Cool enough to handle; juices skimmed"
+    },
+    {
+      "stage": "Reheat",
+      "heat": "Dutch oven, medium",
+      "time": "~5 min",
+      "done_when": "Meat hot through"
+    }
+  ],
+  "tips": [
+    "Allow the full 3 hours. Short ribs vary in size, and undercooked ones are tough.",
+    "Make ahead: refrigerate the braised meat in its juices overnight. The fat sets on top and lifts off in one piece. Keeps 3 to 4 days in the fridge."
+  ],
+  "variations": [
+    "Dark beer: use a 12 oz bottle in place of the broth. Most of the alcohol cooks off over 3 hours, but not all of it.",
+    "Slow cooker: after step 3, move the ribs and sauce to a slow cooker and cook on low 8 hours, until fork-tender. Continue from step 5.",
+    "Lower carb: serve the beef in lettuce cups or over shredded cabbage instead of tortillas."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/short-rib-tacos/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/braised-short-rib-tacos/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "4 hr 15 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "name": "Black-Eyed Peas with Ham (Dutch Oven)",
+  "slug": "black-eyed-peas-with-ham-dutch-oven",
+  "description": "Dried black-eyed peas simmered low and slow in a Dutch oven with diced ham, onion, garlic, smoked paprika and broth until tender.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 120,
+    "total_time_min": 150
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner",
+    "side"
+  ],
+  "proteins": [
+    "ham"
+  ],
+  "main_veg": [
+    "black-eyed-peas",
+    "onion"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "winter"
+  },
+  "ingredients": [
+    {
+      "item": "dried black-eyed peas",
+      "qty": "1 lb",
+      "display": "1 lb dried black-eyed peas",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tablespoon",
+      "prep": "or bacon grease",
+      "display": "1 tablespoon olive oil, or bacon grease",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1",
+      "prep": "diced",
+      "display": "1 onion, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "prep": "minced",
+      "display": "2 garlic cloves, minced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cooked ham",
+      "qty": "1–2 cups",
+      "prep": "diced",
+      "display": "1–2 cups cooked ham, diced",
+      "scalable": false
+    },
+    {
+      "item": "salt",
+      "qty": "1 teaspoon",
+      "prep": "or to taste",
+      "display": "1 teaspoon salt, or to taste",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "smoked paprika",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon smoked paprika",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "bay leaf",
+      "qty": "1",
+      "display": "1 bay leaf",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "4–5 cups",
+      "prep": "or water; enough to cover the peas by about 1 inch",
+      "display": "4–5 cups chicken broth, or water; enough to cover the peas by about 1 inch",
+      "scalable": false
+    },
+    {
+      "item": "carrot or celery rib",
+      "qty": "1",
+      "optional": true,
+      "prep": "diced",
+      "display": "1 carrot or celery rib, diced (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "hot sauce or red pepper flakes",
+      "qty": "a dash or a pinch",
+      "optional": true,
+      "prep": "for heat",
+      "display": "a dash or a pinch hot sauce or red pepper flakes, for heat (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Rinse the peas, cover them with water by a few inches and soak 6 to 8 hours or overnight, then drain. For a quick soak, boil the peas in water for 2 minutes, take the pot off the heat, leave them 1 hour and drain. Soaking is optional but shortens the cooking time."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oil in a Dutch oven over medium heat. Cook the onion, and the carrot or celery if using, until softened, about 5 minutes. Add the garlic and stir until fragrant, about 30 seconds."
+    },
+    {
+      "step": 3,
+      "text": "Add the peas, ham, broth, bay leaf, salt, pepper and paprika and bring to a boil. Turn the heat to low, set the lid ajar and simmer until the peas are tender, 1½ to 2 hours. Stir now and then, adding liquid as needed to keep the peas just covered."
+    },
+    {
+      "step": 4,
+      "text": "Taste and adjust the seasoning, then serve hot with cornbread, white rice or collard greens alongside."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, low, partially covered · Simmer 1½–2 hr",
+    "done_when": "Peas tender",
+    "gear": "Dutch oven"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soak peas (optional)",
+      "heat": "— (quick soak: boil 2 min, then off heat)",
+      "time": "6–8 hr or overnight; quick soak 1 hr",
+      "done_when": "Drain"
+    },
+    {
+      "stage": "Sauté aromatics",
+      "heat": "Dutch oven, medium",
+      "time": "5 min + 30 sec garlic",
+      "done_when": "Onion softened"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, boil",
+      "time": "~10 min",
+      "done_when": "Boiling; reduce to low"
+    },
+    {
+      "stage": "Simmer peas",
+      "heat": "Dutch oven, low, partially covered",
+      "time": "1½–2 hr",
+      "done_when": "Peas tender; keep just submerged"
+    }
+  ],
+  "tips": [
+    "With a smoked ham hock or ham bone, simmer it in the broth for 30 minutes before the peas go in, then pull the meat from the bone and carry on.",
+    "A splash of hot sauce, cider vinegar or lemon juice at the end brightens the flavor."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/black-eyed-peas-with-ham-dutch-oven/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "2 hr 30 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

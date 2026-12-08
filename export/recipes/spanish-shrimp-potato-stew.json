@@ -1,0 +1,226 @@
+{
+  "name": "Spanish-Style Shrimp Stew",
+  "slug": "spanish-shrimp-potato-stew",
+  "description": "Shrimp and red potatoes simmered with fennel, garlic, tomatoes, lemon and herbs in a light, brothy stew.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 25,
+    "total_time_min": 45
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "shrimp"
+  ],
+  "main_veg": [
+    "tomatoes",
+    "red potatoes",
+    "fennel"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "olive oil",
+      "qty": "1 tbsp",
+      "display": "1 tbsp olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2–3 cloves (about 1 tbsp minced)",
+      "prep": "minced",
+      "display": "2–3 cloves (about 1 tbsp minced) garlic cloves, minced",
+      "scalable": false
+    },
+    {
+      "item": "fennel bulb",
+      "qty": "1 cup (about 1 bulb)",
+      "prep": "outer layers removed, rinsed and diced; or leek or onion",
+      "display": "1 cup (about 1 bulb) fennel bulb, outer layers removed, rinsed and diced; or leek or onion",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "diced tomatoes",
+      "qty": "2 cans (14.5 oz each)",
+      "prep": "no-salt-added",
+      "display": "2 cans (14.5 oz each) diced tomatoes, no-salt-added",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "chicken broth",
+      "qty": "1 cup",
+      "prep": "low-sodium",
+      "display": "1 cup chicken broth, low-sodium",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "red potatoes",
+      "qty": "2 lb",
+      "prep": "small red potatoes, rinsed and quartered",
+      "display": "2 lb red potatoes, small red potatoes, rinsed and quartered",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "large shrimp",
+      "qty": "12 oz (about 24)",
+      "prep": "peeled and deveined",
+      "display": "12 oz (about 24) large shrimp, peeled and deveined",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "oregano",
+      "qty": "2 tbsp fresh, chopped (or 2 tsp dried)",
+      "display": "2 tbsp fresh, chopped (or 2 tsp dried) oregano",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "lemon juice",
+      "qty": "2 tbsp",
+      "prep": "about 1 lemon",
+      "display": "2 tbsp lemon juice, about 1 lemon",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "basil",
+      "qty": "2 tbsp fresh, chopped (or 2 tsp dried)",
+      "display": "2 tbsp fresh, chopped (or 2 tsp dried) basil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "¼ tsp",
+      "display": "¼ tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "prep": "ground",
+      "display": "¼ tsp black pepper, ground",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the olive oil in a Dutch oven over medium heat. Add the garlic and fennel and cook, stirring often, until the fennel starts to soften, 5 to 7 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Add the tomatoes, broth and potatoes and bring to a boil. Lower the heat to a gentle simmer, with small bubbles breaking slowly at the surface, and cook until the potatoes begin to soften, about 10 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Gently stir in the shrimp, oregano, lemon juice and basil and simmer until the shrimp are pink, opaque and 145°F (63°C) inside, about 5 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Season with the salt and pepper."
+    },
+    {
+      "step": 5,
+      "text": "Serve 1½ cups per person, about 6 shrimp each."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, gentle simmer · Potatoes ~10 min · Shrimp ~5 min",
+    "done_when": "Shrimp pink and opaque, 145°F (63°C); potatoes tender",
+    "gear": "Dutch oven + cutting board"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soften fennel and garlic",
+      "heat": "Dutch oven, medium",
+      "time": "5–7 min",
+      "done_when": "Fennel begins to soften"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, high",
+      "time": "Until boiling",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Simmer potatoes",
+      "heat": "Dutch oven, gentle simmer",
+      "time": "~10 min",
+      "done_when": "Potatoes begin to soften"
+    },
+    {
+      "stage": "Cook shrimp",
+      "heat": "Dutch oven, gentle simmer",
+      "time": "~5 min",
+      "done_when": "Pink and fully cooked; 145°F (63°C)"
+    }
+  ],
+  "tips": [
+    "Serve over rice, or with a green salad and garlic bread to soak up the broth.",
+    "Cut the potatoes into pieces about 1 inch across so they are tender in time, and test one with a fork before the shrimp go in. Shrimp turn rubbery when cooked past pink.",
+    "Two pounds of quartered potatoes is about 5 to 6 cups, which makes a thick stew.",
+    "Thaw frozen shrimp overnight in the fridge, or in a bowl of cold water for about 10 minutes.",
+    "Make ahead: cook through step 2 and refrigerate. Bring it back to a simmer and finish with step 3. Warm leftovers gently so the shrimp stay tender."
+  ],
+  "variations": [
+    "Use leek or onion in place of the fennel.",
+    "Add a pinch of smoked paprika with the garlic for a smokier, more Spanish flavor.",
+    "Stir sliced green olives into each bowl at serving."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/spanish-shrimp-potato-stew/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "shellfish"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

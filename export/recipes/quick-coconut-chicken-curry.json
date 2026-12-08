@@ -1,0 +1,251 @@
+{
+  "name": "Quick Coconut Chicken Curry",
+  "slug": "quick-coconut-chicken-curry",
+  "description": "Curry-seasoned chicken simmered in coconut milk blended with ginger and garlic, with spinach folded in at the end and rice on the side.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "total_time_min": 35,
+    "active_time_min": 30
+  },
+  "equipment": [
+    "dutch-oven",
+    "saucepan",
+    "blender",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "indian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "spinach",
+    "onion"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "chicken breast",
+      "qty": "2 lb",
+      "group": "Curry",
+      "prep": "about 4 breasts, cut into 1-inch cubes; boneless thighs also work",
+      "display": "2 lb chicken breast, about 4 breasts, cut into 1-inch cubes; boneless thighs also work",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "curry powder",
+      "qty": "2½ tsp",
+      "group": "Curry",
+      "prep": "mild",
+      "display": "2½ tsp curry powder, mild",
+      "qty_num": 2.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "1½ tsp",
+      "group": "Curry",
+      "display": "1½ tsp kosher salt",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "group": "Curry",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "2 tbsp",
+      "group": "Curry",
+      "prep": "or virgin coconut oil",
+      "display": "2 tbsp vegetable oil, or virgin coconut oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "½",
+      "group": "Curry",
+      "prep": "chopped",
+      "display": "½ yellow onion, chopped",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "coconut milk",
+      "qty": "1 can (13.5 oz)",
+      "group": "Curry",
+      "prep": "full-fat",
+      "display": "1 can (13.5 oz) coconut milk, full-fat",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1 piece (2½ inch)",
+      "group": "Curry",
+      "prep": "peeled",
+      "display": "1 piece (2½ inch) fresh ginger, peeled",
+      "qty_num": 1.0,
+      "qty_unit": "piece",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "group": "Curry",
+      "prep": "peeled",
+      "display": "4 garlic cloves, peeled",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "baby spinach",
+      "qty": "1 bag (5 oz)",
+      "group": "Curry",
+      "display": "1 bag (5 oz) baby spinach",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "fresh cilantro",
+      "qty": "1 bunch",
+      "group": "To serve",
+      "prep": "leaves and tender stems, for serving",
+      "display": "1 bunch fresh cilantro, leaves and tender stems, for serving",
+      "qty_num": 1.0,
+      "qty_unit": "bunch",
+      "scalable": false
+    },
+    {
+      "item": "white rice",
+      "qty": "1 cup",
+      "group": "To serve",
+      "prep": "uncooked; makes about 3 cups",
+      "display": "1 cup white rice, uncooked; makes about 3 cups",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Start the rice: bring the rice, 2 cups water and a pinch of salt to a boil in a saucepan over high heat, about 5 minutes. Cover, lower the heat and simmer 15 minutes, then take it off the heat and let it stand, covered, 5 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Cut the chicken into 1-inch cubes and toss with the curry powder, salt and pepper in a bowl; wash the board and your hands afterward. Chop the onion. Scrape the skin off the ginger with the edge of a spoon and slice it into coins, and peel the garlic."
+    },
+    {
+      "step": 3,
+      "text": "Shake the coconut milk, then blend it with the ginger and garlic until completely smooth, about 1 minute."
+    },
+    {
+      "step": 4,
+      "text": "Heat the oil in a Dutch oven over medium-high for 2 minutes, add the onion and stir until it begins to soften, about 2 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Add the chicken and the coconut mixture and stir. Once it bubbles, lower the heat to medium and cook, stirring every few minutes, until the sauce thickens and the thickest cube reads 165°F (74°C), about 10 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Turn off the heat. Fold in the spinach a handful at a time (to fold, lift the sauce gently up and over the leaves with a spatula) until wilted, about 1 minute."
+    },
+    {
+      "step": 7,
+      "text": "Fluff the rice with a fork and serve the curry over it, with the cilantro alongside."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-high then medium · Simmer chicken in coconut sauce 10 min",
+    "done_when": "Chicken 165°F (74°C) in the thickest cube; sauce thickened",
+    "gear": "Dutch oven + blender + saucepan for rice"
+  },
+  "cook_stages": [
+    {
+      "stage": "Cook rice",
+      "heat": "Saucepan, high then low",
+      "time": "5 min boil + 15 min simmer + 5 min rest",
+      "done_when": "Water absorbed; grains tender"
+    },
+    {
+      "stage": "Soften onion",
+      "heat": "Dutch oven, medium-high",
+      "time": "2 min heat + 2 min",
+      "done_when": "Onion softened"
+    },
+    {
+      "stage": "Simmer chicken in sauce",
+      "heat": "Dutch oven, medium",
+      "time": "10 min",
+      "done_when": "165°F (74°C); sauce thickened"
+    },
+    {
+      "stage": "Wilt spinach",
+      "heat": "Burner off",
+      "time": "1 min",
+      "done_when": "Spinach wilted"
+    }
+  ],
+  "tips": [
+    "A Dutch oven gives two pounds of chicken and a can of coconut milk room to stir; a 12-inch skillet ends up full to the rim.",
+    "The blender purées the ginger and garlic, so there is nothing to mince.",
+    "A standard 13.5 oz can of coconut milk is the right amount."
+  ],
+  "variations": [
+    "Use about 7 boneless, skinless chicken thighs and cook 12 minutes in step 5.",
+    "Cashew and mustard-seed topping: warm 2 tsp oil in a small pan over medium heat, add ¼ cup chopped raw cashews and 1½ tsp yellow or black mustard seeds and stir until fragrant and lightly browned, 2 to 3 minutes. Tip into a bowl at once and spoon over the curry.",
+    "Serve with naan instead of rice, or skip the starch and add roasted broccoli.",
+    "Light coconut milk makes a thinner sauce; simmer 2 minutes longer.",
+    "For heat, pass red pepper flakes or cayenne at the table."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Epicurious",
+    "source_urls": [
+      "https://www.epicurious.com/recipes/food/views/chicken-coconut-curry-in-a-hurry"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/quick-coconut-chicken-curry/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Epicurious",
+  "total_text": "35 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

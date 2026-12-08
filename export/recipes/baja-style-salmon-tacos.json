@@ -1,0 +1,258 @@
+{
+  "name": "Baja-Style Salmon Tacos",
+  "slug": "baja-style-salmon-tacos",
+  "description": "Chili-lime marinated salmon broiled and tucked into whole-wheat tortillas with a crunchy cabbage, onion and jalapeño slaw.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "total_time_min": 35
+  },
+  "equipment": [
+    "sheet-pan",
+    "oven-standard"
+  ],
+  "cuisine": "mexican",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "salmon"
+  ],
+  "main_veg": [
+    "cabbage",
+    "red onion",
+    "jalapeño"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "salmon fillet",
+      "qty": "12 oz",
+      "group": "Salmon",
+      "prep": "cut into 4 portions, 3 oz each",
+      "display": "12 oz salmon fillet, cut into 4 portions, 3 oz each",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "whole-wheat tortillas",
+      "qty": "4 (8-inch)",
+      "group": "To serve",
+      "display": "4 (8-inch) whole-wheat tortillas",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "green cabbage",
+      "qty": "1 cup shredded (about ¼ head)",
+      "group": "Filling",
+      "prep": "rinsed and shredded",
+      "display": "1 cup shredded (about ¼ head) green cabbage, rinsed and shredded",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "lime juice",
+      "qty": "1 tsp",
+      "group": "Filling",
+      "display": "1 tsp lime juice",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "honey",
+      "qty": "1 tsp",
+      "group": "Filling",
+      "display": "1 tsp honey",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "red onion",
+      "qty": "½ cup thinly sliced (about ½ onion)",
+      "group": "Filling",
+      "prep": "thinly sliced; white onion works too",
+      "display": "½ cup thinly sliced (about ½ onion) red onion, thinly sliced; white onion works too",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "jalapeño",
+      "qty": "1 medium (about 2 tbsp minced)",
+      "group": "Filling",
+      "prep": "seeds and membrane removed, minced; green bell pepper for less heat",
+      "display": "1 medium (about 2 tbsp minced) jalapeño, seeds and membrane removed, minced; green bell pepper for less heat",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh cilantro",
+      "qty": "1 tsp minced",
+      "group": "Filling",
+      "prep": "or ½ tsp ground coriander",
+      "display": "1 tsp minced fresh cilantro, or ½ tsp ground coriander",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "½ tbsp",
+      "group": "Marinade",
+      "prep": "corn oil or another vegetable oil",
+      "display": "½ tbsp vegetable oil, corn oil or another vegetable oil",
+      "qty_num": 0.5,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "lime juice",
+      "qty": "1 tbsp",
+      "group": "Marinade",
+      "display": "1 tbsp lime juice",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "chili powder",
+      "qty": "2 tsp",
+      "group": "Marinade",
+      "display": "2 tsp chili powder",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "½ tsp",
+      "group": "Marinade",
+      "prep": "ground",
+      "display": "½ tsp cumin, ground",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground coriander",
+      "qty": "½ tsp",
+      "group": "Marinade",
+      "display": "½ tsp ground coriander",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "¼ tsp",
+      "group": "Marinade",
+      "display": "¼ tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set an oven rack so a sheet pan will sit 3 inches below the broiler element and turn the broiler to high. Line a sheet pan with foil."
+    },
+    {
+      "step": 2,
+      "text": "For the filling, toss the cabbage, 1 tsp lime juice, honey, onion, jalapeño and cilantro in a medium bowl and let it stand until the cabbage softens slightly, 10 to 15 minutes."
+    },
+    {
+      "step": 3,
+      "text": "For the marinade, stir the oil, 1 tbsp lime juice, chili powder, cumin, coriander and salt together in a small bowl."
+    },
+    {
+      "step": 4,
+      "text": "Lay the salmon in a shallow dish and spoon the marinade evenly over it."
+    },
+    {
+      "step": 5,
+      "text": "Transfer the salmon to the lined pan and broil 3 to 4 minutes per side, until it flakes easily at the thickest part and reads 145°F (63°C). Rest 2 to 3 minutes, then cut into strips."
+    },
+    {
+      "step": 6,
+      "text": "Fill each tortilla with a quarter of the filling and one portion of salmon."
+    }
+  ],
+  "cook_card": {
+    "headline": "Broiler high · 3–4 min per side · Rest 2–3 min",
+    "done_when": "Flakes easily with a fork at the thickest part; 145°F (63°C)",
+    "gear": "Foil-lined sheet pan, flat dish for marinating, medium bowl for the filling"
+  },
+  "cook_stages": [
+    {
+      "stage": "Stand filling",
+      "heat": "—",
+      "time": "10–15 min",
+      "done_when": "Cabbage slightly softened"
+    },
+    {
+      "stage": "Broil salmon",
+      "heat": "Broiler, high, rack 3 in",
+      "time": "3–4 min per side",
+      "done_when": "Flakes with a fork; 145°F (63°C)"
+    },
+    {
+      "stage": "Rest salmon",
+      "heat": "—",
+      "time": "2–3 min",
+      "done_when": "Ready to cut into strips"
+    }
+  ],
+  "tips": [
+    "The filling comes to about 1¾ cups, so divide it into four even portions.",
+    "A few minutes in the marinade is enough; past about 30 minutes the lime juice starts to firm the fish.",
+    "Warm the tortillas in a dry pan over medium heat, about 15 seconds per side, while the salmon rests.",
+    "A tomato and cucumber salad with a light vinaigrette goes well alongside.",
+    "Use 1 cup plain coleslaw mix in place of the head of cabbage."
+  ],
+  "variations": [
+    "Grill the salmon instead of broiling it, with the same timing.",
+    "Use green bell pepper in place of the jalapeño for less heat, and white onion in place of red.",
+    "Use ½ tsp ground coriander if you have no fresh cilantro.",
+    "Lower carb: serve the salmon and filling over shredded cabbage or romaine without the tortilla."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/baja-style-salmon-tacos/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "35 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "fish",
+    "wheat"
+  ],
+  "safety": [
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

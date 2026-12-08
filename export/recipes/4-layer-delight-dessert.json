@@ -1,0 +1,169 @@
+{
+  "name": "4-Layer Delight Dessert",
+  "slug": "4-layer-delight-dessert",
+  "description": "A no-bake layered dessert: a chocolate cookie crust, a sweet cream cheese layer, chocolate pudding and whipped topping, chilled until it slices cleanly.",
+  "serves": 12,
+  "timing": {
+    "prep_time_min": 25,
+    "cook_time_min": 0,
+    "total_time_min": 170,
+    "active_time_min": 25,
+    "rest_time_min": 120
+  },
+  "equipment": [
+    "baking-dish",
+    "stand-mixer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dessert"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "Oreos",
+      "qty": "36",
+      "group": "Crust",
+      "prep": "chocolate sandwich cookies, crushed; regular filling, not double-filled",
+      "display": "36 Oreos, chocolate sandwich cookies, crushed; regular filling, not double-filled",
+      "qty_num": 36.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1 stick",
+      "group": "Crust",
+      "prep": "melted, plus more for the dish",
+      "display": "1 stick butter, melted, plus more for the dish",
+      "qty_num": 1.0,
+      "qty_unit": "stick",
+      "scalable": false
+    },
+    {
+      "item": "cream cheese",
+      "qty": "8 oz",
+      "group": "Cream cheese layer",
+      "prep": "softened",
+      "display": "8 oz cream cheese, softened",
+      "qty_num": 8.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "powdered sugar",
+      "qty": "1 cup",
+      "group": "Cream cheese layer",
+      "display": "1 cup powdered sugar",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "Cool Whip",
+      "qty": "2 cups",
+      "prep": "whipped topping, thawed; divided between the cream cheese layer and the top",
+      "display": "2 cups Cool Whip, whipped topping, thawed; divided between the cream cheese layer and the top",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "3 cups",
+      "group": "Pudding layer",
+      "prep": "cold",
+      "display": "3 cups milk, cold",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "instant Jello pudding, chocolate or fudge flavor",
+      "qty": "1 large box (5.9 oz)",
+      "group": "Pudding layer",
+      "prep": "chocolate or fudge instant pudding mix",
+      "display": "1 large box (5.9 oz) instant Jello pudding, chocolate or fudge flavor, chocolate or fudge instant pudding mix",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Make the crust: stir the crushed cookies into the melted butter, press the mixture evenly into a buttered 9x13 dish and chill 30 minutes. For a graham cracker crust, mix crushed graham crackers with the melted butter and the flour, press it in and chill it the same way."
+    },
+    {
+      "step": 2,
+      "text": "Beat the softened cream cheese and powdered sugar with a mixer until smooth. Fold in part of the whipped topping and spread it evenly over the chilled crust."
+    },
+    {
+      "step": 3,
+      "text": "Whisk the cold milk and pudding mix until smooth and let it stand until slightly thickened but still spreadable, a few minutes. Spread it over the cream cheese layer."
+    },
+    {
+      "step": 4,
+      "text": "Spread the rest of the whipped topping evenly over the pudding."
+    },
+    {
+      "step": 5,
+      "text": "Refrigerate until set and firm enough to cut cleanly, at least 2 hours."
+    }
+  ],
+  "cook_card": {
+    "headline": "No-bake · Chill crust 30 min · Chill 2 hr+ before serving",
+    "done_when": "Layers set and firm enough to cut clean",
+    "gear": "9x13 baking dish + mixer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Chill crust",
+      "heat": "—",
+      "time": "30 min",
+      "done_when": "Crust firm"
+    },
+    {
+      "stage": "Thicken pudding",
+      "heat": "—",
+      "time": "A few minutes",
+      "done_when": "Thickened slightly, still spreadable"
+    },
+    {
+      "stage": "Chill",
+      "heat": "—",
+      "time": "2 hr+",
+      "done_when": "Layers set; cuts clean"
+    }
+  ],
+  "tips": [
+    "It sets best with a few hours in the fridge before serving.",
+    "Use regular chocolate sandwich cookies; double-filled ones add too much moisture to the crust.",
+    "Raw flour can carry bacteria. For the graham cracker crust, heat-treat the flour first: microwave it in short bursts, stirring, until it reaches 165°F (74°C), and let it cool."
+  ],
+  "variations": [
+    "Use a graham cracker crust in place of the cookie crust.",
+    "Chocolate or fudge pudding both work."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/4-layer-delight-dessert/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "2 hr 50 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

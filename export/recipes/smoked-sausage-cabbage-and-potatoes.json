@@ -1,0 +1,165 @@
+{
+  "name": "Smoked Sausage, Cabbage and Potatoes",
+  "slug": "smoked-sausage-cabbage-and-potatoes",
+  "description": "Smoked sausage browned with onion, then cooked low and covered with cabbage, carrots and potatoes in a little water until everything is tender.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 50,
+    "total_time_min": 70,
+    "active_time_min": 30
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "smoked-sausage"
+  ],
+  "main_veg": [
+    "cabbage",
+    "carrots",
+    "potatoes"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "smoked sausage",
+      "qty": "2 packages (14 oz each)",
+      "prep": "about 2 lb; halved lengthwise and cut into ¾-inch pieces",
+      "display": "2 packages (14 oz each) smoked sausage, about 2 lb; halved lengthwise and cut into ¾-inch pieces",
+      "qty_num": 2.0,
+      "qty_unit": "packages",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1",
+      "prep": "large, cut into 8 wedges",
+      "display": "1 yellow onion, large, cut into 8 wedges",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "green cabbage",
+      "qty": "1",
+      "prep": "medium head, about 2 lb, cored and chopped",
+      "display": "1 green cabbage, medium head, about 2 lb, cored and chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "½ cup",
+      "display": "½ cup water",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "1 lb",
+      "prep": "cut into ½-inch slices",
+      "display": "1 lb carrots, cut into ½-inch slices",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "russet potatoes",
+      "qty": "5",
+      "prep": "medium, peeled and cut into ¾-inch cubes",
+      "display": "5 russet potatoes, medium, peeled and cut into ¾-inch cubes",
+      "qty_num": 5.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Halve the sausage lengthwise and slice it into ¾-inch half-moons. Cut the onion into 8 wedges. Quarter and core the cabbage and chop it into 1-inch pieces. Slice the carrots ½ inch thick. Peel the potatoes and cut them into ¾-inch cubes, holding them in cold water if they will wait more than 10 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Cook the sausage and onion in a 6-quart or larger Dutch oven over medium heat, stirring occasionally, until the sausage browns at the edges and the onion softens, about 10 minutes. Spoon off all but about 1 tbsp of fat."
+    },
+    {
+      "step": 3,
+      "text": "Add the cabbage and water; it mounds up and shrinks as it cooks. Cover, lower the heat and cook until the cabbage is about half its volume, 10 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Drain the potatoes and stir them in with the carrots. Cover and cook on low, stirring every 10 minutes, until a fork slips easily into a potato, 30 minutes. Add ¼ cup water if the bottom looks dry."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium then low · Brown sausage 10 min · Covered 10 min + 30 min",
+    "done_when": "A fork slides easily through a potato cube; cabbage soft",
+    "gear": "Large Dutch oven (6 qt or bigger) with lid"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown sausage and onion",
+      "heat": "Dutch oven, medium",
+      "time": "10 min",
+      "done_when": "Sausage edges brown; onion soft"
+    },
+    {
+      "stage": "Wilt cabbage",
+      "heat": "Dutch oven, low, covered",
+      "time": "10 min",
+      "done_when": "Cabbage down by about half"
+    },
+    {
+      "stage": "Cook vegetables",
+      "heat": "Dutch oven, low, covered",
+      "time": "30 min",
+      "done_when": "Potatoes fork-tender"
+    }
+  ],
+  "tips": [
+    "With only ½ cup water, the vegetables cook mostly in their own steam. Check 15 minutes into the last stage and add ¼ cup water if the pot is dry.",
+    "Smoked sausage is salty, so taste before adding any. A spoon of Dijon or a splash of cider vinegar brightens it.",
+    "Leftovers keep 4 days in the fridge.",
+    "Leftovers make a good hash: chop them small, crisp them in a skillet with 1 tbsp oil over medium-high for 8 to 10 minutes and top each plate with a fried egg."
+  ],
+  "variations": [
+    "Leaner: turkey or chicken smoked sausage in the same package size.",
+    "Lower carb: use 3 potatoes and add 2 cups trimmed green beans with the carrots."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/cabbage-sausage-supper/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/smoked-sausage-cabbage-and-potatoes/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "1 hr 10 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

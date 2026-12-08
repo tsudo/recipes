@@ -1,0 +1,250 @@
+{
+  "name": "Dutch Oven Greek Chicken with Artichokes and Olives",
+  "slug": "dutch-oven-greek-chicken-with-artichokes-and-olives",
+  "description": "Chicken breasts browned and simmered in a Dutch oven with artichoke hearts, kalamata olives, red onion and Greek dressing, finished with feta.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 45,
+    "total_time_min": 55,
+    "active_time_min": 33
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "artichoke-hearts",
+    "red-onion"
+  ],
+  "tags": [
+    "one-pot"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "display": "2 tbsp olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "6",
+      "prep": "smashed and peeled",
+      "display": "6 garlic cloves, smashed and peeled",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chicken breast",
+      "qty": "2 lb",
+      "prep": "boneless, skinless, about 4 breasts",
+      "display": "2 lb chicken breast, boneless, skinless, about 4 breasts",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "garlic and herb seasoning",
+      "qty": "1 tbsp",
+      "group": "Seasoning",
+      "prep": "salt-free blend",
+      "display": "1 tbsp garlic and herb seasoning, salt-free blend",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "¼ tsp",
+      "group": "Seasoning",
+      "display": "¼ tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "¼ tsp",
+      "group": "Seasoning",
+      "display": "¼ tsp garlic powder",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "group": "Seasoning",
+      "display": "¼ tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "marinated artichoke hearts",
+      "qty": "1 jar (7.5 oz)",
+      "prep": "drained",
+      "display": "1 jar (7.5 oz) marinated artichoke hearts, drained",
+      "qty_num": 1.0,
+      "qty_unit": "jar",
+      "scalable": false
+    },
+    {
+      "item": "kalamata olives",
+      "qty": "1 cup",
+      "prep": "sliced",
+      "display": "1 cup kalamata olives, sliced",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "red onion",
+      "qty": "½",
+      "prep": "sliced",
+      "display": "½ red onion, sliced",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "Greek dressing",
+      "qty": "1 cup (half a 16 oz bottle)",
+      "display": "1 cup (half a 16 oz bottle) Greek dressing",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "cornstarch",
+      "qty": "1 tbsp",
+      "prep": "stirred into 2 tbsp cold water",
+      "display": "1 tbsp cornstarch, stirred into 2 tbsp cold water",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "feta cheese",
+      "qty": "1 container (4 oz)",
+      "optional": true,
+      "prep": "crumbled",
+      "display": "1 container (4 oz) feta cheese, crumbled (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "container",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Smash and peel the garlic. Slice the onion and drain the artichokes. Pat the chicken dry; slice any breast thicker than about 1 inch in half horizontally so the pieces cook evenly. Mix the seasoning blend, salt, garlic powder and pepper in a small bowl."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oil in a Dutch oven over medium heat. Cook the garlic, stirring, until fragrant and light gold at the edges, 1 to 2 minutes, then lift it out onto a plate, leaving the oil."
+    },
+    {
+      "step": 3,
+      "text": "Season one side of the chicken with half the mix. Turn the heat to medium-high and brown the chicken seasoned side down, in batches if needed, 2 minutes. Season the top, turn and brown 2 minutes more; the inside is still raw."
+    },
+    {
+      "step": 4,
+      "text": "Return all the chicken and the garlic to the pot. Tuck the artichokes and olives around it, lay the onion on top and pour the dressing over. Bring to a bubble, about 2 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Cover, turn the heat to low and simmer until the thickest breast reads 165°F (74°C), 20 to 25 minutes. Keep it at small bubbles; a hard boil toughens breast meat."
+    },
+    {
+      "step": 6,
+      "text": "Lift out the chicken and vegetables. Bring the liquid to a boil over medium-high, reducing it 3 to 5 minutes if there is a lot. Stir the cornstarch slurry, pour it in while stirring and boil until the sauce coats a spoon, 2 to 3 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Return the chicken and vegetables, spoon the sauce over and turn off the heat. Season to taste and scatter the feta over at the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven · Brown 2 min a side · Simmer covered on low 20–25 min · Thicken 3 min",
+    "done_when": "Thickest breast 165°F (74°C) in the center",
+    "gear": "Dutch oven with lid + meat thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Cook garlic",
+      "heat": "Dutch oven, medium",
+      "time": "1–2 min",
+      "done_when": "Fragrant; edges light gold"
+    },
+    {
+      "stage": "Brown chicken",
+      "heat": "Dutch oven, medium-high",
+      "time": "2 min per side",
+      "done_when": "Browned outside; inside still raw"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Dutch oven, low, covered",
+      "time": "20–25 min",
+      "done_when": "165°F (74°C) in the thickest breast"
+    },
+    {
+      "stage": "Thicken sauce",
+      "heat": "Dutch oven, medium-high",
+      "time": "2–3 min after the slurry",
+      "done_when": "Coats a spoon"
+    }
+  ],
+  "tips": [
+    "It makes more liquid than you might expect; boil it down for a few minutes before adding the cornstarch if it looks thin.",
+    "A slurry is starch stirred into cold water first, so it thickens without lumps.",
+    "Keeps 4 days in the fridge. Reheat covered in a skillet with a splash of water."
+  ],
+  "variations": [
+    "Use 1 cup homemade red wine vinaigrette in place of bottled dressing: ½ cup olive oil, ⅓ cup red wine vinegar, 1 tsp dried oregano, 1 minced garlic clove, ½ tsp salt, ¼ tsp pepper.",
+    "Use boneless, skinless thighs and simmer 30 to 35 minutes.",
+    "Slow cooker: brown the chicken in a skillet, layer everything in the cooker the same way and cook on low 3 hours or high 1½ hours. Breast dries out past 4 hours on low.",
+    "Roasted garlic: mash 6 roasted cloves into the oil and cook 1 minute in place of the fresh garlic."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/262922/instant-pot-greek-chicken/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/dutch-oven-greek-chicken-with-artichokes-and-olives/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "55 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

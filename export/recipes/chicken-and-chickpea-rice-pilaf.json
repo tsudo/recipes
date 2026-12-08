@@ -1,0 +1,284 @@
+{
+  "name": "Chicken and Chickpea Rice Pilaf",
+  "slug": "chicken-and-chickpea-rice-pilaf",
+  "description": "Browned chicken drumsticks baked on a bed of toasted brown rice, onion and chickpeas in a cast-iron skillet until the rice crisps on top.",
+  "serves": 3,
+  "cook_temp_f": 425,
+  "timing": {
+    "prep_time_min": 8,
+    "cook_time_min": 77,
+    "total_time_min": 90,
+    "active_time_min": 30,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "saucepan",
+    "microwave",
+    "oven-standard",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "other",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-drumsticks"
+  ],
+  "main_veg": [
+    "onion",
+    "chickpeas"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "butter",
+      "qty": "1 tbsp",
+      "group": "Pilaf",
+      "display": "1 tbsp butter",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "group": "Pilaf",
+      "display": "1 tbsp vegetable oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1",
+      "group": "Pilaf",
+      "prep": "diced",
+      "display": "1 onion, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chickpeas",
+      "qty": "1 can (15 oz)",
+      "group": "Pilaf",
+      "prep": "drained",
+      "display": "1 can (15 oz) chickpeas, drained",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "long-grain brown rice",
+      "qty": "1 cup",
+      "group": "Pilaf",
+      "prep": "uncooked",
+      "display": "1 cup long-grain brown rice, uncooked",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "chicken drumsticks",
+      "qty": "6 (about 1¾ lb)",
+      "group": "Chicken",
+      "prep": "skin on",
+      "display": "6 (about 1¾ lb) chicken drumsticks, skin on",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "2 tsp",
+      "prep": "1 tsp for the chicken, 1 tsp for the broth",
+      "display": "2 tsp salt, 1 tsp for the chicken, 1 tsp for the broth",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "2 tsp",
+      "prep": "1 tsp for the chicken, 1 tsp for the broth",
+      "display": "2 tsp black pepper, 1 tsp for the chicken, 1 tsp for the broth",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "1 tsp",
+      "group": "Chicken",
+      "display": "1 tsp paprika",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "¼ tsp",
+      "prep": "for the table",
+      "display": "¼ tsp cayenne pepper, for the table",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dried thyme",
+      "qty": "1 tsp",
+      "group": "Pilaf",
+      "display": "1 tsp dried thyme",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "2 cups",
+      "group": "Pilaf",
+      "display": "2 cups chicken broth",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set a rack in the middle of the oven and heat it to 425°F (220°C). Dice the onion and drain the chickpeas. Dry the drumsticks with paper towels and season them all over with 1 tsp salt, 1 tsp pepper and the paprika."
+    },
+    {
+      "step": 2,
+      "text": "Set a large saucepan on low and melt the butter in it with the oil. Stir in the onion and cook, stirring now and then, until soft and translucent, 10 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Meanwhile, heat a 12-inch cast-iron skillet over medium-high for 2 minutes. Brown the drumsticks, turning every 2 to 3 minutes, until the skin is crisp and golden on all sides, about 10 minutes. Set them on a plate; they are still raw inside. Leave the fat in the skillet."
+    },
+    {
+      "step": 4,
+      "text": "Stir the chickpeas into the onion and heat through, 4 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Add the rice and stir 4 minutes, until the grains are glossy and their tips turn slightly translucent; toasting the rice is what makes a pilaf. Remove the pan from the heat."
+    },
+    {
+      "step": 6,
+      "text": "Combine the broth, 1 tsp salt, 1 tsp pepper and the thyme in a 4-cup glass measure and microwave until boiling, about 4 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Spread the rice mixture in the skillet used for the chicken, pour the hot broth over and stir once. Lay the drumsticks on top and seal the skillet tightly with foil, pressing it around the rim to hold in the steam."
+    },
+    {
+      "step": 8,
+      "text": "Bake 40 minutes, until a few grains tasted from under a lifted corner of foil are tender."
+    },
+    {
+      "step": 9,
+      "text": "Remove the foil and raise the oven to 450°F (230°C). Bake uncovered 15 minutes more, until the top of the rice is browned and crisp and the thickest drumstick reads at least 165°F (74°C) near the bone; 175°F (80°C) gives more tender meat."
+    },
+    {
+      "step": 10,
+      "text": "Let the skillet stand 5 minutes on the stovetop before serving, with the cayenne on the table. Wrap the hot handle in a dry towel or mitt."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 425°F (220°C) covered 40 min · then 450°F (230°C) uncovered 15 min · Rest 5 min",
+    "done_when": "Rice tender and crisp on top; drumsticks 175°F (80°C) near the bone",
+    "gear": "Large saucepan + 12-inch cast-iron skillet + foil + meat thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soften onion",
+      "heat": "Saucepan, low",
+      "time": "10 min",
+      "done_when": "Soft and see-through"
+    },
+    {
+      "stage": "Brown drumsticks",
+      "heat": "Skillet, medium-high",
+      "time": "~10 min, turning",
+      "done_when": "Skin golden and crisp; inside still raw"
+    },
+    {
+      "stage": "Warm chickpeas",
+      "heat": "Saucepan, low",
+      "time": "4 min",
+      "done_when": "Hot"
+    },
+    {
+      "stage": "Toast rice",
+      "heat": "Saucepan, low",
+      "time": "4 min",
+      "done_when": "Grains shiny; tips see-through"
+    },
+    {
+      "stage": "Boil broth",
+      "heat": "Microwave, high",
+      "time": "~4 min",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Bake covered",
+      "heat": "Oven 425°F (220°C)",
+      "time": "40 min",
+      "done_when": "Rice tender"
+    },
+    {
+      "stage": "Bake uncovered",
+      "heat": "Oven 450°F (230°C)",
+      "time": "15 min",
+      "done_when": "Rice crisp on top; drumsticks 175°F (80°C)"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Settled"
+    }
+  ],
+  "tips": [
+    "Brown rice varies. If it is still firm after 40 minutes, add ¼ cup hot broth, re-cover and bake 10 minutes more before uncovering.",
+    "Drumsticks are safe at 165°F (74°C) but most tender between 175°F (80°C) and 185°F (85°C), when the meat near the bone loosens.",
+    "Heating the broth in the microwave saves washing a second pan.",
+    "Allow two drumsticks per person. Eight still fit a 12-inch skillet if you need to feed four.",
+    "Keeps 3 days in the fridge. Reheat covered at 350°F (175°C) for about 15 minutes."
+  ],
+  "variations": [
+    "Leaner: pull the skin off after browning, or use skinless bone-in thighs. The rice comes out a little less rich.",
+    "Faster: use long-grain white rice and check it after 20 minutes covered; uncover once tender.",
+    "Stir 2 cups baby spinach into the rice mixture before adding the broth."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/261364/chicken-and-chickpea-rice-pilaf/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/chicken-and-chickpea-rice-pilaf/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 30 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "name": "Sausage, Lentil and Spinach Soup",
+  "slug": "sausage-lentil-and-spinach-soup",
+  "description": "A hearty soup of pork sausage, brown lentils and cannellini beans simmered in broth with fire-roasted tomatoes, finished with baby spinach.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 55,
+    "total_time_min": 60,
+    "active_time_min": 20
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "pork-sausage"
+  ],
+  "main_veg": [
+    "spinach",
+    "lentils",
+    "cannellini beans"
+  ],
+  "tags": [
+    "freezer-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "bulk pork sausage",
+      "qty": "1 lb",
+      "prep": "mild or regular",
+      "display": "1 lb bulk pork sausage, mild or regular",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "dried brown lentils",
+      "qty": "1 cup",
+      "prep": "rinsed",
+      "display": "1 cup dried brown lentils, rinsed",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "cannellini beans",
+      "qty": "1 can (15 oz)",
+      "prep": "rinsed and drained",
+      "display": "1 can (15 oz) cannellini beans, rinsed and drained",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "chicken broth",
+      "qty": "1 carton (32 oz)",
+      "prep": "reduced-sodium",
+      "display": "1 carton (32 oz) chicken broth, reduced-sodium",
+      "qty_num": 1.0,
+      "qty_unit": "carton",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "1 cup",
+      "display": "1 cup water",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fire-roasted diced tomatoes",
+      "qty": "1 can (14.5 oz)",
+      "prep": "undrained; plain diced tomatoes work",
+      "display": "1 can (14.5 oz) fire-roasted diced tomatoes, undrained; plain diced tomatoes work",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "fresh baby spinach",
+      "qty": "4 oz",
+      "prep": "about 6 cups",
+      "display": "4 oz fresh baby spinach, about 6 cups",
+      "qty_num": 4.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "crumbled goat cheese",
+      "qty": "2 oz",
+      "optional": true,
+      "prep": "for the top",
+      "display": "2 oz crumbled goat cheese, for the top (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "crushed red pepper flakes",
+      "qty": "to taste",
+      "optional": true,
+      "prep": "for the table",
+      "display": "to taste crushed red pepper flakes, for the table (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Rinse the lentils in a strainer, picking out any small stones, and rinse and drain the beans."
+    },
+    {
+      "step": 2,
+      "text": "Crumble the sausage into a Dutch oven and cook over medium heat, breaking it up with a wooden spoon, until no pink remains and it reaches 160°F (71°C), 5 to 7 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Lift the sausage onto a plate lined with paper towels using a slotted spoon. Pour the fat off into a heatproof cup for the trash, not the drain, and put the sausage back in the pot; this keeps the soup from being greasy."
+    },
+    {
+      "step": 4,
+      "text": "Add the lentils, beans, broth and water and bring to a boil over medium-high, about 8 minutes. Cover, lower the heat and simmer gently until the lentils are tender all the way through, about 30 minutes; start tasting at 20, since brown lentils vary."
+    },
+    {
+      "step": 5,
+      "text": "Add the tomatoes and their juice and heat through, 3 to 5 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Off the heat, stir in the spinach until it wilts, 1 to 2 minutes. Ladle into bowls, top with goat cheese if you like and pass red pepper flakes."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, low simmer · Covered ~30 min · Spinach off the heat",
+    "done_when": "Lentils are soft all the way through",
+    "gear": "Dutch oven with lid + strainer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown sausage",
+      "heat": "Dutch oven, medium",
+      "time": "5–7 min",
+      "done_when": "No pink; drained"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, medium-high",
+      "time": "~8 min",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Dutch oven, low, lid on",
+      "time": "~30 min",
+      "done_when": "Lentils soft"
+    },
+    {
+      "stage": "Add tomatoes",
+      "heat": "Dutch oven, low",
+      "time": "3–5 min",
+      "done_when": "Hot through"
+    },
+    {
+      "stage": "Wilt spinach",
+      "heat": "Off heat",
+      "time": "1–2 min",
+      "done_when": "Spinach wilted"
+    }
+  ],
+  "tips": [
+    "The soup thickens as it sits; loosen leftovers with broth or water when reheating. It freezes up to 3 months.",
+    "Split lentils cook in 10 to 15 minutes and break down into a thicker soup."
+  ],
+  "variations": [
+    "Spicy bulk sausage gives the soup more heat.",
+    "Leaner: 1 lb ground turkey or turkey Italian sausage, with 1 tsp Italian seasoning added with the broth.",
+    "Double the spinach for more greens."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/spinach-and-sausage-lentil-soup/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/sausage-lentil-and-spinach-soup/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "1 hr",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

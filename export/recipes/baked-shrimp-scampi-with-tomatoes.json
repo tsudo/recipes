@@ -1,0 +1,185 @@
+{
+  "name": "Baked Shrimp Scampi with Tomatoes",
+  "slug": "baked-shrimp-scampi-with-tomatoes",
+  "description": "Shrimp baked in lemon, garlic and tomatoes with green chiles under a Parmesan bread-crumb topping.",
+  "serves": 4,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 53,
+    "total_time_min": 73,
+    "active_time_min": 12
+  },
+  "equipment": [
+    "baking-dish",
+    "oven-standard",
+    "meat-thermometer"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "shrimp"
+  ],
+  "main_veg": [
+    "tomatoes"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "butter",
+      "qty": "1 tbsp",
+      "prep": "cut into small pieces",
+      "display": "1 tbsp butter, cut into small pieces",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "raw shrimp",
+      "qty": "1 lb (half a 2 lb bag)",
+      "prep": "peeled, deveined, tails off; thawed if frozen",
+      "display": "1 lb (half a 2 lb bag) raw shrimp, peeled, deveined, tails off; thawed if frozen",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "Rotel",
+      "qty": "1 can (10 oz)",
+      "prep": "diced tomatoes with green chiles, drained",
+      "display": "1 can (10 oz) Rotel, diced tomatoes with green chiles, drained",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "lemon",
+      "qty": "1",
+      "prep": "1 tbsp juice; the rest cut into wedges",
+      "display": "1 lemon, 1 tbsp juice; the rest cut into wedges",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "3",
+      "prep": "minced, about 1 tbsp",
+      "display": "3 garlic cloves, minced, about 1 tbsp",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "bread crumbs",
+      "qty": "1 cup",
+      "prep": "plain, dry",
+      "display": "1 cup bread crumbs, plain, dry",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "dried parsley flakes",
+      "qty": "2 tsp",
+      "display": "2 tsp dried parsley flakes",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "Parmesan cheese",
+      "qty": "¼ cup",
+      "prep": "grated",
+      "display": "¼ cup Parmesan cheese, grated",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 375°F (190°C) with a rack in the middle. Thaw frozen shrimp in a sealed zip-top bag set in a bowl of cold water, about 15 minutes, then pat them dry and refrigerate until step 4. Drain the tomatoes in a strainer, mince the garlic and squeeze 1 tbsp juice from the lemon."
+    },
+    {
+      "step": 2,
+      "text": "In a 9-inch square or 10-inch baking dish, stir together the drained tomatoes, lemon juice and garlic, then dot the butter over the top."
+    },
+    {
+      "step": 3,
+      "text": "Bake uncovered until the tomatoes have released their juice and bubble at the edges, about 30 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Stir the raw shrimp, bread crumbs and parsley into the dish, spread it level with the shrimp in a single layer and scatter the Parmesan over the top."
+    },
+    {
+      "step": 5,
+      "text": "Return the dish to the oven until the shrimp are pink, opaque throughout and 145°F (63°C) in the thickest one, 12 to 15 minutes, and the crumbs have absorbed the juices. Serve with lemon wedges."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 375°F (190°C) · Tomatoes 30 min, then 12–15 min with shrimp",
+    "done_when": "Shrimp pink and white through, 145°F (63°C); crumbs have soaked up the juice",
+    "gear": "9-inch square or 10-inch baking dish + meat thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bake tomatoes",
+      "heat": "Oven 375°F (190°C)",
+      "time": "~30 min",
+      "done_when": "Juice released and bubbling at the edges"
+    },
+    {
+      "stage": "Bake with shrimp + crumbs",
+      "heat": "Oven 375°F (190°C)",
+      "time": "12–15 min",
+      "done_when": "Shrimp pink and white through, 145°F (63°C); Parmesan melting"
+    }
+  ],
+  "tips": [
+    "Baking the tomatoes alone first and adding the raw shrimp only for the last 12 to 15 minutes keeps the shrimp tender.",
+    "Thaw frozen shrimp in cold water in a sealed bag; hot water starts cooking the outside.",
+    "A 10 oz or a 14 oz can of tomatoes with green chiles works the same once drained."
+  ],
+  "variations": [
+    "Firmer shrimp: sauté them in the butter in a skillet over medium-high until pink, 4 to 5 minutes, then combine with the tomato mixture and bake 45 minutes before adding the crumbs, parsley and Parmesan for a final 15.",
+    "Milder: use a 14.5 oz can of plain diced tomatoes, drained, in place of the tomatoes with green chiles.",
+    "Lower carb: cut the bread crumbs to ½ cup."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/260644/baked-shrimp-scampi-with-tomatoes/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/baked-shrimp-scampi-with-tomatoes/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 13 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "shellfish",
+    "wheat"
+  ],
+  "safety": [
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

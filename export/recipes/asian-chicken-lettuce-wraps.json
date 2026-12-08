@@ -1,0 +1,292 @@
+{
+  "name": "Asian-Style Chicken Wraps",
+  "slug": "asian-chicken-lettuce-wraps",
+  "description": "Ginger-garlic stir-fried chicken wrapped in lettuce with basil and shredded bok choy, served with a sweet jalapeño-lime dipping sauce.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "total_time_min": 35
+  },
+  "equipment": [
+    "saucepan",
+    "cast-iron-skillet",
+    "stovetop"
+  ],
+  "cuisine": "asian",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "red leaf lettuce",
+    "bok choy"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "jalapeño",
+      "qty": "1 small",
+      "group": "Sauce",
+      "prep": "seeded and minced (about 1 tbsp); use green bell pepper for less heat",
+      "display": "1 small jalapeño, seeded and minced (about 1 tbsp); use green bell pepper for less heat",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2–3 cloves (about 1 tbsp minced)",
+      "group": "Sauce",
+      "prep": "minced",
+      "display": "2–3 cloves (about 1 tbsp minced) garlic cloves, minced",
+      "scalable": false
+    },
+    {
+      "item": "brown sugar",
+      "qty": "3 tbsp",
+      "group": "Sauce",
+      "prep": "or honey",
+      "display": "3 tbsp brown sugar, or honey",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "½ cup",
+      "group": "Sauce",
+      "display": "½ cup water",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fish sauce",
+      "qty": "½ tbsp",
+      "group": "Sauce",
+      "display": "½ tbsp fish sauce",
+      "qty_num": 0.5,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "lime juice",
+      "qty": "2 tbsp",
+      "group": "Sauce",
+      "prep": "from 1 to 2 limes",
+      "display": "2 tbsp lime juice, from 1 to 2 limes",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "group": "Chicken",
+      "prep": "or peanut oil",
+      "display": "1 tbsp vegetable oil, or peanut oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1 tbsp",
+      "group": "Chicken",
+      "prep": "minced",
+      "display": "1 tbsp fresh ginger, minced",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2–3 cloves (about 1 tbsp minced)",
+      "group": "Chicken",
+      "prep": "minced",
+      "display": "2–3 cloves (about 1 tbsp minced) garlic cloves, minced",
+      "scalable": false
+    },
+    {
+      "item": "chicken breast",
+      "qty": "12 oz",
+      "group": "Chicken",
+      "prep": "boneless, skinless, cut into thin strips",
+      "display": "12 oz chicken breast, boneless, skinless, cut into thin strips",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "reduced-sodium soy sauce",
+      "qty": "1 tbsp",
+      "group": "Chicken",
+      "display": "1 tbsp reduced-sodium soy sauce",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "toasted sesame oil",
+      "qty": "1 tbsp",
+      "group": "Chicken",
+      "optional": true,
+      "display": "1 tbsp toasted sesame oil (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "sesame seeds",
+      "qty": "1 tbsp",
+      "group": "Chicken",
+      "optional": true,
+      "display": "1 tbsp sesame seeds (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "red leaf lettuce",
+      "qty": "1 small head",
+      "group": "Wraps",
+      "prep": "leaves separated, rinsed and dried",
+      "display": "1 small head red leaf lettuce, leaves separated, rinsed and dried",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh basil leaves",
+      "qty": "8",
+      "group": "Wraps",
+      "prep": "rinsed and dried",
+      "display": "8 fresh basil leaves, rinsed and dried",
+      "qty_num": 8.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "bok choy",
+      "qty": "2 cups",
+      "group": "Wraps",
+      "prep": "shredded; or napa cabbage",
+      "display": "2 cups bok choy, shredded; or napa cabbage",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "For the sauce, combine the jalapeño, garlic, brown sugar or honey, water, fish sauce and lime juice in a small saucepan and bring to a boil over high heat. Remove from the heat, let it stand 3 to 5 minutes, then refrigerate until cold, about 15 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oil in a large skillet over medium-high heat. Stir-fry the ginger and garlic until cooked but not browned, 30 seconds to 1 minute."
+    },
+    {
+      "step": 3,
+      "text": "Add the chicken and stir-fry until no longer pink inside, 165°F (74°C), 5 to 8 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Add the soy sauce and the sesame oil and seeds, if using, and bring back to a boil. Take the pan off the heat and cover to keep warm."
+    },
+    {
+      "step": 5,
+      "text": "For each wrap, fill a large lettuce leaf with ½ cup chicken, a basil leaf and ¼ cup bok choy and fold it up. Serve 2 wraps per person with ¼ cup sauce for dipping."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium-high · Chicken 5–8 min · Sauce boil, then chill 15 min",
+    "done_when": "Chicken no longer pink inside; sauce cold",
+    "gear": "Small saucepan + large skillet with lid + cutting board"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil sauce",
+      "heat": "Saucepan, high",
+      "time": "Until boiling",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Steep sauce",
+      "heat": "— (off the heat)",
+      "time": "3–5 min",
+      "done_when": "Time is up"
+    },
+    {
+      "stage": "Chill sauce",
+      "heat": "Refrigerator",
+      "time": "~15 min",
+      "done_when": "Cold"
+    },
+    {
+      "stage": "Stir-fry aromatics",
+      "heat": "Skillet, medium-high",
+      "time": "30 sec–1 min",
+      "done_when": "Cooked, not brown"
+    },
+    {
+      "stage": "Stir-fry chicken",
+      "heat": "Skillet, medium-high",
+      "time": "5–8 min",
+      "done_when": "No longer pink inside"
+    },
+    {
+      "stage": "Season and hold",
+      "heat": "Skillet, boil, then off the heat with lid",
+      "time": "Until it boils once",
+      "done_when": "Boiled; covered to stay warm"
+    }
+  ],
+  "tips": [
+    "Make the sauce first: it needs about 20 minutes to boil, stand and chill, and the chicken takes about 12.",
+    "For a packed lunch, keep the chicken, lettuce, bok choy and sauce in separate containers and build the wraps when you eat. The chicken is good cold or warmed 1 minute in the microwave.",
+    "The sauce keeps several days in the fridge."
+  ],
+  "variations": [
+    "Green bell pepper in place of the jalapeño makes a mild sauce.",
+    "Bagged coleslaw mix stands in for the bok choy."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/asian-chicken-lettuce-wraps/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "35 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "fish",
+    "wheat",
+    "soybeans",
+    "sesame"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

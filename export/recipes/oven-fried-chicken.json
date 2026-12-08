@@ -1,0 +1,228 @@
+{
+  "name": "Oven-Fried Chicken",
+  "slug": "oven-fried-chicken",
+  "description": "Skinless bone-in chicken breasts in a seasoned cornflake crust, baked on a rack until crunchy, with no deep frying.",
+  "serves": 4,
+  "cook_temp_f": 425,
+  "timing": {
+    "prep_time_min": 25,
+    "cook_time_min": 35,
+    "total_time_min": 60,
+    "active_time_min": 25,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "sheet-pan",
+    "oven-standard",
+    "meat-thermometer"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast-bone-in"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "nonstick spray",
+      "qty": "1",
+      "group": "Coating",
+      "prep": "for the rack and the chicken",
+      "display": "1 nonstick spray, for the rack and the chicken",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "1/2 cup",
+      "group": "Coating",
+      "display": "1/2 cup all-purpose flour",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "large eggs",
+      "qty": "4",
+      "group": "Coating",
+      "prep": "whites only",
+      "display": "4 large eggs, whites only",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "buttermilk",
+      "qty": "1/2 cup",
+      "group": "Coating",
+      "display": "1/2 cup buttermilk",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "Dijon mustard",
+      "qty": "1 1/2 tsp",
+      "group": "Coating",
+      "display": "1 1/2 tsp Dijon mustard",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "corn flakes",
+      "qty": "3 cups",
+      "group": "Coating",
+      "prep": "about 3 oz, finely crushed",
+      "display": "3 cups corn flakes, about 3 oz, finely crushed",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "group": "Coating",
+      "display": "1 tbsp vegetable oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1/4 tsp",
+      "group": "Coating",
+      "display": "1/4 tsp garlic powder",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "group": "Coating",
+      "prep": "1/2 tsp for the crumbs, 1/2 tsp for the chicken",
+      "display": "1 tsp salt, 1/2 tsp for the crumbs, 1/2 tsp for the chicken",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "group": "Coating",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "poultry seasoning",
+      "qty": "1/8 tsp",
+      "group": "Coating",
+      "display": "1/8 tsp poultry seasoning",
+      "qty_num": 0.125,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "1 pinch",
+      "group": "Coating",
+      "optional": true,
+      "display": "1 pinch cayenne pepper (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "pinch",
+      "scalable": true
+    },
+    {
+      "item": "bone-in split chicken breasts",
+      "qty": "4",
+      "group": "Chicken",
+      "prep": "10 to 12 oz each, skin removed, trimmed and cut in half crosswise",
+      "display": "4 bone-in split chicken breasts, 10 to 12 oz each, skin removed, trimmed and cut in half crosswise",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set a rack in the upper-middle position and heat the oven to 425°F (220°C). Line a rimmed baking sheet with foil, set a wire rack on it, and coat the rack with nonstick spray."
+    },
+    {
+      "step": 2,
+      "text": "Seal the cornflakes in a zipper-lock bag and roll over the bag with a rolling pin (a heavy pan works too) until the flakes are fine crumbs. Set out three shallow dishes: the flour in the first; the egg whites whisked until frothy, then whisked with the buttermilk and mustard, in the second; and the crumbs tossed with the oil, garlic powder, 1/2 tsp salt, 1/4 tsp pepper, poultry seasoning and cayenne in the third."
+    },
+    {
+      "step": 3,
+      "text": "Pat the chicken dry and season with the remaining salt and pepper. One piece at a time, coat only the top and sides: dredge in flour, dip in the egg mixture, then press into the crumbs so they stick. Lay each piece on the rack with the bare side down. A bare bottom keeps the crust from going soggy where it touches the rack."
+    },
+    {
+      "step": 4,
+      "text": "Mist the coated chicken with nonstick spray. Bake until the crust is deep golden and the thickest piece reads 165°F (74°C), about 35 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Let the chicken rest 5 minutes before serving."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 425°F (220°C) · Bake 35 min on a rack · Rest 5 min",
+    "done_when": "Crust deep golden; chicken 165°F (74°C)",
+    "gear": "Rimmed baking sheet + wire rack + three shallow dishes"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bake",
+      "heat": "Oven 425°F (220°C)",
+      "time": "~35 min",
+      "done_when": "Crust golden; 165°F (74°C)"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Juices settled"
+    }
+  ],
+  "tips": [
+    "The rack lets hot air reach the underside, so the chicken cooks evenly and the crust stays crisp.",
+    "Spraying the crumbs with oil is what turns them crunchy and golden without frying."
+  ],
+  "variations": [
+    "Boneless tenders: use 2 lb chicken tenders and bake about 15 minutes, to the same temperature. (Added.)",
+    "Bone-in thighs and drumsticks: skin them and bake to 175°F (79°C), about 40 minutes. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/oven-fried-chicken/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "1 hr",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

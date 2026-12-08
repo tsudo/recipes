@@ -1,0 +1,97 @@
+{
+  "name": "Oven Baked Bacon",
+  "slug": "baked-bacon",
+  "description": "Bacon baked on a parchment-lined sheet pan in a hot oven until crisp, with no stovetop splatter.",
+  "yield": "Any quantity — scales to the amount of bacon",
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 20,
+    "total_time_min": 30
+  },
+  "equipment": [
+    "oven-standard",
+    "sheet-pan"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "breakfast",
+    "side"
+  ],
+  "proteins": [
+    "bacon"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "bacon slices",
+      "qty": "as many as needed",
+      "display": "as many as needed bacon slices",
+      "scalable": false
+    },
+    {
+      "item": "parchment paper",
+      "qty": "to line the baking sheet",
+      "display": "to line the baking sheet parchment paper",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 400°F (205°C)."
+    },
+    {
+      "step": 2,
+      "text": "Line a large rimmed baking sheet with parchment paper."
+    },
+    {
+      "step": 3,
+      "text": "Lay the bacon on the sheet in a single layer, the slices not overlapping."
+    },
+    {
+      "step": 4,
+      "text": "Bake until the bacon is as crisp as you like, 10 to 20 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Move the bacon to a plate lined with paper towels to drain."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 400°F (205°C) · 10–20 min, to taste",
+    "done_when": "As crispy as you'd like",
+    "gear": "large baking sheet + parchment paper"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bake",
+      "heat": "Oven 400°F (205°C)",
+      "time": "10–20 min",
+      "done_when": "As crispy as you'd like"
+    }
+  ],
+  "tips": [
+    "Thick-cut bacon needs the longer end of the time; check thin bacon early.",
+    "Let the fat cool and set on the parchment, then throw it away; don't pour it down the drain."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/baked-bacon/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [],
+  "safety": []
+}

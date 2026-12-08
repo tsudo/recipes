@@ -1,0 +1,115 @@
+{
+  "name": "Pigs in a Blanket",
+  "slug": "pigs-in-a-blanket",
+  "description": "Cocktail sausages rolled in strips of refrigerated crescent dough and baked until golden, a party appetizer that makes four dozen.",
+  "serves": 8,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "total_time_min": 30
+  },
+  "equipment": [
+    "oven-standard",
+    "sheet-pan"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "snack"
+  ],
+  "proteins": [
+    "pork-sausage"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "refrigerated crescent rolls (Pillsbury Original)",
+      "qty": "2 cans (8 oz each)",
+      "prep": "refrigerated crescent roll dough",
+      "display": "2 cans (8 oz each) refrigerated crescent rolls (Pillsbury Original), refrigerated crescent roll dough",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "cocktail-size smoked link sausages or hot dogs",
+      "qty": "48 (from two 14-oz packages)",
+      "prep": "from two 14 oz packages; cut-up hot dogs work too",
+      "display": "48 (from two 14-oz packages) cocktail-size smoked link sausages or hot dogs, from two 14 oz packages; cut-up hot dogs work too",
+      "qty_num": 48.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 375°F (190°C) and set one rack just below the middle and another just above it."
+    },
+    {
+      "step": 2,
+      "text": "Unroll both cans of dough and pull apart the 16 triangles. Slice each one lengthwise into 3 narrow triangles, for 48 pieces in all."
+    },
+    {
+      "step": 3,
+      "text": "Lay a sausage across the wide end of each piece and roll it up toward the tip."
+    },
+    {
+      "step": 4,
+      "text": "Arrange them tip side down on two ungreased baking sheets."
+    },
+    {
+      "step": 5,
+      "text": "Bake both sheets, swapping them between the racks halfway through so they brown evenly, until the dough is golden brown and the sausages are hot through, 165°F (74°C), 12 to 15 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Move them off the sheets right away and serve warm."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 375°F (190°C) · Bake 12–15 min, rotate sheets halfway · Serve immediately",
+    "done_when": "Dough golden brown",
+    "gear": "2 ungreased baking sheets"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bake",
+      "heat": "Oven 375°F (190°C)",
+      "time": "12–15 min, rotate sheets halfway",
+      "done_when": "Golden brown"
+    }
+  ],
+  "tips": [
+    "Serve with mustard, ketchup or barbecue sauce for dipping.",
+    "Roll them up to 2 hours ahead, cover and refrigerate, then bake as above."
+  ],
+  "variations": [
+    "Cut hot dogs into short lengths in place of the cocktail links."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Walking on Sunshine Recipes",
+    "source_urls": [
+      "https://walkingonsunshinerecipes.com/pigs-in-a-blanket-recipe-pillsbury-crescent-rolls/"
+    ],
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/pigs-in-a-blanket/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Walking on Sunshine Recipes",
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "wheat"
+  ],
+  "safety": []
+}

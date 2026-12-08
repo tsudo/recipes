@@ -1,0 +1,262 @@
+{
+  "name": "Freeze-and-Reheat Breakfast Burritos",
+  "slug": "freezer-breakfast-burritos",
+  "description": "Make-ahead breakfast burritos of scrambled egg, bacon, browned potatoes, cheddar and salsa, wrapped in foil and frozen for quick microwave breakfasts.",
+  "serves": 10,
+  "timing": {
+    "prep_time_min": 28,
+    "cook_time_min": 27,
+    "total_time_min": 70,
+    "active_time_min": 55,
+    "rest_time_min": 15
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop",
+    "microwave"
+  ],
+  "cuisine": "breakfast",
+  "meal_type": [
+    "breakfast"
+  ],
+  "proteins": [
+    "bacon",
+    "eggs"
+  ],
+  "main_veg": [
+    "potatoes",
+    "bell-pepper",
+    "onion"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "bacon",
+      "qty": "1 package (12 oz)",
+      "prep": "cooked and crumbled",
+      "display": "1 package (12 oz) bacon, cooked and crumbled",
+      "qty_num": 1.0,
+      "qty_unit": "package",
+      "scalable": false
+    },
+    {
+      "item": "large eggs",
+      "qty": "10",
+      "display": "10 large eggs",
+      "qty_num": 10.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "3 tbsp",
+      "display": "3 tbsp milk",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "prep": "¼ tsp for the eggs, ¼ tsp for the potatoes",
+      "display": "½ tsp salt, ¼ tsp for the eggs, ¼ tsp for the potatoes",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "3 tbsp",
+      "display": "3 tbsp vegetable oil",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "frozen potatoes O'Brien",
+      "qty": "4 cups (from a 28 oz bag)",
+      "prep": "diced potatoes with peppers and onions",
+      "display": "4 cups (from a 28 oz bag) frozen potatoes O'Brien, diced potatoes with peppers and onions",
+      "qty_num": 4.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "¼ tsp",
+      "display": "¼ tsp garlic powder",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "display": "¼ tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "burrito-size flour tortillas",
+      "qty": "10 (10-inch)",
+      "prep": "burrito size",
+      "display": "10 (10-inch) burrito-size flour tortillas, burrito size",
+      "qty_num": 10.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "shredded cheddar cheese",
+      "qty": "1½ cups",
+      "display": "1½ cups shredded cheddar cheese",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "salsa",
+      "qty": "1 cup",
+      "prep": "mild",
+      "display": "1 cup salsa, mild",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "aluminum foil",
+      "qty": "10 sheets (about 12 inches each)",
+      "group": "To wrap and freeze",
+      "prep": "cut a little larger than a tortilla",
+      "display": "10 sheets (about 12 inches each) aluminum foil, cut a little larger than a tortilla",
+      "qty_num": 10.0,
+      "qty_unit": "sheets",
+      "scalable": true
+    },
+    {
+      "item": "gallon freezer bags",
+      "qty": "3",
+      "group": "To wrap and freeze",
+      "display": "3 gallon freezer bags",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Cut 10 pieces of foil about 12 inches long, a little bigger than a tortilla. Whisk the eggs, milk and ¼ tsp salt in a bowl until evenly yellow. Line a plate with paper towels."
+    },
+    {
+      "step": 2,
+      "text": "Cook the bacon in a large cast-iron skillet over medium-high, turning now and then, until browned and crisp, about 10 minutes; work in two batches if it doesn't lie flat. Drain it on the paper towels and crumble it once cool enough to handle. Leave only a thin film of fat in the skillet and hold it on low."
+    },
+    {
+      "step": 3,
+      "text": "Raise the heat to medium-high, add the eggs and stir slowly with a spatula until no liquid egg remains, 160°F (71°C), about 5 minutes. Pull them while they still look slightly moist, since reheating firms them further, and scrape them into a bowl."
+    },
+    {
+      "step": 4,
+      "text": "Heat the oil in the skillet over medium-high. Spread the potatoes in an even layer, season with the garlic powder, the remaining ¼ tsp salt and the pepper, and leave them untouched until browned underneath, 4 to 5 minutes. Turn them in sections and brown the other side, 4 to 5 minutes more."
+    },
+    {
+      "step": 5,
+      "text": "Spread the eggs and potatoes out on large plates and cool 15 minutes. Warm filling steams inside the foil, which softens the tortillas and forms ice crystals in the freezer."
+    },
+    {
+      "step": 6,
+      "text": "Warm the tortillas in two stacks of 5 under a damp paper towel in the microwave, about 20 seconds, so they roll without cracking. Set each on a sheet of foil and layer down the center about 2½ tbsp cheddar, ¼ cup eggs, 1½ tbsp bacon, 1½ tbsp salsa and ⅓ cup potatoes. Fold in the top and bottom edges, then roll up tightly from one side."
+    },
+    {
+      "step": 7,
+      "text": "Wrap each burrito snugly in foil with no tortilla showing. Pack them flat in the freezer bags, 4 to a bag, press out the air, seal and date the bags, and freeze flat for up to 3 months."
+    },
+    {
+      "step": 8,
+      "text": "To reheat one from frozen, remove all the foil, set the burrito on a microwave-safe plate under a damp paper towel and microwave on high 1 minute. Turn it and microwave 1 minute more, then in 30-second bursts until hot through the center, 165°F (74°C)."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium-high · Bacon 10 min · Eggs 5 min · Potatoes 8–10 min · Cool 15 min",
+    "done_when": "Fillings cool before rolling; reheated burrito hot through the center, 165°F (74°C)",
+    "gear": "Large cast-iron skillet + foil + gallon freezer bags; microwave to reheat",
+    "total_text": "About 70 min to make 10; 2 min to reheat one"
+  },
+  "cook_stages": [
+    {
+      "stage": "Cook bacon",
+      "heat": "Skillet, medium-high",
+      "time": "~10 min",
+      "done_when": "Browned and crisp"
+    },
+    {
+      "stage": "Scramble eggs",
+      "heat": "Skillet, medium-high",
+      "time": "~5 min",
+      "done_when": "No liquid egg left, 160°F (71°C); still slightly moist"
+    },
+    {
+      "stage": "Brown potatoes",
+      "heat": "Skillet, medium-high",
+      "time": "4–5 min per side",
+      "done_when": "Browned on both sides"
+    },
+    {
+      "stage": "Cool fillings",
+      "heat": "—",
+      "time": "15 min",
+      "done_when": "No longer steaming"
+    },
+    {
+      "stage": "Reheat one",
+      "heat": "Microwave, high",
+      "time": "1 min + 1 min after flipping",
+      "done_when": "Hot through the center, 165°F (74°C)"
+    }
+  ],
+  "tips": [
+    "Faster from thawed: move one to the fridge the night before, unwrap it and microwave 45 to 60 seconds.",
+    "For a crisp shell, give the microwaved burrito 3 to 4 minutes in an air fryer at 375°F (190°C).",
+    "Cool the fillings fully before rolling; warm filling makes a soggy tortilla and frost inside the foil.",
+    "Leftover frozen potatoes: air-fry at 400°F (205°C) for 15 minutes, shaking once, for a breakfast side."
+  ],
+  "variations": [
+    "Lower carb: use low-carb tortillas, skip the potatoes and stir 2 cups chopped spinach into the eggs for the last minute.",
+    "Leaner: use turkey bacon, or replace 4 of the eggs with 1 cup liquid egg whites.",
+    "Sausage: crumble 6 cooked sausage patties in place of the bacon and scramble the eggs in 1 tbsp oil."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/261844/freeze-and-reheat-breakfast-burritos/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/freezer-breakfast-burritos/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 10 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

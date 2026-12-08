@@ -1,0 +1,193 @@
+{
+  "name": "Uncle Curtis BBQ Sauce",
+  "slug": "uncle-curtis-bbq-sauce-recipe",
+  "description": "A sweet, smoky barbecue sauce of ketchup, Worcestershire, brown sugar and liquid smoke with cayenne and hot sauce, boiled down to the thickness you like.",
+  "yield": "~1 gallon (large batch — halve or quarter for home use)",
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 30,
+    "total_time_min": 85,
+    "rest_time_min": 30
+  },
+  "equipment": [
+    "stockpot",
+    "stovetop"
+  ],
+  "cuisine": "bbq",
+  "meal_type": [
+    "condiment"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "ketchup",
+      "qty": "48 oz",
+      "display": "48 oz ketchup",
+      "qty_num": 48.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "Worcestershire sauce",
+      "qty": "24 oz",
+      "display": "24 oz Worcestershire sauce",
+      "qty_num": 24.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "vinegar",
+      "qty": "16 oz",
+      "prep": "start with 12 oz; see the steps",
+      "display": "16 oz vinegar, start with 12 oz; see the steps",
+      "qty_num": 16.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "brown sugar",
+      "qty": "1 lb",
+      "display": "1 lb brown sugar",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "BBQ spice",
+      "qty": "3 tbsp",
+      "prep": "or a dry barbecue rub without coarse salt crystals",
+      "display": "3 tbsp BBQ spice, or a dry barbecue rub without coarse salt crystals",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1 1/2 tbsp",
+      "display": "1 1/2 tbsp black pepper",
+      "qty_num": 1.5,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "liquid smoke",
+      "qty": "4 oz",
+      "display": "4 oz liquid smoke",
+      "qty_num": 4.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tbsp",
+      "display": "1 tbsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "1 rounded tbsp",
+      "display": "1 rounded tbsp cayenne pepper",
+      "qty_num": 1.0,
+      "qty_unit": "rounded",
+      "scalable": true
+    },
+    {
+      "item": "Tabasco",
+      "qty": "2 tbsp",
+      "prep": "hot pepper sauce",
+      "display": "2 tbsp Tabasco, hot pepper sauce",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Put the ketchup, Worcestershire, brown sugar, BBQ spice, black pepper, liquid smoke, salt, cayenne and hot sauce in a large stockpot."
+    },
+    {
+      "step": 2,
+      "text": "Stir in 12 oz of the vinegar and hold the rest back."
+    },
+    {
+      "step": 3,
+      "text": "Bring to a boil over medium heat, stirring often."
+    },
+    {
+      "step": 4,
+      "text": "After about 10 minutes, taste, then add the remaining vinegar a little at a time until the sauce is as thin as you want."
+    },
+    {
+      "step": 5,
+      "text": "Keep it boiling gently until it thickens, about 30 minutes for one batch and longer for a bigger one."
+    },
+    {
+      "step": 6,
+      "text": "Take the pot off the heat and cool the sauce before using or storing it."
+    }
+  ],
+  "cook_card": {
+    "headline": "Stovetop, medium · Boil ~30 min, adding vinegar to taste · Cool before use",
+    "done_when": "Thickened to the consistency you want",
+    "gear": "large stockpot"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bring to a boil",
+      "heat": "Stockpot, medium",
+      "time": "~15 min",
+      "done_when": "Boiling; stir often"
+    },
+    {
+      "stage": "Boil, then adjust vinegar",
+      "heat": "Stockpot, medium",
+      "time": "~10 min",
+      "done_when": "Taste; add vinegar to desired thinness"
+    },
+    {
+      "stage": "Boil/simmer down",
+      "heat": "Stockpot, medium",
+      "time": "~30 min total boil (longer for bigger batches)",
+      "done_when": "Thickened to preferred consistency"
+    },
+    {
+      "stage": "Cool",
+      "heat": "—",
+      "time": "~30 min",
+      "done_when": "Cool enough to use or store"
+    }
+  ],
+  "tips": [
+    "Any barbecue rub can stand in for the BBQ spice; skip blends with coarse salt crystals.",
+    "More vinegar means a longer boil to thicken. Begin with 12 oz and add to taste.",
+    "Stir often while it boils so it doesn't catch and scorch on the bottom."
+  ],
+  "variations": [
+    "For more or less heat, adjust the cayenne and hot sauce.",
+    "Set the thickness with the amount of vinegar and the length of the boil."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/uncle-curtis-bbq-sauce-recipe/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "1 hr 25 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "fish"
+  ],
+  "safety": []
+}

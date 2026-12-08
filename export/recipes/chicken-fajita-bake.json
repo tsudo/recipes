@@ -1,0 +1,266 @@
+{
+  "name": "Chicken Fajita Bake",
+  "slug": "chicken-fajita-bake",
+  "description": "Fajita-seasoned chicken, peppers and onion layered with corn tortillas, pinto and black beans and cheddar, then baked covered until bubbling.",
+  "serves": 6,
+  "cook_temp_f": 450,
+  "timing": {
+    "prep_time_min": 25,
+    "cook_time_min": 50,
+    "total_time_min": 75,
+    "active_time_min": 40,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "baking-dish",
+    "oven-standard",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "green-bell-pepper",
+    "onion",
+    "tomatoes"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "chicken breast",
+      "qty": "2 lb",
+      "group": "Filling",
+      "prep": "boneless, skinless, cut into ¾-inch dice",
+      "display": "2 lb chicken breast, boneless, skinless, cut into ¾-inch dice",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "group": "Filling",
+      "prep": "plus a little to grease the dish",
+      "display": "1 tbsp vegetable oil, plus a little to grease the dish",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "tomato",
+      "qty": "1",
+      "group": "Filling",
+      "prep": "large, diced",
+      "display": "1 tomato, large, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "green bell pepper",
+      "qty": "1",
+      "group": "Filling",
+      "prep": "cut into strips",
+      "display": "1 green bell pepper, cut into strips",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "½",
+      "group": "Filling",
+      "prep": "large, cut into strips",
+      "display": "½ yellow onion, large, cut into strips",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "¾ cup",
+      "group": "Filling",
+      "display": "¾ cup water",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fajita seasoning",
+      "qty": "2 packets (1.27 oz each)",
+      "group": "Filling",
+      "prep": "mild; see Variations for a homemade blend",
+      "display": "2 packets (1.27 oz each) fajita seasoning, mild; see Variations for a homemade blend",
+      "qty_num": 2.0,
+      "qty_unit": "packets",
+      "scalable": false
+    },
+    {
+      "item": "corn tortillas",
+      "qty": "10 (6 inch)",
+      "group": "Layers",
+      "prep": "cut into quarters",
+      "display": "10 (6 inch) corn tortillas, cut into quarters",
+      "qty_num": 10.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "pinto beans",
+      "qty": "1 can (15.5 oz)",
+      "group": "Layers",
+      "prep": "rinsed and drained",
+      "display": "1 can (15.5 oz) pinto beans, rinsed and drained",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "shredded cheddar cheese",
+      "qty": "2 cups (8 oz)",
+      "group": "Layers",
+      "display": "2 cups (8 oz) shredded cheddar cheese",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "black beans",
+      "qty": "1 can (15.5 oz)",
+      "group": "Layers",
+      "prep": "rinsed and drained",
+      "display": "1 can (15.5 oz) black beans, rinsed and drained",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "green onions",
+      "qty": "¼ cup",
+      "group": "Topping",
+      "prep": "chopped, about 3",
+      "display": "¼ cup green onions, chopped, about 3",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fresh cilantro",
+      "qty": "¼ cup",
+      "group": "Topping",
+      "prep": "chopped; or serve on the side",
+      "display": "¼ cup fresh cilantro, chopped; or serve on the side",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 450°F (230°C) and grease a 9x13 baking dish. Cut the chicken into ¾-inch pieces. On a clean board, dice the tomato, slice the pepper and onion into strips, quarter the tortillas and chop the green onions and cilantro. Rinse and drain the beans."
+    },
+    {
+      "step": 2,
+      "text": "Heat a large cast-iron skillet over medium heat for 2 minutes. Cook the chicken, stirring now and then, until browned outside, about 6 minutes; it does not need to cook through. Move it to a plate."
+    },
+    {
+      "step": 3,
+      "text": "Add the oil to the skillet, then the tomato, pepper and onion, and cook, stirring, until the pepper and onion soften, 5 to 7 minutes. Return the chicken and its juices, add the water and both seasoning packets and stir until the sauce coats everything, 1 to 2 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Layer the dish: half the tortillas, the pinto beans, half the chicken mixture and all the cheddar, then the remaining tortillas, the black beans and the rest of the chicken. Cover tightly with foil."
+    },
+    {
+      "step": 5,
+      "text": "Bake covered at 450°F (230°C) for 25 to 30 minutes, until the sauce bubbles at the edges, the tortillas are lightly browned and a piece of chicken from the center reads 165°F (74°C)."
+    },
+    {
+      "step": 6,
+      "text": "Uncover and let it stand 5 minutes to set. Top with the green onions and cilantro or serve them alongside, and scoop out with a large spoon."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 450°F (230°C) · Bake covered 25–30 min · Rest 5 min",
+    "done_when": "Edges bubbling; chicken in the middle reads 165°F (74°C)",
+    "gear": "Cast-iron skillet + 9x13 baking dish + foil"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown chicken",
+      "heat": "Skillet, medium",
+      "time": "~6 min",
+      "done_when": "Browned outside; not cooked through"
+    },
+    {
+      "stage": "Soften vegetables",
+      "heat": "Skillet, medium",
+      "time": "5–7 min",
+      "done_when": "Pepper and onion soft"
+    },
+    {
+      "stage": "Simmer with seasoning",
+      "heat": "Skillet, medium",
+      "time": "1–2 min",
+      "done_when": "Sauce coats the chicken"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 450°F (230°C), covered",
+      "time": "25–30 min",
+      "done_when": "Edges bubbling; chicken 165°F (74°C)"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Set enough to scoop"
+    }
+  ],
+  "tips": [
+    "Reheat single portions in the microwave. Leftovers also make burrito bowls over lettuce with salsa and sour cream, or quesadillas in flour tortillas with extra cheese.",
+    "A 450°F (230°C) oven can take 15 minutes to heat; turn it on before you start cutting."
+  ],
+  "variations": [
+    "Homemade seasoning: in place of the two packets, use 1 tbsp chili powder, 2 tsp cumin, 1 tsp paprika, 1 tsp garlic powder, 1 tsp onion powder, ½ tsp dried oregano, 1 tsp salt and 1 tsp cornstarch to thicken the sauce.",
+    "Add a red bell pepper with the green one.",
+    "Lower carb: use 6 tortillas in a single bottom layer and serve over shredded lettuce."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/259776/chicken-fajita-bake/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/chicken-fajita-bake/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 15 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

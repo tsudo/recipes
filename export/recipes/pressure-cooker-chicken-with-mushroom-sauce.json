@@ -1,0 +1,253 @@
+{
+  "name": "Pressure Cooker Chicken with Mushroom Sauce",
+  "slug": "pressure-cooker-chicken-with-mushroom-sauce",
+  "description": "Flour-dredged chicken breasts browned and pressure cooked on a bed of garlicky mushrooms, then finished in a light cream sauce.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 15,
+    "total_time_min": 57
+  },
+  "equipment": [
+    "pressure-cooker"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "mushrooms"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "boneless skinless chicken breasts",
+      "qty": "4 (approx. 1.25 lb)",
+      "prep": "boneless, skinless",
+      "display": "4 (approx. 1.25 lb) boneless skinless chicken breasts, boneless, skinless",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "½ cup",
+      "prep": "for dredging",
+      "display": "½ cup all-purpose flour, for dredging",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "salt & pepper",
+      "qty": "to taste",
+      "prep": "1 tsp salt and ½ tsp pepper for the flour, more to taste",
+      "display": "to taste salt & pepper, 1 tsp salt and ½ tsp pepper for the flour, more to taste",
+      "scalable": false
+    },
+    {
+      "item": "butter",
+      "qty": "2 tbsp",
+      "display": "2 tbsp butter",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "display": "2 tbsp olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "button mushrooms",
+      "qty": "12 oz",
+      "prep": "sliced",
+      "display": "12 oz button mushrooms, sliced",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "minced garlic",
+      "qty": "2 tsp",
+      "display": "2 tsp minced garlic",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "Italian seasoning",
+      "qty": "¾ tsp",
+      "display": "¾ tsp Italian seasoning",
+      "qty_num": 0.75,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "1 cup",
+      "prep": "1 cup is the minimum liquid most electric pressure cookers need",
+      "display": "1 cup chicken broth, 1 cup is the minimum liquid most electric pressure cookers need",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "heavy cream",
+      "qty": "½ cup",
+      "display": "½ cup heavy cream",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "parsley",
+      "qty": "2 tbsp",
+      "prep": "chopped",
+      "display": "2 tbsp parsley, chopped",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Stir the flour, 1 tsp salt and ½ tsp pepper together on a plate."
+    },
+    {
+      "step": 2,
+      "text": "Coat each chicken breast in the seasoned flour and shake off the excess."
+    },
+    {
+      "step": 3,
+      "text": "Set the electric pressure cooker to sauté on its highest heat setting."
+    },
+    {
+      "step": 4,
+      "text": "When the pot is hot, after about 3 minutes, pour in the olive oil."
+    },
+    {
+      "step": 5,
+      "text": "Brown the chicken in one layer, in batches if needed, until golden, 3 to 4 minutes per side. The inside is still raw."
+    },
+    {
+      "step": 6,
+      "text": "Move the chicken to a plate and cover it loosely to keep warm."
+    },
+    {
+      "step": 7,
+      "text": "Add the butter and mushrooms and cook, stirring, until the mushrooms soften, 3 to 4 minutes. Add the garlic and Italian seasoning, stir for 30 seconds until fragrant, and season with salt and pepper."
+    },
+    {
+      "step": 8,
+      "text": "Pour in the broth and scrape the bottom of the pot until nothing is stuck to it; this is deglazing, lifting the browned bits into the liquid. Return the chicken to the pot."
+    },
+    {
+      "step": 9,
+      "text": "Lock the lid, turn the valve to sealing and cook at high pressure for 10 minutes."
+    },
+    {
+      "step": 10,
+      "text": "Quick-release the steam, keeping your hands and face clear of the valve. The chicken is done when the thickest part reaches 165°F (74°C). Move it to a platter and cover it."
+    },
+    {
+      "step": 11,
+      "text": "Return the pot to sauté on high heat, stir in the cream and bring it to a simmer. Cook until the sauce thickens slightly, 4 to 5 minutes."
+    },
+    {
+      "step": 12,
+      "text": "Spoon the mushroom sauce over the chicken, scatter the parsley on top and serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Pressure cook HIGH 10 min · Quick release",
+    "done_when": "165°F (74°C) internal; sauce slightly thickened",
+    "gear": "Electric pressure cooker"
+  },
+  "cook_stages": [
+    {
+      "stage": "Heat pot",
+      "heat": "Pressure cooker, sauté high",
+      "time": "Until hot",
+      "done_when": "Pot hot; add oil"
+    },
+    {
+      "stage": "Brown chicken",
+      "heat": "Pressure cooker, sauté high",
+      "time": "3–4 min per side, in batches",
+      "done_when": "Browned"
+    },
+    {
+      "stage": "Mushrooms and garlic",
+      "heat": "Pressure cooker, sauté high",
+      "time": "3–4 min + 30 sec",
+      "done_when": "Mushrooms softened; garlic fragrant"
+    },
+    {
+      "stage": "Deglaze",
+      "heat": "Pressure cooker, sauté high",
+      "time": "~1 min",
+      "done_when": "Bottom scraped clean"
+    },
+    {
+      "stage": "Come to pressure",
+      "heat": "Pressure cooker, sealed",
+      "time": "~10 min",
+      "done_when": "Float valve up; countdown starts"
+    },
+    {
+      "stage": "Pressure cook",
+      "heat": "Pressure cooker, high pressure",
+      "time": "10 min",
+      "done_when": "165°F (74°C) internal"
+    },
+    {
+      "stage": "Quick release",
+      "heat": "Pressure cooker, valve open",
+      "time": "~2 min",
+      "done_when": "Float valve drops; lid opens"
+    },
+    {
+      "stage": "Simmer sauce",
+      "heat": "Pressure cooker, sauté high",
+      "time": "4–5 min",
+      "done_when": "Sauce slightly thickened"
+    }
+  ],
+  "tips": [
+    "Scrape the bottom well before sealing. Flour or browned bits left stuck to the pot can scorch and set off the cooker's burn warning.",
+    "A full cup of broth makes a thinner sauce at first; let it simmer a minute or two longer after the cream goes in.",
+    "Keeps 3 to 4 days in the fridge. Reheat gently so the cream sauce does not split."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/pressure-cooker-chicken-with-mushroom-sauce/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "57 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "name": "Greek-Style Shrimp with Orzo and Feta",
+  "slug": "greek-style-shrimp-with-orzo-and-feta",
+  "description": "Toasted orzo simmered in a quick shrimp broth with tomatoes and saffron, then baked with shrimp under a layer of feta.",
+  "serves": 4,
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 40,
+    "total_time_min": 60,
+    "active_time_min": 25
+  },
+  "equipment": [
+    "microwave",
+    "stovetop",
+    "oven-standard"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "shrimp"
+  ],
+  "main_veg": [
+    "tomatoes"
+  ],
+  "tags": [
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "raw shrimp",
+      "qty": "1 lb",
+      "prep": "medium-large (31 to 40 per pound), peeled and deveined, shells saved",
+      "display": "1 lb raw shrimp, medium-large (31 to 40 per pound), peeled and deveined, shells saved",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1/2 tsp",
+      "prep": "1/4 tsp for the shrimp, 1/4 tsp for the broth",
+      "display": "1/2 tsp salt, 1/4 tsp for the shrimp, 1/4 tsp for the broth",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "3 1/2 cups",
+      "display": "3 1/2 cups water",
+      "qty_num": 3.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "orzo",
+      "qty": "12 oz",
+      "prep": "about 2 cups",
+      "display": "12 oz orzo, about 2 cups",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "diced tomatoes with garlic and onion",
+      "qty": "1 can (14.5 oz)",
+      "prep": "drained, juice saved",
+      "display": "1 can (14.5 oz) diced tomatoes with garlic and onion, drained, juice saved",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "saffron threads",
+      "qty": "1 pinch",
+      "prep": "crumbled",
+      "display": "1 pinch saffron threads, crumbled",
+      "qty_num": 1.0,
+      "qty_unit": "pinch",
+      "scalable": true
+    },
+    {
+      "item": "feta cheese",
+      "qty": "8 oz",
+      "prep": "crumbled, about 2 cups; marinated feta is best",
+      "display": "8 oz feta cheese, crumbled, about 2 cups; marinated feta is best",
+      "qty_num": 8.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "scallions",
+      "qty": "3",
+      "prep": "thinly sliced",
+      "display": "3 scallions, thinly sliced",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 400°F (200°C) with a rack in the center. Pat the shrimp dry, season with 1/4 tsp salt and 1/4 tsp pepper, and refrigerate covered."
+    },
+    {
+      "step": 2,
+      "text": "Put the shrimp shells, water, 1/4 tsp salt and 1/4 tsp pepper in a large microwave-safe bowl, cover, and microwave until the shells turn pink and the liquid is hot, about 6 minutes. Strain and discard the shells."
+    },
+    {
+      "step": 3,
+      "text": "Toast the orzo in a 12-inch oven-safe nonstick skillet over medium heat, stirring, until lightly browned, about 4 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Stir in the shrimp broth, the saved tomato juice and the saffron. Simmer, stirring often, until the orzo is al dente (tender with a little bite left), about 11 minutes. Do not take it further; it keeps cooking in the oven."
+    },
+    {
+      "step": 5,
+      "text": "Take the skillet off the heat. Stir in the shrimp and tomatoes and scatter the feta over the top."
+    },
+    {
+      "step": 6,
+      "text": "Bake until the shrimp are pink and opaque all the way through and the feta is lightly browned, about 20 minutes."
+    },
+    {
+      "step": 7,
+      "text": "With oven mitts on (the handle stays hot), take the skillet out. Sprinkle with the scallions and serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium · Orzo 11 min · Oven 400°F (200°C) · Bake 20 min",
+    "done_when": "Shrimp opaque throughout; feta lightly browned",
+    "gear": "12-inch oven-safe nonstick skillet + large microwave-safe bowl"
+  },
+  "cook_stages": [
+    {
+      "stage": "Shrimp broth",
+      "heat": "Microwave, high",
+      "time": "~6 min",
+      "done_when": "Shells pink"
+    },
+    {
+      "stage": "Toast orzo",
+      "heat": "Skillet, medium",
+      "time": "~4 min",
+      "done_when": "Lightly browned"
+    },
+    {
+      "stage": "Simmer orzo",
+      "heat": "Skillet, medium",
+      "time": "~11 min",
+      "done_when": "Al dente"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 400°F (200°C)",
+      "time": "~20 min",
+      "done_when": "Shrimp opaque; feta browned"
+    }
+  ],
+  "tips": [
+    "Check the orzo early; overcooked orzo turns mushy in the oven.",
+    "Larger or smaller shrimp change the baking time; pull it when the shrimp are opaque at the center."
+  ],
+  "variations": [
+    "No shells (already-peeled shrimp): use 2 cups chicken broth and 1 1/2 cups water in place of the shrimp broth and skip the microwave step. (Added.)",
+    "Marinated feta: toss plain feta with 2 tbsp olive oil, 1/2 tsp dried oregano, grated lemon zest and a pinch of pepper flakes 30 minutes before using."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/greek-style-shrimp-with-orzo-and-feta/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "1 hr",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "shellfish",
+    "wheat"
+  ],
+  "safety": [
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

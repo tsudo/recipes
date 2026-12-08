@@ -1,0 +1,174 @@
+{
+  "name": "Broccoli Casserole",
+  "slug": "broccoli-casserole",
+  "description": "Tender broccoli folded into a creamy mix of mushroom soup, cheddar, mayonnaise and sour cream, baked under a buttery cracker crust.",
+  "serves": 8,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 45,
+    "total_time_min": 60
+  },
+  "equipment": [
+    "oven-standard",
+    "baking-dish",
+    "microwave"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "broccoli"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "fresh broccoli",
+      "qty": "2 heads",
+      "prep": "or 2 bags frozen florets",
+      "display": "2 heads fresh broccoli, or 2 bags frozen florets",
+      "qty_num": 2.0,
+      "qty_unit": "heads",
+      "scalable": true
+    },
+    {
+      "item": "cream of mushroom soup",
+      "qty": "1 can (10.5 oz, condensed)",
+      "prep": "condensed",
+      "display": "1 can (10.5 oz, condensed) cream of mushroom soup, condensed",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "cheddar cheese",
+      "qty": "1 cup",
+      "prep": "grated",
+      "display": "1 cup cheddar cheese, grated",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "mayonnaise",
+      "qty": "2/3 cup",
+      "display": "2/3 cup mayonnaise",
+      "qty_num": 0.6667,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sour cream",
+      "qty": "1/2 cup",
+      "display": "1/2 cup sour cream",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "salt, pepper, garlic powder",
+      "qty": "to taste",
+      "display": "to taste salt, pepper, garlic powder",
+      "scalable": false
+    },
+    {
+      "item": "Ritz crackers",
+      "qty": "1 sleeve (about 3.4 oz, 33 crackers)",
+      "prep": "butter crackers, crushed",
+      "display": "1 sleeve (about 3.4 oz, 33 crackers) Ritz crackers, butter crackers, crushed",
+      "qty_num": 1.0,
+      "qty_unit": "sleeve",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "4 tbsp",
+      "prep": "melted",
+      "display": "4 tbsp butter, melted",
+      "qty_num": 4.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "nonstick spray",
+      "qty": "for greasing dish",
+      "display": "for greasing dish nonstick spray",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C) while you prepare the filling."
+    },
+    {
+      "step": 2,
+      "text": "Cut off the thick stems. Steam fresh broccoli in the microwave, or on the stove in a covered pan with about 1 inch of water, until just tender, a few minutes; drain well. Cook frozen broccoli as the package directs and drain off the water."
+    },
+    {
+      "step": 3,
+      "text": "Chop the broccoli coarsely and put it in a large bowl. Add the soup, cheese, mayonnaise, sour cream and seasonings and stir until evenly mixed."
+    },
+    {
+      "step": 4,
+      "text": "Coat a baking dish lightly with nonstick spray and spread the broccoli mixture in it evenly."
+    },
+    {
+      "step": 5,
+      "text": "Crush the crackers, toss them with the melted butter until coated and spoon them evenly over the top."
+    },
+    {
+      "step": 6,
+      "text": "Bake uncovered at 350°F (175°C) until hot and bubbling with a golden top, about 45 minutes."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Bake uncovered ~45 min",
+    "done_when": "Hot and bubbly with a golden top",
+    "gear": "casserole/baking dish + microwave or stovetop (to steam)"
+  },
+  "cook_stages": [
+    {
+      "stage": "Steam broccoli",
+      "heat": "Microwave, or stovetop with ~1 in water",
+      "time": "A few minutes",
+      "done_when": "Tender; drain well"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 350°F (175°C)",
+      "time": "~45 min, uncovered",
+      "done_when": "Hot and bubbly with a golden top"
+    }
+  ],
+  "tips": [
+    "Assemble ahead and refrigerate before baking; add the cracker topping just before it goes in the oven so it stays crisp."
+  ],
+  "variations": [
+    "Scatter extra cheese under the cracker topping for a richer casserole."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/broccoli-casserole/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "1 hr",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat"
+  ],
+  "safety": []
+}

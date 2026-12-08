@@ -1,0 +1,278 @@
+{
+  "name": "King Ranch Chicken Casserole",
+  "slug": "king-ranch-chicken-casserole",
+  "description": "A Tex-Mex layered casserole of corn tortillas, shredded chicken and a creamy tomato and green chile sauce, baked under cheddar until bubbling.",
+  "serves": 8,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 40,
+    "total_time_min": 60,
+    "rest_time_min": 7
+  },
+  "equipment": [
+    "oven-standard",
+    "stovetop",
+    "baking-dish"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken"
+  ],
+  "main_veg": [
+    "bell-peppers",
+    "onion"
+  ],
+  "tags": [
+    "freezer-friendly"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "display": "2 tbsp olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1 small",
+      "prep": "diced",
+      "display": "1 small yellow onion, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "green bell pepper",
+      "qty": "1 small",
+      "prep": "diced",
+      "display": "1 small green bell pepper, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "red bell pepper",
+      "qty": "1 small",
+      "optional": true,
+      "prep": "diced, for color",
+      "display": "1 small red bell pepper, diced, for color (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic",
+      "qty": "3 cloves",
+      "prep": "minced",
+      "display": "3 cloves garlic, minced",
+      "qty_num": 3.0,
+      "qty_unit": "cloves",
+      "scalable": true
+    },
+    {
+      "item": "Rotel (diced tomatoes & green chiles)",
+      "qty": "1 (10 oz) can",
+      "prep": "diced tomatoes with green chiles, drained",
+      "display": "1 (10 oz) can Rotel (diced tomatoes & green chiles), diced tomatoes with green chiles, drained",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "cream of chicken soup",
+      "qty": "1 (10.5 oz) can",
+      "prep": "condensed",
+      "display": "1 (10.5 oz) can cream of chicken soup, condensed",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "cream of mushroom soup",
+      "qty": "1 (10.5 oz) can",
+      "prep": "condensed",
+      "display": "1 (10.5 oz) can cream of mushroom soup, condensed",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "sour cream",
+      "qty": "1/2 cup",
+      "display": "1/2 cup sour cream",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "chili powder",
+      "qty": "1 1/2 tsp",
+      "display": "1 1/2 tsp chili powder",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1 tsp",
+      "prep": "ground",
+      "display": "1 tsp cumin, ground",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "smoked paprika",
+      "qty": "1/2 tsp",
+      "display": "1/2 tsp smoked paprika",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt and pepper",
+      "qty": "to taste",
+      "display": "to taste salt and pepper",
+      "scalable": false
+    },
+    {
+      "item": "cooked shredded chicken",
+      "qty": "3 cups",
+      "prep": "from a rotisserie chicken or poached breasts",
+      "display": "3 cups cooked shredded chicken, from a rotisserie chicken or poached breasts",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "corn tortillas",
+      "qty": "10-12",
+      "prep": "halved or quartered",
+      "display": "10-12 corn tortillas, halved or quartered",
+      "scalable": false
+    },
+    {
+      "item": "shredded cheddar",
+      "qty": "2 1/2 cups",
+      "prep": "or a cheddar and Monterey Jack blend",
+      "display": "2 1/2 cups shredded cheddar, or a cheddar and Monterey Jack blend",
+      "qty_num": 2.5,
+      "qty_unit": "cups",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C) and grease a 9x13 baking dish."
+    },
+    {
+      "step": 2,
+      "text": "Warm the oil in a large pan over medium heat. Cook the onion and peppers, stirring, until soft, 5 to 7 minutes, then add the garlic and cook 1 minute more."
+    },
+    {
+      "step": 3,
+      "text": "Stir in the tomatoes with green chiles, both soups, the sour cream and the spices, and simmer until hot and smooth, 3 to 5 minutes. Fold in the chicken and take the pan off the heat."
+    },
+    {
+      "step": 4,
+      "text": "Toast the tortillas in a dry pan over medium heat until lightly crisped, about 20 seconds per side."
+    },
+    {
+      "step": 5,
+      "text": "Build the casserole in the dish: about 1 cup of sauce, a layer of tortillas, a generous layer of the chicken mixture and a handful of cheese. Repeat until everything is used, finishing with cheese."
+    },
+    {
+      "step": 6,
+      "text": "Cover with foil and bake 25 minutes. Uncover and bake until bubbling and golden and the center reaches 165°F (74°C), 10 to 15 minutes more."
+    },
+    {
+      "step": 7,
+      "text": "Let it stand 5 to 10 minutes before serving, topped with cilantro or sliced green onions if you like."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Bake 25 min covered + 10–15 min uncovered · Rest 5–10 min",
+    "done_when": "Bubbly and golden; center 165°F (74°C)",
+    "gear": "skillet + 9x13 baking dish"
+  },
+  "cook_stages": [
+    {
+      "stage": "Sauté vegetables",
+      "heat": "Skillet, medium",
+      "time": "5–7 min + 1 min garlic",
+      "done_when": "Onion and peppers softened"
+    },
+    {
+      "stage": "Simmer sauce",
+      "heat": "Skillet, medium",
+      "time": "3–5 min",
+      "done_when": "Hot and blended"
+    },
+    {
+      "stage": "Toast tortillas",
+      "heat": "Dry skillet (or microwave)",
+      "time": "~20 sec per side (or 30 sec microwave)",
+      "done_when": "Lightly toasted or softened"
+    },
+    {
+      "stage": "Bake covered",
+      "heat": "Oven 350°F (175°C)",
+      "time": "25 min",
+      "done_when": "Heated through under foil"
+    },
+    {
+      "stage": "Bake uncovered",
+      "heat": "Oven 350°F (175°C)",
+      "time": "10–15 min",
+      "done_when": "Bubbly and golden"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5–10 min",
+      "done_when": "Sauce settles enough to serve"
+    }
+  ],
+  "tips": [
+    "Toasting the tortillas helps them hold their shape in the sauce instead of going soft.",
+    "To soften the tortillas without a pan, wrap the stack in a damp paper towel and microwave 30 seconds.",
+    "A rotisserie chicken gives about 3 cups of shredded meat.",
+    "Freezes well before or after baking."
+  ],
+  "variations": [
+    "Hotter: add ½ diced jalapeño, or use the hot version of the tomatoes with green chiles.",
+    "Use all cheddar or a cheddar and Monterey Jack blend.",
+    "From raw chicken: simmer about 1½ lb boneless breasts in water until 165°F (74°C), 15 to 20 minutes, then shred for the 3 cups."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/king-ranch-chicken-casserole/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "1 hr",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

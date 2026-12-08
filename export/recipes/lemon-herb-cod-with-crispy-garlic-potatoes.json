@@ -1,0 +1,196 @@
+{
+  "name": "Lemon-Herb Cod with Crispy Garlic Potatoes",
+  "slug": "lemon-herb-cod-with-crispy-garlic-potatoes",
+  "description": "Cod fillets baked with butter, thyme and lemon slices on a bed of garlicky sliced potatoes in one baking dish.",
+  "serves": 4,
+  "cook_temp_f": 425,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "total_time_min": 50,
+    "active_time_min": 15
+  },
+  "equipment": [
+    "baking-dish",
+    "microwave",
+    "oven-standard",
+    "meat-thermometer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "cod"
+  ],
+  "main_veg": [
+    "potatoes"
+  ],
+  "tags": [
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "russet potatoes",
+      "qty": "1 1/2 lb",
+      "group": "Potatoes",
+      "prep": "unpeeled, sliced into 1/4-inch rounds",
+      "display": "1 1/2 lb russet potatoes, unpeeled, sliced into 1/4-inch rounds",
+      "qty_num": 1.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "group": "Potatoes",
+      "display": "2 tbsp olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "3",
+      "group": "Potatoes",
+      "prep": "minced",
+      "display": "3 garlic cloves, minced",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "group": "Potatoes",
+      "prep": "1/2 tsp for the potatoes, 1/2 tsp for the fish",
+      "display": "1 tsp salt, 1/2 tsp for the potatoes, 1/2 tsp for the fish",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "group": "Potatoes",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cod fillets",
+      "qty": "4",
+      "group": "Fish",
+      "prep": "skinless, 6 to 8 oz each, 1 to 1 1/2 inches thick",
+      "display": "4 cod fillets, skinless, 6 to 8 oz each, 1 to 1 1/2 inches thick",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "3 tbsp",
+      "group": "Fish",
+      "prep": "cut into 1/4-inch pieces",
+      "display": "3 tbsp butter, cut into 1/4-inch pieces",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh thyme",
+      "qty": "4 sprigs",
+      "group": "Fish",
+      "optional": true,
+      "display": "4 sprigs fresh thyme (optional)",
+      "qty_num": 4.0,
+      "qty_unit": "sprigs",
+      "scalable": true
+    },
+    {
+      "item": "lemon",
+      "qty": "1",
+      "group": "Fish",
+      "prep": "thinly sliced",
+      "display": "1 lemon, thinly sliced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set a rack in the lower-middle position and heat the oven to 425°F (220°C). In a microwave-safe bowl, toss the potatoes with the oil, garlic, 1/2 tsp salt and 1/4 tsp pepper."
+    },
+    {
+      "step": 2,
+      "text": "Microwave uncovered, stirring halfway, until the potatoes are just tender, about 13 minutes. The head start lets them crisp in the oven in the time the fish takes."
+    },
+    {
+      "step": 3,
+      "text": "Tip the hot potatoes into a 13x9 baking dish and flatten them with a spatula. Pat the cod dry, season with the remaining salt and pepper, and lay it on the potatoes. Top the fish with the butter pieces, thyme sprigs and lemon slices."
+    },
+    {
+      "step": 4,
+      "text": "Bake until the fish flakes apart when nudged with a paring knife and reads 145°F (63°C), about 17 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Slide a wide spatula under the potatoes and fish together and lift each portion onto a plate."
+    }
+  ],
+  "cook_card": {
+    "headline": "Microwave 13 min · Oven 425°F (220°C) · Bake 17 min",
+    "done_when": "Fish flakes; 145°F (63°C)",
+    "gear": "13x9 baking dish + microwave-safe bowl + instant-read thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Par-cook potatoes",
+      "heat": "Microwave, high",
+      "time": "~13 min",
+      "done_when": "Just tender"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 425°F (220°C)",
+      "time": "~17 min",
+      "done_when": "Fish flakes; 145°F (63°C)"
+    }
+  ],
+  "tips": [
+    "Halibut or haddock fillets of the same thickness work the same way.",
+    "Thinner fillets (under 1 inch) cook in about 12 minutes; start checking early."
+  ],
+  "variations": [
+    "Add 1 cup cherry tomatoes, halved, around the fish before baking. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/lemon-herb-cod-with-crispy-garlic-potatoes/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "50 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "fish"
+  ],
+  "safety": [
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

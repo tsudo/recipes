@@ -1,0 +1,223 @@
+{
+  "name": "Corn and Black Bean Burritos",
+  "slug": "corn-and-black-bean-burritos",
+  "description": "Whole-wheat tortillas wrapped around black beans, avocado, simmered corn, celery and green onion with cheddar and salsa, then warmed in the oven.",
+  "serves": 12,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "total_time_min": 40
+  },
+  "equipment": [
+    "saucepan",
+    "cast-iron-skillet",
+    "sheet-pan",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "mexican",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "black-beans"
+  ],
+  "main_veg": [
+    "corn",
+    "avocado",
+    "celery",
+    "green onions"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "green onions",
+      "qty": "¼ cup sliced",
+      "group": "Filling",
+      "prep": "rinsed and sliced into ¼-inch rounds, green tops included",
+      "display": "¼ cup sliced green onions, rinsed and sliced into ¼-inch rounds, green tops included",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "celery",
+      "qty": "¼ cup finely diced (about 1 rib)",
+      "group": "Filling",
+      "prep": "rinsed",
+      "display": "¼ cup finely diced (about 1 rib) celery, rinsed",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "frozen yellow corn",
+      "qty": "1¼ cups",
+      "group": "Filling",
+      "display": "1¼ cups frozen yellow corn",
+      "qty_num": 1.25,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "avocado",
+      "qty": "½ ripe",
+      "group": "Filling",
+      "prep": "peeled and diced",
+      "display": "½ ripe avocado, peeled and diced",
+      "qty_num": 0.5,
+      "qty_unit": "ripe",
+      "scalable": true
+    },
+    {
+      "item": "fresh cilantro",
+      "qty": "2 tbsp chopped",
+      "group": "Filling",
+      "prep": "or 2 tsp dried coriander",
+      "display": "2 tbsp chopped fresh cilantro, or 2 tsp dried coriander",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "black beans",
+      "qty": "1 can (15.5 oz)",
+      "group": "Filling",
+      "prep": "drained and rinsed",
+      "display": "1 can (15.5 oz) black beans, drained and rinsed",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "reduced-fat shredded cheddar cheese",
+      "qty": "¼ cup",
+      "group": "Filling",
+      "display": "¼ cup reduced-fat shredded cheddar cheese",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "salsa",
+      "qty": "¼ cup",
+      "group": "Filling",
+      "prep": "or taco sauce; low-sodium if you can find it",
+      "display": "¼ cup salsa, or taco sauce; low-sodium if you can find it",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "whole-wheat tortillas",
+      "qty": "12 (9-inch)",
+      "group": "To wrap",
+      "prep": "8- or 10-inch tortillas work too",
+      "display": "12 (9-inch) whole-wheat tortillas, 8- or 10-inch tortillas work too",
+      "qty_num": 12.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C)."
+    },
+    {
+      "step": 2,
+      "text": "Put the green onions, celery and frozen corn in a small saucepan and pour in just enough water to cover them."
+    },
+    {
+      "step": 3,
+      "text": "Cover and bring to a boil over high heat, then lower to medium and simmer until the vegetables are tender, about 5 minutes. Drain in a colander and let cool."
+    },
+    {
+      "step": 4,
+      "text": "In a large bowl, stir together the avocado, cilantro, beans, cheese and salsa."
+    },
+    {
+      "step": 5,
+      "text": "Once the corn mixture has cooled slightly, fold it into the avocado mixture."
+    },
+    {
+      "step": 6,
+      "text": "Warm a large dry skillet over medium heat. Heat a tortilla until soft and pliable, about 15 seconds per side, and lay it flat on a board. Spoon ⅓ cup of filling into the center, fold the top and bottom over it, then fold in the sides to close it."
+    },
+    {
+      "step": 7,
+      "text": "Fill the remaining tortillas the same way, setting each burrito seam side down on a sheet pan."
+    },
+    {
+      "step": 8,
+      "text": "Bake at 350°F (175°C) until the burritos are warm through and the cheese has melted, about 5 minutes."
+    }
+  ],
+  "cook_card": {
+    "headline": "Saucepan simmer 5 min · Oven 350°F (175°C) 5 min",
+    "done_when": "Burritos warm through and the cheese melted",
+    "gear": "Small saucepan, large skillet, sheet pan, large mixing bowl"
+  },
+  "cook_stages": [
+    {
+      "stage": "Simmer corn, celery, green onions",
+      "heat": "Saucepan, boil then medium",
+      "time": "5 min after the boil",
+      "done_when": "Vegetables soft; drained"
+    },
+    {
+      "stage": "Warm tortillas",
+      "heat": "Skillet, medium",
+      "time": "About 15 sec per side",
+      "done_when": "Soft and pliable"
+    },
+    {
+      "stage": "Heat burritos",
+      "heat": "Oven 350°F (175°C)",
+      "time": "5 min",
+      "done_when": "Warm; cheese melted"
+    }
+  ],
+  "tips": [
+    "Serve extra salsa on the side.",
+    "Wrapped burritos keep 3 days in the fridge. Reheat in a 350°F (175°C) oven or air fryer for 5 to 6 minutes.",
+    "To keep some filling for later, leave the avocado out of that portion and add fresh avocado when serving."
+  ],
+  "variations": [
+    "Use 2 tsp dried coriander in place of the fresh cilantro.",
+    "Use taco sauce in place of the salsa.",
+    "More protein: stir 1 to 2 cups chopped cooked chicken into the filling with the corn mixture.",
+    "Drained canned corn can replace frozen; still simmer the green onions and celery until soft."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/corn-and-black-bean-burritos/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "40 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": []
+}

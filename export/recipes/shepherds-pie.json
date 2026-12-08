@@ -1,0 +1,331 @@
+{
+  "name": "Shepherd's Pie",
+  "slug": "shepherds-pie",
+  "description": "Ground beef, carrots and peas in a rich gravy seasoned with soy sauce and beer, under a firm, browned mashed potato crust.",
+  "serves": 8,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 65,
+    "total_time_min": 95,
+    "active_time_min": 55,
+    "rest_time_min": 10
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "saucepan",
+    "baking-dish",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-beef"
+  ],
+  "main_veg": [
+    "carrots",
+    "peas",
+    "potatoes"
+  ],
+  "tags": [
+    "freezer-friendly"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "butter",
+      "qty": "2 tbsp",
+      "group": "Filling",
+      "display": "2 tbsp butter",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1",
+      "group": "Filling",
+      "prep": "large, finely chopped",
+      "display": "1 onion, large, finely chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "2",
+      "group": "Filling",
+      "prep": "peeled and finely chopped",
+      "display": "2 carrots, peeled and finely chopped",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "ground beef",
+      "qty": "2 lb",
+      "group": "Filling",
+      "prep": "85 percent lean",
+      "display": "2 lb ground beef, 85 percent lean",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 1/2 tsp",
+      "group": "Filling",
+      "prep": "1/2 tsp for the beef, 1/2 tsp for the potato water, the rest to taste",
+      "display": "1 1/2 tsp salt, 1/2 tsp for the beef, 1/2 tsp for the potato water, the rest to taste",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "group": "Filling",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "5 tbsp",
+      "group": "Filling",
+      "display": "5 tbsp all-purpose flour",
+      "qty_num": 5.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "tomato paste",
+      "qty": "1 tbsp",
+      "group": "Filling",
+      "display": "1 tbsp tomato paste",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "heavy cream",
+      "qty": "1/4 cup",
+      "group": "Filling",
+      "display": "1/4 cup heavy cream",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "1 3/4 cups",
+      "group": "Filling",
+      "display": "1 3/4 cups chicken broth",
+      "qty_num": 1.75,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "beer",
+      "qty": "3/4 cup",
+      "group": "Filling",
+      "prep": "any mild beer, or nonalcoholic amber",
+      "display": "3/4 cup beer, any mild beer, or nonalcoholic amber",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "soy sauce",
+      "qty": "2 tbsp",
+      "group": "Filling",
+      "display": "2 tbsp soy sauce",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "dried thyme",
+      "qty": "3/4 tsp",
+      "group": "Filling",
+      "prep": "or 2 tsp minced fresh",
+      "display": "3/4 tsp dried thyme, or 2 tsp minced fresh",
+      "qty_num": 0.75,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "frozen peas",
+      "qty": "1 cup",
+      "group": "Filling",
+      "display": "1 cup frozen peas",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "russet potatoes",
+      "qty": "2 1/2 lb",
+      "group": "Topping",
+      "prep": "peeled and cut into 2-inch pieces",
+      "display": "2 1/2 lb russet potatoes, peeled and cut into 2-inch pieces",
+      "qty_num": 2.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "2 tbsp",
+      "group": "Topping",
+      "prep": "melted",
+      "display": "2 tbsp butter, melted",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "heavy cream",
+      "qty": "1/3 cup",
+      "group": "Topping",
+      "prep": "warmed",
+      "display": "1/3 cup heavy cream, warmed",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "large eggs",
+      "qty": "1",
+      "group": "Topping",
+      "prep": "beaten",
+      "display": "1 large eggs, beaten",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Melt the butter in a 12-inch skillet over medium-high heat. Cook the onion and carrots until soft, about 8 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Add the beef, 1/2 tsp salt and the pepper and cook, breaking the meat up with a wooden spoon, until browned with no pink left, about 12 minutes (ground beef is safe at 160°F (71°C)). Stir in the flour and tomato paste for 1 minute."
+    },
+    {
+      "step": 3,
+      "text": "Stir in the 1/4 cup cream for 1 minute, then the broth, beer, soy sauce and thyme. Simmer, stirring often, until slightly thickened, about 17 minutes. Off the heat, stir in the peas, season, and spread the filling in a 3-quart broiler-safe baking dish."
+    },
+    {
+      "step": 4,
+      "text": "Meanwhile, heat the oven to 375°F (190°C) with a rack one notch above center. Cover the potatoes with water in a large saucepan, add 1/2 tsp salt and bring to a boil, then simmer until a knife slides in easily, about 18 minutes. Drain, return to the pan and mash with the melted butter and warm cream until smooth. Season."
+    },
+    {
+      "step": 5,
+      "text": "Spread the potatoes over the filling, starting around the edges to seal it in, then filling the center. Smooth the top, brush with the beaten egg, and drag a fork across to make ridges that will brown."
+    },
+    {
+      "step": 6,
+      "text": "Bake until the filling bubbles at the edges, about 15 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Move the rack so the top of the dish sits about 8 inches below the broiler and heat the broiler. Broil until the top is golden, about 4 minutes, watching closely."
+    },
+    {
+      "step": 8,
+      "text": "Let cool 10 minutes before serving."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 375°F (190°C) · Bake 15 min · Broil 4 min · Cool 10 min",
+    "done_when": "Filling bubbling at the edges; top golden",
+    "gear": "12-inch skillet + large saucepan + 3-quart broiler-safe baking dish"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soften vegetables",
+      "heat": "Skillet, medium-high",
+      "time": "~8 min",
+      "done_when": "Soft"
+    },
+    {
+      "stage": "Brown beef",
+      "heat": "Skillet, medium-high",
+      "time": "~12 min",
+      "done_when": "No pink; 160°F (71°C)"
+    },
+    {
+      "stage": "Simmer filling",
+      "heat": "Skillet, simmer",
+      "time": "~17 min",
+      "done_when": "Slightly thickened"
+    },
+    {
+      "stage": "Boil potatoes",
+      "heat": "Saucepan, simmer",
+      "time": "~18 min",
+      "done_when": "Knife slides in"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 375°F (190°C)",
+      "time": "~15 min",
+      "done_when": "Bubbling at edges"
+    },
+    {
+      "stage": "Broil",
+      "heat": "Broiler, high",
+      "time": "~4 min",
+      "done_when": "Top golden"
+    },
+    {
+      "stage": "Cool",
+      "heat": "—",
+      "time": "10 min",
+      "done_when": "Set"
+    }
+  ],
+  "tips": [
+    "The filling keeps 2 days in the fridge; leave the peas out until assembly and reheat the filling on the stove with a splash of broth.",
+    "Sealing the potatoes to the edges keeps the filling from bubbling over, and the egg wash firms the crust."
+  ],
+  "variations": [
+    "Lamb: use 2 lb ground lamb for a traditional shepherd's pie. (Added.)",
+    "No beer: use 3/4 cup more chicken broth. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/shepherds-pie/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "1 hr 35 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat",
+    "soybeans"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook ground meat to 160°F (71°C).",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

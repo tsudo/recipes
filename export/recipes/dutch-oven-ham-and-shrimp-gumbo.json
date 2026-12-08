@@ -1,0 +1,269 @@
+{
+  "name": "Dutch Oven Ham and Shrimp Gumbo",
+  "slug": "dutch-oven-ham-and-shrimp-gumbo",
+  "description": "Ham, black beans and tomatoes simmered with a ham bone, turmeric and chili powder, finished with coconut milk and cooked shrimp and served with rice. Gumbo in name only: there is no roux or okra, and it is closer to a Caribbean ham-and-bean stew.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 85,
+    "total_time_min": 100,
+    "active_time_min": 35
+  },
+  "equipment": [
+    "dutch-oven",
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ham",
+    "shrimp"
+  ],
+  "main_veg": [
+    "onion",
+    "tomatoes"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "garlic cloves",
+      "qty": "1",
+      "prep": "minced",
+      "display": "1 garlic cloves, minced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "ground turmeric",
+      "qty": "1 tsp",
+      "display": "1 tsp ground turmeric",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "chili powder",
+      "qty": "1 tsp",
+      "display": "1 tsp chili powder",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dried basil",
+      "qty": "1 tsp",
+      "display": "1 tsp dried basil",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "½ tsp",
+      "optional": true,
+      "display": "½ tsp cayenne pepper (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "¼ cup",
+      "display": "¼ cup butter",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1",
+      "prep": "finely chopped",
+      "display": "1 yellow onion, finely chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "frozen cooked shrimp",
+      "qty": "1 lb",
+      "prep": "jumbo or large, peeled and deveined; about 2 cups",
+      "display": "1 lb frozen cooked shrimp, jumbo or large, peeled and deveined; about 2 cups",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "cooked ham",
+      "qty": "1 lb",
+      "prep": "about 3 cups chopped; leftover spiral ham or a fully cooked ham steak",
+      "display": "1 lb cooked ham, about 3 cups chopped; leftover spiral ham or a fully cooked ham steak",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "ham bone",
+      "qty": "1",
+      "prep": "or 1 smoked ham hock",
+      "display": "1 ham bone, or 1 smoked ham hock",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "black beans",
+      "qty": "2 cans (15 oz each)",
+      "prep": "drained and rinsed",
+      "display": "2 cans (15 oz each) black beans, drained and rinsed",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "diced tomatoes",
+      "qty": "1 can (14.5 oz)",
+      "prep": "with their juice",
+      "display": "1 can (14.5 oz) diced tomatoes, with their juice",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "water",
+      "qty": "1 cup",
+      "display": "1 cup water",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "coconut milk",
+      "qty": "1 cup",
+      "prep": "shaken well",
+      "display": "1 cup coconut milk, shaken well",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "white rice",
+      "qty": "1 cup",
+      "prep": "uncooked; makes about 3 cups",
+      "display": "1 cup white rice, uncooked; makes about 3 cups",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Chop the onion finely and mince the garlic. Cut the ham into ½-inch cubes. Drain the beans in a colander and rinse them under cold water."
+    },
+    {
+      "step": 2,
+      "text": "Toast the garlic, turmeric, chili powder, basil and cayenne, if using, in a Dutch oven over medium heat until fragrant, about 1 minute. Melt in the butter, add the onion and cook, stirring, until soft and translucent, about 5 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Add the ham, ham bone, beans, tomatoes with their juice and 1 cup water. Bring to a bubble, cover, lower the heat and simmer 1 hour, stirring every 15 minutes, until any meat on the bone comes away easily."
+    },
+    {
+      "step": 4,
+      "text": "About 40 minutes before serving, thaw the shrimp in a colander under cold running water until they bend easily, about 10 minutes. Pat them dry."
+    },
+    {
+      "step": 5,
+      "text": "Meanwhile, cook the rice in a saucepan according to the package, about 20 minutes, and fluff it with a fork."
+    },
+    {
+      "step": 6,
+      "text": "Lift out the ham bone, pull off any meat, chop it and return it to the pot; discard the bone. Stir in the coconut milk and shrimp and heat uncovered on low until hot through, 165°F (74°C), about 10 minutes. Keep it below a boil so the shrimp stay tender."
+    },
+    {
+      "step": 7,
+      "text": "Taste before adding salt, since the ham is salty. Serve in bowls with ½ cup rice alongside or underneath, and hot sauce at the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven · Simmer covered on low 1 hr · Shrimp + coconut milk last 10 min",
+    "done_when": "Meat pulls off the ham bone; shrimp hot through",
+    "gear": "Dutch oven with lid + saucepan for rice"
+  },
+  "cook_stages": [
+    {
+      "stage": "Toast spices, soften onion",
+      "heat": "Dutch oven, medium",
+      "time": "1 min + 5 min",
+      "done_when": "Fragrant; onion soft and see-through"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Dutch oven, low, covered",
+      "time": "1 hr, stir every 15 min",
+      "done_when": "Meat pulls off the bone"
+    },
+    {
+      "stage": "Thaw shrimp",
+      "heat": "—",
+      "time": "~10 min",
+      "done_when": "Shrimp bend easily"
+    },
+    {
+      "stage": "Cook rice",
+      "heat": "Saucepan, per package",
+      "time": "~20 min",
+      "done_when": "Water absorbed; rice tender"
+    },
+    {
+      "stage": "Warm shrimp and coconut milk",
+      "heat": "Dutch oven, low, uncovered",
+      "time": "~10 min",
+      "done_when": "Hot through, 165°F (74°C); not boiling"
+    }
+  ],
+  "tips": [
+    "The shrimp are already cooked, so they go in at the end only to heat through; long cooking makes them rubbery.",
+    "Rinsing the beans cuts the salt and keeps the broth from turning gray.",
+    "Leftovers keep 3 days in the fridge because of the shrimp.",
+    "A bone from a holiday spiral ham is ideal; a fully cooked ham steak and a smoked ham hock work just as well."
+  ],
+  "variations": [
+    "Leaner: use light coconut milk and 2 tbsp butter.",
+    "More vegetables: stir in a 12 oz bag of frozen cut okra or a chopped green bell pepper with the beans.",
+    "Slow cooker: soften the onion and spices in a small saucepan, then put them in the slow cooker with the ham, bone, beans and tomatoes, no water. Cook on low 7 hours or high 4 to 5, adding the shrimp and coconut milk for the last 25 minutes on low."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/237676/leftover-ham-and-shrimp-slow-cooker-gumbo/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/dutch-oven-ham-and-shrimp-gumbo/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 40 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "shellfish"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes.",
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

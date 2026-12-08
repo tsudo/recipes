@@ -1,0 +1,267 @@
+{
+  "name": "Sausage and Butter Bean Casserole",
+  "slug": "sausage-and-butter-bean-casserole",
+  "description": "A stovetop casserole of browned bratwurst, red onion and yellow peppers simmered with tomatoes and butter beans, served with garlic-rubbed sourdough toast.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 8,
+    "cook_time_min": 37,
+    "total_time_min": 45,
+    "active_time_min": 25
+  },
+  "equipment": [
+    "dutch-oven",
+    "cast-iron-skillet",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "other",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "pork-sausage"
+  ],
+  "main_veg": [
+    "yellow-bell-pepper",
+    "tomatoes",
+    "onion"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "nonstick spray",
+      "qty": "as needed",
+      "group": "Casserole",
+      "display": "as needed nonstick spray",
+      "scalable": false
+    },
+    {
+      "item": "fresh pork bratwurst",
+      "qty": "1 package (19 oz, 5 ct)",
+      "group": "Casserole",
+      "prep": "uncooked links",
+      "display": "1 package (19 oz, 5 ct) fresh pork bratwurst, uncooked links",
+      "qty_num": 1.0,
+      "qty_unit": "package",
+      "scalable": false
+    },
+    {
+      "item": "red onion",
+      "qty": "1 small",
+      "group": "Casserole",
+      "prep": "finely chopped",
+      "display": "1 small red onion, finely chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "yellow bell peppers",
+      "qty": "2",
+      "group": "Casserole",
+      "prep": "seeded and thinly sliced",
+      "display": "2 yellow bell peppers, seeded and thinly sliced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "diced tomatoes",
+      "qty": "2 cans (14.5 oz each)",
+      "group": "Casserole",
+      "prep": "with their juice",
+      "display": "2 cans (14.5 oz each) diced tomatoes, with their juice",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "Worcestershire sauce",
+      "qty": "1 tbsp",
+      "group": "Casserole",
+      "display": "1 tbsp Worcestershire sauce",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "butter beans",
+      "qty": "2 cans (16 oz each)",
+      "group": "Casserole",
+      "prep": "drained and rinsed",
+      "display": "2 cans (16 oz each) butter beans, drained and rinsed",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "group": "Casserole",
+      "display": "½ tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "group": "Casserole",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "sourdough loaf",
+      "qty": "4 thick slices",
+      "group": "Toast",
+      "prep": "thick slices, about 2½ oz each",
+      "display": "4 thick slices sourdough loaf, thick slices, about 2½ oz each",
+      "qty_num": 4.0,
+      "qty_unit": "thick",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "group": "Toast",
+      "prep": "halved",
+      "display": "2 garlic cloves, halved",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "dried parsley flakes",
+      "qty": "1 tsp",
+      "group": "To serve",
+      "prep": "or chopped fresh parsley",
+      "display": "1 tsp dried parsley flakes, or chopped fresh parsley",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Finely chop the onion, seed the peppers and cut them into thin strips, drain and rinse the beans, and halve the garlic cloves."
+    },
+    {
+      "step": 2,
+      "text": "Spray the Dutch oven and set it over medium-high heat. Brown the bratwurst whole, turning every 2 minutes, until colored on most sides, about 6 minutes. Lift them onto a plate; the insides are still raw."
+    },
+    {
+      "step": 3,
+      "text": "Cut the bratwurst into 1-inch pieces on a clean board, then wash the board and knife, since the centers are raw pork."
+    },
+    {
+      "step": 4,
+      "text": "Lower the heat to medium, add the onion and peppers to the fat in the pot and cook, scraping up the browned bits, until tender, about 6 minutes. Return the sausage."
+    },
+    {
+      "step": 5,
+      "text": "Add the tomatoes and their juice, the Worcestershire, salt and pepper. Raise the heat to medium-high and bring to a boil, about 4 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Reduce to medium-low and simmer uncovered, stirring occasionally, until the sauce thickens and the center of a sausage piece reads 160°F (71°C), about 10 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Stir in the beans and simmer until hot, about 2 minutes, then take the pot off the heat."
+    },
+    {
+      "step": 8,
+      "text": "Meanwhile, heat a cast-iron skillet over medium-high for 3 minutes. Spray the bread on both sides and toast until golden with dark marks, 1 to 2 minutes per side. Rub the cut garlic over one side of each hot slice; the rough surface grates it."
+    },
+    {
+      "step": 9,
+      "text": "Spoon the casserole into shallow bowls, sprinkle with the parsley and serve with the toast."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-high then simmer · Brown 6 min · Simmer 10 min + 2 min with beans",
+    "done_when": "Sausage 160°F (71°C) in the center; sauce thick enough to coat a spoon",
+    "gear": "Dutch oven + cast-iron skillet for toast"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown bratwurst",
+      "heat": "Dutch oven, medium-high",
+      "time": "6 min, turning every 2 min",
+      "done_when": "Browned on most sides; centers still raw"
+    },
+    {
+      "stage": "Soften onion + peppers",
+      "heat": "Dutch oven, medium",
+      "time": "6 min",
+      "done_when": "Tender"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, medium-high",
+      "time": "~4 min",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Dutch oven, medium-low, uncovered",
+      "time": "10 min",
+      "done_when": "Thickened; sausage 160°F (71°C)"
+    },
+    {
+      "stage": "Heat beans",
+      "heat": "Dutch oven, medium-low",
+      "time": "2 min",
+      "done_when": "Beans hot"
+    },
+    {
+      "stage": "Toast bread",
+      "heat": "Cast-iron skillet, medium-high",
+      "time": "1–2 min per side",
+      "done_when": "Golden with dark marks"
+    }
+  ],
+  "tips": [
+    "Keeps 4 days in the fridge and freezes up to 3 months without the toast. Thin leftovers with 1 cup chicken broth and simmer 5 minutes for a soup, or spoon them over a baked potato.",
+    "For a lower-carb plate, serve with one slice of toast or none."
+  ],
+  "variations": [
+    "Chicken sausage makes a leaner pot; precooked chicken sausage needs only 4 minutes of browning.",
+    "Cannellini or great northern beans in place of the butter beans.",
+    "Add ½ tsp smoked paprika with the tomatoes.",
+    "Slow cooker: do steps 2 to 4, then cook everything except the beans on low 4 hours. Stir in the beans for the last 15 minutes."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "pacharanero/recipes",
+    "source_urls": [
+      "https://github.com/pacharanero/recipes/blob/main/recipes/savoury/sausage-and-bean-casserole.md"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/sausage-and-butter-bean-casserole/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from pacharanero/recipes",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "fish"
+  ],
+  "safety": []
+}

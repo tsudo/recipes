@@ -1,0 +1,327 @@
+{
+  "name": "Creole Shrimp and Rice Casserole",
+  "slug": "creole-shrimp-and-rice-casserole",
+  "description": "Seared Creole-seasoned shrimp folded with rice into a creamy mushroom, celery and pepper sauce with Parmesan, then baked until bubbling.",
+  "serves": 6,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 50,
+    "total_time_min": 70,
+    "active_time_min": 45,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "saucepan",
+    "dutch-oven",
+    "baking-dish",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "shrimp"
+  ],
+  "main_veg": [
+    "mushrooms",
+    "celery",
+    "red-bell-pepper",
+    "yellow-onion"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "frozen raw shrimp",
+      "qty": "1½ lb",
+      "prep": "large, peeled and deveined, tails off",
+      "display": "1½ lb frozen raw shrimp, large, peeled and deveined, tails off",
+      "qty_num": 1.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "creole seasoning",
+      "qty": "3 tsp",
+      "prep": "2 tsp for the shrimp, 1 tsp for the sauce",
+      "display": "3 tsp creole seasoning, 2 tsp for the shrimp, 1 tsp for the sauce",
+      "qty_num": 3.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "prep": "¼ tsp for the shrimp, ¼ tsp for the sauce",
+      "display": "½ tsp black pepper, ¼ tsp for the shrimp, ¼ tsp for the sauce",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "5 tbsp",
+      "prep": "plus a little to grease the dish",
+      "display": "5 tbsp butter, plus a little to grease the dish",
+      "qty_num": 5.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1",
+      "prep": "small, finely chopped",
+      "display": "1 yellow onion, small, finely chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "3",
+      "prep": "minced",
+      "display": "3 garlic cloves, minced",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "celery",
+      "qty": "4 ribs",
+      "prep": "thinly sliced",
+      "display": "4 ribs celery, thinly sliced",
+      "qty_num": 4.0,
+      "qty_unit": "ribs",
+      "scalable": true
+    },
+    {
+      "item": "red bell pepper",
+      "qty": "1",
+      "prep": "small, chopped",
+      "display": "1 red bell pepper, small, chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "sliced mushrooms",
+      "qty": "1 lb",
+      "prep": "white or cremini",
+      "display": "1 lb sliced mushrooms, white or cremini",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "¼ cup",
+      "display": "¼ cup all-purpose flour",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "1½ cups",
+      "display": "1½ cups chicken broth",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "heavy cream",
+      "qty": "¼ cup",
+      "display": "¼ cup heavy cream",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "parmesan cheese",
+      "qty": "4 oz",
+      "prep": "grated (about 1¼ cups): ¾ cup for the sauce, ½ cup for the top",
+      "display": "4 oz parmesan cheese, grated (about 1¼ cups): ¾ cup for the sauce, ½ cup for the top",
+      "qty_num": 4.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "rice white",
+      "qty": "1 cup",
+      "prep": "long-grain, uncooked; makes about 3 cups cooked",
+      "display": "1 cup rice white, long-grain, uncooked; makes about 3 cups cooked",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "2 cups",
+      "prep": "for the rice",
+      "display": "2 cups water, for the rice",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "prep": "for the rice water",
+      "display": "½ tsp salt, for the rice water",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "1 bunch",
+      "optional": true,
+      "prep": "3 thinly sliced, for garnish",
+      "display": "1 bunch green onions, 3 thinly sliced, for garnish (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "bunch",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Thaw the shrimp in a colander under cold running water, tossing now and then, until they bend easily, 10 to 15 minutes. Pat them dry with paper towels."
+    },
+    {
+      "step": 2,
+      "text": "Bring 2 cups water and ½ tsp salt to a boil in a saucepan over high heat, about 5 minutes. Stir in the rice, cover, turn the heat to low and cook 18 minutes without lifting the lid. Off the heat, leave it covered 5 minutes, then fluff with a fork. You need 3 cups."
+    },
+    {
+      "step": 3,
+      "text": "Finely chop the onion and bell pepper, thinly slice the celery and mince the garlic, keeping the garlic separate. Butter the inside of a 9x13 baking dish."
+    },
+    {
+      "step": 4,
+      "text": "Heat the oven to 375°F (190°C) with a rack in the middle."
+    },
+    {
+      "step": 5,
+      "text": "Toss the shrimp with 2 tsp Creole seasoning and ¼ tsp pepper. Melt 1 tbsp butter in a Dutch oven over medium-high. Sear half the shrimp in one layer (cook them fast for color, not through), 1 minute per side, until pink outside and still gray in the center, then move them to a plate. Repeat with the rest; they finish in the oven."
+    },
+    {
+      "step": 6,
+      "text": "Lower the heat to medium and melt 3 tbsp butter in the same pot. Add the onion, celery, bell pepper and mushrooms and cook, stirring every minute or two, until the mushroom liquid has cooked away, the pot is nearly dry and the celery is tender, about 12 minutes. Add the garlic for the final minute."
+    },
+    {
+      "step": 7,
+      "text": "Still on medium, melt the last 1 tbsp butter, sprinkle in the flour and stir 1 minute to cook out the raw taste. Stir in the broth gradually, then the cream, 1 tsp Creole seasoning and ¼ tsp pepper. Simmer, stirring, until the sauce coats a spoon, 3 to 4 minutes. Turn off the heat, stir in ¾ cup Parmesan, taste and add salt only if it needs it."
+    },
+    {
+      "step": 8,
+      "text": "Add the 3 cups rice and the shrimp with any juices and fold them in, lifting gently from the bottom so the shrimp stay whole. Spread it in the buttered dish and sprinkle the remaining ½ cup Parmesan on top."
+    },
+    {
+      "step": 9,
+      "text": "Bake uncovered until the edges bubble, the cheese is light golden and the shrimp are opaque and 145°F (63°C), about 20 minutes."
+    },
+    {
+      "step": 10,
+      "text": "Let it stand 5 minutes so the sauce settles and it scoops cleanly. Scatter the green onions over and serve with a vegetable side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 375°F (190°C) · Bake 20 min · Rest 5 min",
+    "done_when": "Edges bubbling, Parmesan light golden, shrimp opaque and 145°F (63°C)",
+    "gear": "Saucepan + Dutch oven + 9x13 baking dish"
+  },
+  "cook_stages": [
+    {
+      "stage": "Thaw shrimp",
+      "heat": "Cold running water",
+      "time": "10–15 min",
+      "done_when": "Shrimp bend easily"
+    },
+    {
+      "stage": "Cook rice",
+      "heat": "Saucepan, high, then low covered",
+      "time": "~5 min to boil + 18 min + 5 min off heat",
+      "done_when": "Water absorbed, rice tender"
+    },
+    {
+      "stage": "Sear shrimp",
+      "heat": "Dutch oven, medium-high",
+      "time": "1 min per side, 2 batches",
+      "done_when": "Pink outside, still gray in the middle"
+    },
+    {
+      "stage": "Cook vegetables",
+      "heat": "Dutch oven, medium",
+      "time": "~12 min",
+      "done_when": "Mushroom liquid cooked off, celery tender"
+    },
+    {
+      "stage": "Cook flour",
+      "heat": "Dutch oven, medium",
+      "time": "1 min",
+      "done_when": "No dry flour left"
+    },
+    {
+      "stage": "Thicken sauce",
+      "heat": "Dutch oven, medium",
+      "time": "3–4 min",
+      "done_when": "Coats the back of a spoon"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 375°F (190°C)",
+      "time": "20 min",
+      "done_when": "Edges bubbling, top light golden, shrimp 145°F (63°C)"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Scoops without running"
+    }
+  ],
+  "tips": [
+    "Make ahead: assemble through step 8, cover and refrigerate up to 1 day. Bake straight from the fridge for 30 minutes.",
+    "Cook off all the mushroom liquid in step 6, or the casserole bakes up soupy. Shrimp cooked through before baking turn rubbery.",
+    "Creole seasoning is mostly salt, so taste the sauce before adding any.",
+    "Reheat covered at 350°F (175°C) for 20 minutes. Keeps 3 days in the fridge."
+  ],
+  "variations": [
+    "Lower carb: replace half the rice with 1½ cups frozen riced cauliflower, microwaved and squeezed dry in a clean towel. Bake the same time.",
+    "More vegetables: stir 2 cups small broccoli florets into the pot for the last 4 minutes of step 6.",
+    "Smoked sausage: brown 7 oz sliced smoked sausage in the Dutch oven before the shrimp and leave it in with the vegetables.",
+    "Use 3 cups cooked brown rice in place of white."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "NYT Cooking",
+    "source_urls": [
+      "https://cooking.nytimes.com/recipes/795039580-shrimp-and-rice-casserole"
+    ],
+    "created": "2026-11-24",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/creole-shrimp-and-rice-casserole/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from NYT Cooking",
+  "total_text": "1 hr 10 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "shellfish",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

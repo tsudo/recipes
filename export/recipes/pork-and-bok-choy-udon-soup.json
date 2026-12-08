@@ -1,0 +1,225 @@
+{
+  "name": "Pork and Bok Choy Udon Soup",
+  "slug": "pork-and-bok-choy-udon-soup",
+  "description": "A quick ginger-garlic broth with thin-sliced pork tenderloin and bok choy, served over udon noodles.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "total_time_min": 30,
+    "active_time_min": 20
+  },
+  "equipment": [
+    "dutch-oven",
+    "stockpot",
+    "stovetop"
+  ],
+  "cuisine": "asian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "pork-tenderloin"
+  ],
+  "main_veg": [
+    "bok choy"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "pork tenderloin",
+      "qty": "1 lb",
+      "group": "Soup",
+      "prep": "sliced ¼ inch thick",
+      "display": "1 lb pork tenderloin, sliced ¼ inch thick",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "bok choy",
+      "qty": "1 small bunch (about 1 lb)",
+      "group": "Soup",
+      "prep": "coarsely chopped, stems and leaves",
+      "display": "1 small bunch (about 1 lb) bok choy, coarsely chopped, stems and leaves",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "6 cups",
+      "group": "Soup",
+      "prep": "reduced-sodium",
+      "display": "6 cups chicken broth, reduced-sodium",
+      "qty_num": 6.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "soy sauce",
+      "qty": "3 tbsp",
+      "group": "Soup",
+      "prep": "reduced-sodium",
+      "display": "3 tbsp soy sauce, reduced-sodium",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger root",
+      "qty": "4 tsp",
+      "group": "Soup",
+      "prep": "minced, from a 2-inch piece",
+      "display": "4 tsp fresh ginger root, minced, from a 2-inch piece",
+      "qty_num": 4.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "3",
+      "group": "Soup",
+      "prep": "minced",
+      "display": "3 garlic cloves, minced",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "dried udon noodles",
+      "qty": "6 oz",
+      "group": "Noodles",
+      "prep": "or fettuccine",
+      "display": "6 oz dried udon noodles, or fettuccine",
+      "qty_num": 6.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "4 quarts",
+      "group": "Noodles",
+      "prep": "for cooking the noodles",
+      "display": "4 quarts water, for cooking the noodles",
+      "qty_num": 4.0,
+      "qty_unit": "quarts",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "2",
+      "group": "To serve",
+      "optional": true,
+      "prep": "thinly sliced",
+      "display": "2 green onions, thinly sliced (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "sriracha",
+      "qty": "to taste",
+      "group": "To serve",
+      "optional": true,
+      "display": "to taste sriracha (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Fill a stockpot about two-thirds with water, cover and bring to a boil over high heat for the noodles, about 12 minutes. Meanwhile, slice the pork across the grain ¼ inch thick, cut the bok choy stems and leaves into bite-size pieces, and mince the ginger and garlic."
+    },
+    {
+      "step": 2,
+      "text": "Combine the pork, bok choy, broth, soy sauce, ginger and garlic in a Dutch oven and bring just to a boil over medium-high, about 10 minutes. Keep an eye on it toward the end; a rolling boil makes the pork tough."
+    },
+    {
+      "step": 3,
+      "text": "Once the water boils, cook the noodles according to the package, 8 to 10 minutes for dried udon or about 11 for fettuccine. Drain in a colander and rinse with warm water to wash off surface starch, so they don't stick together or cloud the broth."
+    },
+    {
+      "step": 4,
+      "text": "When the soup comes to a boil, lower the heat to medium-low so it barely bubbles. Simmer uncovered until the pork is no longer pink and reaches 145°F (63°C) and the bok choy stems are just tender, 5 to 7 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Stir in the noodles and serve at once, since they keep absorbing broth. Pass green onions and sriracha at the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, gentle simmer · 5–7 min · Serve at once",
+    "done_when": "Pork no longer pink, 145°F (63°C); bok choy stems just tender",
+    "gear": "Dutch oven + stockpot for the noodles + colander"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil noodle water",
+      "heat": "Stockpot, high",
+      "time": "~12 min",
+      "done_when": "Rolling boil"
+    },
+    {
+      "stage": "Bring soup to a boil",
+      "heat": "Dutch oven, medium-high",
+      "time": "~10 min",
+      "done_when": "Just boiling"
+    },
+    {
+      "stage": "Cook noodles",
+      "heat": "Stockpot, boiling",
+      "time": "8–10 min (per package)",
+      "done_when": "Tender; drained and rinsed"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Dutch oven, medium-low, lid off",
+      "time": "5–7 min",
+      "done_when": "Pork no longer pink, 145°F (63°C); bok choy stems tender"
+    }
+  ],
+  "tips": [
+    "Store leftover noodles and soup separately, or the noodles go soft and soak up the broth. Reheat the soup and add the noodles at the end.",
+    "Fifteen minutes in the freezer makes the tenderloin easier to slice thin and evenly.",
+    "Thin pork cooks quickly; start timing when the soup first boils and check it at 5 minutes."
+  ],
+  "variations": [
+    "Lower carb: use 3 oz noodles and add a second bunch of bok choy or 8 oz sliced mushrooms with the pork.",
+    "Chicken: use 1 lb boneless, skinless breast, thinly sliced, and simmer 7 to 8 minutes, until the thickest slice reaches 165°F (74°C).",
+    "Fettuccine works in place of udon; cook it about 11 minutes."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/pork-bok-choy-udon-soup/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/pork-and-bok-choy-udon-soup/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "wheat",
+    "soybeans"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "name": "Balsamic Pot Roast",
+  "slug": "balsamic-pot-roast",
+  "description": "Chuck roast marinated overnight in balsamic vinegar, oil and dried herbs, seared, then braised low and slow in the oven until it pulls apart in a tangy sauce.",
+  "serves": 10,
+  "cook_temp_f": 250,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 450,
+    "total_time_min": 965,
+    "active_time_min": 45,
+    "rest_time_min": 15
+  },
+  "equipment": [
+    "dutch-oven",
+    "oven-standard",
+    "stovetop",
+    "tongs"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "beef-chuck-roast"
+  ],
+  "tags": [
+    "freezer-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "beef chuck roast",
+      "qty": "5 lb",
+      "group": "Roast",
+      "prep": "blade chuck, one piece",
+      "display": "5 lb beef chuck roast, blade chuck, one piece",
+      "qty_num": 5.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "balsamic vinegar",
+      "qty": "2 cups",
+      "group": "Marinade",
+      "display": "2 cups balsamic vinegar",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 cup",
+      "group": "Marinade",
+      "display": "1 cup olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tbsp",
+      "group": "Marinade",
+      "display": "1 tbsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "whole black peppercorns",
+      "qty": "1 tbsp",
+      "group": "Marinade",
+      "prep": "or 2 tsp coarsely ground black pepper",
+      "display": "1 tbsp whole black peppercorns, or 2 tsp coarsely ground black pepper",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "dried savory",
+      "qty": "1 tbsp",
+      "group": "Marinade",
+      "prep": "see Variations if unavailable",
+      "display": "1 tbsp dried savory, see Variations if unavailable",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "dried mint",
+      "qty": "1 tbsp",
+      "group": "Marinade",
+      "display": "1 tbsp dried mint",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "dried rosemary",
+      "qty": "1 tbsp",
+      "group": "Marinade",
+      "display": "1 tbsp dried rosemary",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "dried thyme",
+      "qty": "1 tbsp",
+      "group": "Marinade",
+      "display": "1 tbsp dried thyme",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1 tbsp",
+      "group": "Braise",
+      "display": "1 tbsp butter",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "beef broth",
+      "qty": "3 cups",
+      "group": "Braise",
+      "display": "3 cups beef broth",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "The night before, seal the roast in a gallon zip-top bag with the balsamic vinegar and olive oil, then add the dried herbs (rosemary, thyme, savory and mint), the peppercorns and the salt, pressing out the air. Turn the bag to coat the meat, stand it in a bowl to catch any leaks and refrigerate at least 8 hours or overnight, turning it once."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oven to 250°F (120°C), about 15 minutes. Take out the roast, leaving the marinade in the bag, and blot the meat dry with paper towels so it browns well."
+    },
+    {
+      "step": 3,
+      "text": "Melt the butter in a Dutch oven over medium heat. Sear the roast on every side, ends included, 2 to 3 minutes a side and about 12 minutes in all, turning it with tongs. Set it on a cutting board."
+    },
+    {
+      "step": 4,
+      "text": "Pour the saved marinade into the pot and raise the heat to medium-high. As it boils, scrape up the browned bits with a wooden spoon; this is deglazing, loosening the flavorful bits with liquid. Add the broth and keep it at a steady simmer until reduced by about half, about 10 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Return the roast to the pot, cover and braise in the oven 7 hours (anywhere from 6 to 8), until a fork twists easily in the meat and it falls apart. It passes the safe 145°F (63°C) long before that point."
+    },
+    {
+      "step": 6,
+      "text": "Lift the roast onto the board and rest it 15 minutes. Meanwhile tilt the pot and skim the fat from the top of the sauce into a heatproof cup; discard it in the trash, not the drain."
+    },
+    {
+      "step": 7,
+      "text": "Pull the meat into large chunks with two forks, or slice it, and pass the sauce at the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 250°F (120°C) · Covered 7 hr (6–8) · Rest 15 min",
+    "done_when": "A fork twists easily in the meat and it pulls apart",
+    "gear": "Dutch oven with lid + gallon zip-top bag"
+  },
+  "cook_stages": [
+    {
+      "stage": "Marinate",
+      "heat": "Fridge",
+      "time": "8 hr or overnight",
+      "done_when": "Roast coated and chilled"
+    },
+    {
+      "stage": "Preheat oven",
+      "heat": "Oven 250°F (120°C)",
+      "time": "~15 min",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Brown roast",
+      "heat": "Dutch oven, medium",
+      "time": "2–3 min per side, ~12 min",
+      "done_when": "Browned on all sides"
+    },
+    {
+      "stage": "Reduce sauce",
+      "heat": "Dutch oven, medium-high then simmer",
+      "time": "~10 min simmer",
+      "done_when": "Liquid down by about half"
+    },
+    {
+      "stage": "Braise",
+      "heat": "Oven 250°F (120°C), lid on",
+      "time": "7 hr (6–8 hr)",
+      "done_when": "Fork-tender; pulls apart"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "15 min",
+      "done_when": "Juices settled; fat skimmed from sauce"
+    }
+  ],
+  "tips": [
+    "Start the marinade the night before. The roast spends about 7 hours in the oven plus about 45 minutes of hands-on work.",
+    "Go by the fork test rather than the thermometer: the roast is safe at 145°F (63°C) but only falls apart well past it.",
+    "Blot the roast dry before searing, and skim the sauce before serving; most of the cup of oil in the marinade rises to the top.",
+    "The vinegar makes a sharp sauce, so a spoonful over the meat is plenty.",
+    "Freeze leftovers in their sauce up to 3 months."
+  ],
+  "variations": [
+    "Leaner sauce: cut the olive oil in the marinade to ¼ cup.",
+    "No savory or mint: use 2 tsp Italian seasoning in place of both.",
+    "Full pot roast: tuck 1 lb baby carrots and 1½ lb halved small potatoes around the meat for the last 3 hours in the oven.",
+    "Slow cooker: after reducing the sauce, put the roast and sauce in a slow cooker and cook on low 8 hours."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/239994/balsamic-pot-roast/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/balsamic-pot-roast/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "16 hr 5 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

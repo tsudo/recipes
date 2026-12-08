@@ -1,0 +1,179 @@
+{
+  "name": "Skillet Breakfast Potatoes",
+  "slug": "skillet-potatoes",
+  "description": "Diced potatoes steamed under a lid in a cast-iron skillet, then crisped uncovered with onion and garlic.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 25,
+    "total_time_min": 35
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side",
+    "breakfast"
+  ],
+  "main_veg": [
+    "potatoes"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "potatoes (Russet or Yukon Gold)",
+      "qty": "2–3 medium",
+      "prep": "cut into ½-inch cubes",
+      "display": "2–3 medium potatoes (Russet or Yukon Gold), cut into ½-inch cubes",
+      "scalable": false
+    },
+    {
+      "item": "olive oil or butter",
+      "qty": "1–2 tbsp",
+      "display": "1–2 tbsp olive oil or butter",
+      "scalable": false
+    },
+    {
+      "item": "onion",
+      "qty": "¼ small",
+      "optional": true,
+      "prep": "diced",
+      "display": "¼ small onion, diced (optional)",
+      "qty_num": 0.25,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic",
+      "qty": "1 clove",
+      "prep": "minced, or ¼ tsp garlic powder",
+      "display": "1 clove garlic, minced, or ¼ tsp garlic powder",
+      "qty_num": 1.0,
+      "qty_unit": "clove",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "½ tsp",
+      "display": "½ tsp paprika",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "¼ tsp",
+      "display": "¼ tsp garlic powder",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt and black pepper",
+      "qty": "to taste",
+      "display": "to taste salt and black pepper",
+      "scalable": false
+    },
+    {
+      "item": "cayenne or chili powder",
+      "qty": "pinch",
+      "optional": true,
+      "display": "pinch cayenne or chili powder (optional)",
+      "scalable": false
+    },
+    {
+      "item": "shredded cheese",
+      "qty": "½ cup",
+      "optional": true,
+      "display": "½ cup shredded cheese (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "2",
+      "optional": true,
+      "prep": "sliced, for garnish",
+      "display": "2 green onions, sliced, for garnish (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Cut the potatoes into ½-inch cubes. For crisper results, rinse them briefly in cold water and pat them dry."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oil or butter in a cast-iron skillet over medium heat until the oil shimmers or the butter foams, about 2 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Spread the potatoes in one layer and season lightly with salt, paprika and garlic powder. Cover and cook, stirring now and then, until they start to soften, 8 to 10 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Uncover, raise the heat to medium-high and add the onion and garlic. Cook, stirring occasionally, until golden and crisp outside and soft in the center, 5 to 8 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Season with salt and pepper, toss with a small pat of butter if you like, and top with cayenne, cheese or green onions as desired."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium, covered 8–10 min · then medium-high, uncovered 5–8 min",
+    "done_when": "Golden and crispy outside, soft centers",
+    "gear": "cast-iron skillet with lid"
+  },
+  "cook_stages": [
+    {
+      "stage": "Heat skillet",
+      "heat": "Skillet, medium",
+      "time": "Until hot",
+      "done_when": "Oil shimmers or butter melts"
+    },
+    {
+      "stage": "Cook covered",
+      "heat": "Skillet, medium, covered",
+      "time": "8–10 min",
+      "done_when": "Beginning to soften"
+    },
+    {
+      "stage": "Crisp",
+      "heat": "Skillet, medium-high, uncovered",
+      "time": "5–8 min",
+      "done_when": "Golden and crispy"
+    }
+  ],
+  "tips": [
+    "Use a pan big enough for a single layer, or cook in two batches; piled-up potatoes steam.",
+    "Russets turn out crisper; Yukon Golds stay creamier inside.",
+    "For a richer finish, toss with ½ tbsp butter and a pinch of smoked paprika just before serving."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/skillet-potatoes/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "35 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

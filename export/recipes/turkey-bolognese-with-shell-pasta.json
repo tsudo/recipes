@@ -1,0 +1,298 @@
+{
+  "name": "Turkey Bolognese with Shell Pasta",
+  "slug": "turkey-bolognese-with-shell-pasta",
+  "description": "Lean ground turkey seasoned with anise seed and simmered with vegetables and tomato paste, tossed with shell pasta and topped with Parmesan; red wine and porcini are optional.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 35,
+    "total_time_min": 45
+  },
+  "equipment": [
+    "saucepan",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-turkey"
+  ],
+  "main_veg": [
+    "onion",
+    "celery",
+    "carrots"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "dry red wine",
+      "qty": "1½ cups",
+      "group": "Optional",
+      "optional": true,
+      "prep": "for simmering the mushrooms",
+      "display": "1½ cups dry red wine, for simmering the mushrooms (optional)",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "dried porcini mushrooms",
+      "qty": "½ oz",
+      "group": "Optional",
+      "optional": true,
+      "display": "½ oz dried porcini mushrooms (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1 cup chopped (about 1 medium)",
+      "group": "Sauce",
+      "prep": "finely chopped",
+      "display": "1 cup chopped (about 1 medium) onion, finely chopped",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "celery",
+      "qty": "½ cup chopped (about 1 large rib)",
+      "group": "Sauce",
+      "prep": "finely chopped",
+      "display": "½ cup chopped (about 1 large rib) celery, finely chopped",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "1 cup thinly sliced or shredded (about 2 medium)",
+      "group": "Sauce",
+      "prep": "or bagged shredded carrots",
+      "display": "1 cup thinly sliced or shredded (about 2 medium) carrots, or bagged shredded carrots",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "1 tbsp pressed or finely chopped (2–3 cloves)",
+      "group": "Sauce",
+      "prep": "pressed or finely chopped",
+      "display": "1 tbsp pressed or finely chopped (2–3 cloves) garlic cloves, pressed or finely chopped",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "display": "1 tbsp olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "ground turkey",
+      "qty": "12 oz",
+      "group": "Sauce",
+      "prep": "99% lean",
+      "display": "12 oz ground turkey, 99% lean",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "anise seed",
+      "qty": "1 tsp",
+      "group": "Sauce",
+      "prep": "gives the turkey an Italian sausage flavor",
+      "display": "1 tsp anise seed, gives the turkey an Italian sausage flavor",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "¼ tsp",
+      "group": "Sauce",
+      "display": "¼ tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "pasta shells",
+      "qty": "8 oz (half a 16 oz box)",
+      "prep": "medium shells",
+      "display": "8 oz (half a 16 oz box) pasta shells, medium shells",
+      "qty_num": 8.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "tomato paste",
+      "qty": "4 tbsp (from a 6 oz can)",
+      "group": "Sauce",
+      "prep": "no-salt-added",
+      "display": "4 tbsp (from a 6 oz can) tomato paste, no-salt-added",
+      "qty_num": 4.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "Parmesan cheese",
+      "qty": "½ cup shredded",
+      "prep": "2 tbsp per plate",
+      "display": "½ cup shredded Parmesan cheese, 2 tbsp per plate",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "If using the wine and mushrooms, bring the wine to a boil in a medium saucepan over high heat. Crumble in the dried mushrooms, cover, lower the heat and simmer gently 20 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Chop the onion, celery, carrots and garlic finely and evenly."
+    },
+    {
+      "step": 3,
+      "text": "Bring 3 quarts of water to a boil in a 4-quart saucepan over high heat."
+    },
+    {
+      "step": 4,
+      "text": "Meanwhile, heat the olive oil in a large nonstick skillet over medium-high. Crumble in the turkey in small bits, sprinkle with the anise seed and salt and cook, stirring now and then, until browned, 5 to 10 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Once the water boils, add the shells and cook for the shortest time on the package, about 10 to 12 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Add the chopped vegetables to the turkey, turn the heat to medium and cook, stirring, until soft but not browned, 10 minutes. Stir in the tomato paste and simmer 5 to 10 minutes more. Go on to step 7 if you made the wine and mushrooms; otherwise skip to step 8."
+    },
+    {
+      "step": 7,
+      "text": "Strain the mushrooms over the skillet so the leftover wine runs into the sauce. Chop the mushrooms finely, stir them in and simmer 10 to 15 minutes to blend."
+    },
+    {
+      "step": 8,
+      "text": "Drain the shells in a colander, add them to the skillet and stir well. The turkey should read 165°F (74°C) on a thermometer."
+    },
+    {
+      "step": 9,
+      "text": "Divide among 4 plates, about 2 cups each, and top each with 2 tbsp Parmesan."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium-high then medium · ~30 min · Shells boil alongside",
+    "done_when": "Vegetables soft, not browned; sauce thick; turkey 165°F (74°C)",
+    "gear": "Large nonstick skillet + 4-quart saucepan + cutting board (medium saucepan for the optional wine)"
+  },
+  "cook_stages": [
+    {
+      "stage": "Wine + mushrooms (optional)",
+      "heat": "Medium saucepan, boil then covered simmer",
+      "time": "20 min",
+      "done_when": "Mushrooms soft"
+    },
+    {
+      "stage": "Boil water",
+      "heat": "4-quart saucepan, high",
+      "time": "~10 min",
+      "done_when": "Rolling boil"
+    },
+    {
+      "stage": "Brown turkey",
+      "heat": "Skillet, medium-high",
+      "time": "5–10 min",
+      "done_when": "Browned, no pink; finishes at 165°F (74°C) in the last step"
+    },
+    {
+      "stage": "Soften vegetables",
+      "heat": "Skillet, medium",
+      "time": "10 min",
+      "done_when": "Soft, not browned"
+    },
+    {
+      "stage": "Cook shells",
+      "heat": "Saucepan, boiling",
+      "time": "10–12 min (shortest on package)",
+      "done_when": "Tender with a slight bite"
+    },
+    {
+      "stage": "Simmer with tomato paste",
+      "heat": "Skillet, simmer",
+      "time": "5–10 min",
+      "done_when": "Paste stirred through, sauce thick"
+    },
+    {
+      "stage": "Simmer with wine + mushrooms (optional)",
+      "heat": "Skillet, simmer",
+      "time": "10–15 min",
+      "done_when": "Flavors blended"
+    },
+    {
+      "stage": "Combine",
+      "heat": "Skillet",
+      "time": "~2 min",
+      "done_when": "Shells coated; turkey 165°F (74°C)"
+    }
+  ],
+  "tips": [
+    "Keeps 4 days in the fridge and freezes for 3 months. Reheat in a covered skillet with a splash of water.",
+    "To double it, use 1½ lb turkey and a full 16 oz box of shells and cook the sauce in a Dutch oven; a 12-inch skillet holds only a single batch.",
+    "Without the wine and mushrooms the sauce is ready about 10 minutes sooner. Start the shells as soon as the tomato paste goes in and drain them when tender.",
+    "Ground turkey usually comes in 1 lb packs. Using the whole pound in place of 12 oz is fine and changes nothing else.",
+    "Serve with sliced fresh tomatoes and cucumbers dressed with balsamic vinegar.",
+    "A food processor makes quick work of chopping the vegetables; pulse rather than purée.",
+    "Keep the anise seed; it gives the turkey its Italian sausage flavor."
+  ],
+  "variations": [
+    "Use ½ to 1 tsp fennel seed in place of the anise seed for the same sausage flavor.",
+    "Leave out the wine and mushrooms (steps 1 and 7); the dish works without them.",
+    "Lower carb: use 4 oz shells and add 2 cups chopped zucchini with the other vegetables in step 6.",
+    "Baked shells: spread leftovers in a baking dish, top with 1 cup shredded mozzarella and bake at 375°F (190°C) until bubbly, 15 to 20 minutes."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/turkey-bolognese-with-shell-pasta/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

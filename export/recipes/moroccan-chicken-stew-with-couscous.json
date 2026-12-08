@@ -1,0 +1,309 @@
+{
+  "name": "Moroccan Chicken Stew with Couscous",
+  "slug": "moroccan-chicken-stew-with-couscous",
+  "description": "Chicken drumsticks and thighs simmered with carrots, onion, lemon, black olives and a coriander-cumin-ginger-cinnamon spice blend, served over couscous with mint.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "total_time_min": 45
+  },
+  "equipment": [
+    "dutch-oven",
+    "saucepan",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-legs"
+  ],
+  "main_veg": [
+    "carrots",
+    "onion"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "olive oil",
+      "qty": "1 tbsp",
+      "group": "Stew",
+      "display": "1 tbsp olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken legs",
+      "qty": "1 lb (about 4 whole legs, split into drumsticks and thighs)",
+      "group": "Stew",
+      "prep": "skinless, split into drumsticks and thighs",
+      "display": "1 lb (about 4 whole legs, split into drumsticks and thighs) chicken legs, skinless, split into drumsticks and thighs",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "ground coriander",
+      "qty": "1 tsp",
+      "group": "Spice blend",
+      "display": "1 tsp ground coriander",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1 tsp",
+      "group": "Spice blend",
+      "prep": "ground",
+      "display": "1 tsp cumin, ground",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground ginger",
+      "qty": "1 tsp",
+      "group": "Spice blend",
+      "display": "1 tsp ground ginger",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground cinnamon",
+      "qty": "1 tsp",
+      "group": "Spice blend",
+      "prep": "mix all four spices; use 1 tbsp in the stew",
+      "display": "1 tsp ground cinnamon, mix all four spices; use 1 tbsp in the stew",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "1 cup diced (about 2 medium)",
+      "group": "Stew",
+      "prep": "rinsed, peeled and diced",
+      "display": "1 cup diced (about 2 medium) carrots, rinsed, peeled and diced",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1 cup diced (about 1 medium)",
+      "group": "Stew",
+      "prep": "diced",
+      "display": "1 cup diced (about 1 medium) onion, diced",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "lemon juice",
+      "qty": "¼ cup (about 2 lemons)",
+      "group": "Stew",
+      "display": "¼ cup (about 2 lemons) lemon juice",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "2 cups",
+      "group": "Stew",
+      "prep": "low-sodium",
+      "display": "2 cups chicken broth, low-sodium",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "sliced black olives",
+      "qty": "½ cup",
+      "group": "Stew",
+      "prep": "ripe black olives",
+      "display": "½ cup sliced black olives, ripe black olives",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "¼ tsp",
+      "group": "Stew",
+      "display": "¼ tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "chili sauce",
+      "qty": "1 tbsp",
+      "group": "Stew",
+      "optional": true,
+      "prep": "for the table",
+      "display": "1 tbsp chili sauce, for the table (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "1 cup",
+      "group": "Couscous",
+      "prep": "low-sodium",
+      "display": "1 cup chicken broth, low-sodium",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "couscous",
+      "qty": "1 cup",
+      "group": "Couscous",
+      "prep": "whole-wheat if you can find it; small couscous, not pearl",
+      "display": "1 cup couscous, whole-wheat if you can find it; small couscous, not pearl",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fresh mint",
+      "qty": "1 tbsp shredded thin (or 1 tsp dried)",
+      "group": "Couscous",
+      "prep": "rinsed, dried and thinly shredded",
+      "display": "1 tbsp shredded thin (or 1 tsp dried) fresh mint, rinsed, dried and thinly shredded",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oil in a Dutch oven over medium-high heat. Brown the chicken on all sides, 2 to 3 minutes per side; it is not cooked through yet. Move it to a plate and cover to keep warm."
+    },
+    {
+      "step": 2,
+      "text": "Add 1 tbsp of the spice blend to the hot oil and stir until fragrant, about 30 seconds, without letting it scorch."
+    },
+    {
+      "step": 3,
+      "text": "Add the carrots and onion and cook until the onion turns translucent but not brown, 3 to 4 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Pour in the lemon juice, 2 cups broth and the olives and bring to a boil over high heat. Return the chicken, bring back to a boil, then cover and simmer gently until a thermometer in the thickest part of a thigh, away from the bone, reads 165°F (74°C), 10 to 15 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Meanwhile, bring 1 cup broth to a boil in a saucepan. Stir in the couscous, take the pan off the heat, cover and let stand 10 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Fluff the couscous with a fork and gently stir in the mint."
+    },
+    {
+      "step": 7,
+      "text": "Stir the salt into the stew. For each bowl, spoon ½ cup couscous, 2 pieces of chicken and ½ cup sauce. Pass the chili sauce at the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, covered simmer · 10–15 min · Couscous stands 10 min",
+    "done_when": "Chicken 165°F (74°C) at the thickest part, away from the bone",
+    "gear": "Dutch oven (or large lidded sauté pan) + saucepan with lid + meat thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown chicken",
+      "heat": "Dutch oven, medium-high",
+      "time": "2–3 min per side",
+      "done_when": "Browned on all sides (not cooked through)"
+    },
+    {
+      "stage": "Toast spices",
+      "heat": "Dutch oven, medium-high",
+      "time": "~30 sec",
+      "done_when": "Fragrant"
+    },
+    {
+      "stage": "Soften carrots + onion",
+      "heat": "Dutch oven, medium-high",
+      "time": "3–4 min",
+      "done_when": "Onions clear, not brown"
+    },
+    {
+      "stage": "Boil sauce, add chicken",
+      "heat": "Dutch oven, high",
+      "time": "~3 min",
+      "done_when": "Back to a boil"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Dutch oven, covered, gentle simmer",
+      "time": "10–15 min",
+      "done_when": "Chicken 165°F (74°C)"
+    },
+    {
+      "stage": "Boil broth",
+      "heat": "Saucepan, high",
+      "time": "~3 min",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Couscous stands",
+      "heat": "Off heat, covered",
+      "time": "10 min",
+      "done_when": "Liquid absorbed; fluffs with a fork"
+    }
+  ],
+  "tips": [
+    "Store the couscous apart from the stew; both keep 4 days in the fridge. Warm the couscous in the microwave with a spoonful of broth.",
+    "Buy the chicken by count: 8 drumsticks and thighs usually weigh 2 to 2½ lb, and the sauce is enough for all 8.",
+    "To double the recipe, brown the chicken in two batches so the pieces aren't crowded; a 6-quart Dutch oven holds a double batch.",
+    "Mix a larger batch of the spice blend, equal parts coriander, cumin, ginger and cinnamon, and keep it in a jar.",
+    "Cinnamon-glazed baby carrots, roasted broccoli or a tomato-cucumber salad go well alongside."
+  ],
+  "variations": [
+    "Use about 1½ lb boneless, skinless thighs in place of the legs and simmer about 10 minutes, to 165°F (74°C).",
+    "Add a drained 15 oz can of chickpeas with the broth.",
+    "Lower carb: serve over riced cauliflower or greens in place of the couscous.",
+    "Add a handful of chopped green olives with the black olives for a sharper sauce."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/moroccan-chicken-stew-with-couscous/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

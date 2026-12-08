@@ -1,0 +1,268 @@
+{
+  "name": "Broiled Indian-Spiced Butter Chicken",
+  "slug": "broiled-indian-spiced-butter-chicken",
+  "description": "Chicken quarters marinated overnight in a yogurt, onion, ginger and coriander paste, roasted and basted with browned-butter ghee, then broiled until charred in spots.",
+  "serves": 4,
+  "cook_temp_f": 425,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 44,
+    "total_time_min": 1054,
+    "active_time_min": 45,
+    "rest_time_min": 995
+  },
+  "equipment": [
+    "blender",
+    "sheet-pan",
+    "saucepan",
+    "oven-standard",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "indian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "whole-chicken"
+  ],
+  "main_veg": [
+    "onion"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "yellow onion",
+      "qty": "1 medium",
+      "prep": "roughly chopped, about 1 cup",
+      "display": "1 medium yellow onion, roughly chopped, about 1 cup",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "9",
+      "prep": "peeled (about 3 tbsp chopped)",
+      "display": "9 garlic cloves, peeled (about 3 tbsp chopped)",
+      "qty_num": 9.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "2 tbsp",
+      "prep": "peeled and chopped, about a 2-inch piece",
+      "display": "2 tbsp fresh ginger, peeled and chopped, about a 2-inch piece",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1¼ tsp",
+      "display": "1¼ tsp salt",
+      "qty_num": 1.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "distilled white vinegar",
+      "qty": "1 tsp",
+      "display": "1 tsp distilled white vinegar",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "plain Greek yogurt",
+      "qty": "⅓ cup",
+      "prep": "thick",
+      "display": "⅓ cup plain Greek yogurt, thick",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "ground coriander",
+      "qty": "1½ tbsp",
+      "display": "1½ tbsp ground coriander",
+      "qty_num": 1.5,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "display": "1 tbsp vegetable oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "ground turmeric",
+      "qty": "1 tsp",
+      "display": "1 tsp ground turmeric",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "½ tsp",
+      "display": "½ tsp paprika",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "whole chicken",
+      "qty": "1 (3½ lb)",
+      "prep": "cut into 4 pieces, backbone and most of the skin removed (step 2)",
+      "display": "1 (3½ lb) whole chicken, cut into 4 pieces, backbone and most of the skin removed (step 2)",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "unsalted butter",
+      "qty": "½ cup (1 stick)",
+      "prep": "browned into ghee",
+      "display": "½ cup (1 stick) unsalted butter, browned into ghee",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "serrano pepper",
+      "qty": "1",
+      "group": "To serve",
+      "prep": "sliced",
+      "display": "1 serrano pepper, sliced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "to taste",
+      "group": "To serve",
+      "display": "to taste cayenne pepper",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "A day ahead, put the onion, garlic, ginger, salt and vinegar in a blender and purée until smooth, about 1 minute, scraping down the sides with a spatula. If the blades spin without catching, add 1 tbsp of the yogurt and blend again."
+    },
+    {
+      "step": 2,
+      "text": "Scrape the paste into a large, wide bowl and whisk in the remaining yogurt with the coriander, oil, turmeric and paprika. To quarter the chicken, use kitchen shears to cut along each side of the backbone and lift it out, split the bird through the breastbone, then separate each half between the thigh and breast. Peel off as much skin as you can, gripping it with a paper towel. Coat all 4 pieces thickly in the marinade, cover and refrigerate at least 16 hours. Wash the board, shears and your hands."
+    },
+    {
+      "step": 3,
+      "text": "On cooking day, let the chicken stand at room temperature 30 minutes so it cooks evenly. Set a rack in the middle of the oven, heat it to 425°F (220°C) and line a rimmed sheet pan with foil."
+    },
+    {
+      "step": 4,
+      "text": "While the oven heats, make the ghee (butter cooked until its milk solids brown, then strained). Melt the butter in a small saucepan over medium heat and let it boil. When foam covers the surface, lower the heat and cook until a thin skin forms and white solids sink, about 8 minutes. Keep cooking, watching closely, until the solids are light brown and the butter smells nutty, 8 to 16 minutes more. Take it off the heat, wait 1 minute, then strain through a fine sieve lined with a damp paper towel into a heatproof cup. Discard the solids."
+    },
+    {
+      "step": 5,
+      "text": "Arrange the chicken bone side down on the pan about 2 inches apart, leaving the marinade on, and drizzle with about 1 tbsp ghee. Roast 35 to 40 minutes, turning and brushing with ghee every 10 minutes, until a thermometer reads 165°F (74°C) in the thickest part of the breast and 175°F (80°C) in the thigh."
+    },
+    {
+      "step": 6,
+      "text": "Move the pan to the upper rack, about 6 inches below the element, and broil on high until the coating is dark in spots, 3 to 4 minutes. Watch it the whole time."
+    },
+    {
+      "step": 7,
+      "text": "Rest the chicken on a cutting board 5 minutes so the juices settle. Serve drizzled with the remaining ghee, with the serrano and cayenne on the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 425°F (220°C) · Roast 35–40 min · Broil 3–4 min · Rest 5 min",
+    "done_when": "Breast 165°F (74°C), thigh 175°F (80°C); dark spots on the coating",
+    "gear": "Blender + rimmed sheet pan lined with foil + small saucepan + fine sieve + meat thermometer",
+    "total_text": "16 hr marinade + about 80 min on cooking day"
+  },
+  "cook_stages": [
+    {
+      "stage": "Marinate",
+      "heat": "—",
+      "time": "16 hr or more",
+      "done_when": "Chicken thickly coated, cold"
+    },
+    {
+      "stage": "Stand on the counter",
+      "heat": "—",
+      "time": "30 min",
+      "done_when": "Chill off the meat"
+    },
+    {
+      "stage": "Brown the butter",
+      "heat": "Saucepan, medium then low",
+      "time": "8 min + 8–16 min",
+      "done_when": "Bits on the bottom light brown; smells nutty"
+    },
+    {
+      "stage": "Roast",
+      "heat": "Oven 425°F (220°C)",
+      "time": "35–40 min, turn and brush every 10 min",
+      "done_when": "Breast 165°F (74°C), thigh 175°F (80°C)"
+    },
+    {
+      "stage": "Broil",
+      "heat": "Broiler, high, upper rack",
+      "time": "3–4 min",
+      "done_when": "Dark spots on the coating"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Juices settled"
+    }
+  ],
+  "tips": [
+    "Breast is done at 165°F (74°C). Thighs reach 175°F (80°C) a few minutes later and stay tender there, so check the breast first and move it to a plate if it finishes early.",
+    "The chicken can marinate up to 24 hours.",
+    "A food processor works for the marinade paste as well as a blender.",
+    "Leftover chicken keeps 3 to 4 days in the fridge. Leftover ghee keeps for weeks in a covered jar in the fridge; use it for eggs or roasted vegetables."
+  ],
+  "variations": [
+    "Grilled: cook the pieces over indirect heat on a covered grill, turning and basting with ghee every 5 minutes, to the same temperatures.",
+    "Spicier: blend 1 serrano into the marinade and use ½ tsp cayenne in place of the paprika.",
+    "Boneless thighs: marinate 2 lb the same way and cook in a cast-iron skillet over medium heat, 6 to 7 minutes per side, brushing with ghee at the turn, until 175°F (80°C).",
+    "Leg quarters: use 3½ lb bone-in leg quarters in place of the whole chicken and roast 40 to 45 minutes.",
+    "Leaner: brown only half a stick of butter, or brush the chicken with 2 tbsp olive oil instead of ghee."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Epicurious",
+    "source_urls": [
+      "https://www.epicurious.com/recipes/food/views/grilled-indian-spiced-butter-chicken-234646"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/broiled-indian-spiced-butter-chicken/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Epicurious",
+  "total_text": "17 hr 34 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

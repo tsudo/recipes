@@ -1,0 +1,257 @@
+{
+  "name": "Chicken Paprikash with Spaghetti Squash",
+  "slug": "chicken-paprikash-with-spaghetti-squash",
+  "description": "Chicken breast simmered with onion, bell pepper, tomatoes, sweet paprika and caraway, tossed with roasted spaghetti squash strands and finished with sour cream.",
+  "serves": 4,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 75,
+    "total_time_min": 100,
+    "active_time_min": 45,
+    "rest_time_min": 10
+  },
+  "equipment": [
+    "sheet-pan",
+    "cast-iron-skillet",
+    "oven-standard",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "other",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "spaghetti-squash",
+    "green-bell-pepper",
+    "onion",
+    "tomatoes"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "spaghetti squash",
+      "qty": "1 (3 lb)",
+      "display": "1 (3 lb) spaghetti squash",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "display": "2 tbsp olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1",
+      "prep": "thinly sliced",
+      "display": "1 yellow onion, thinly sliced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "prep": "minced",
+      "display": "2 garlic cloves, minced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "green bell pepper",
+      "qty": "1",
+      "prep": "diced",
+      "display": "1 green bell pepper, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "2 tbsp",
+      "prep": "sweet, not smoked or hot",
+      "display": "2 tbsp paprika, sweet, not smoked or hot",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "display": "1 tsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "caraway seeds",
+      "qty": "1 tsp",
+      "display": "1 tsp caraway seeds",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "display": "¼ tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken breast",
+      "qty": "3 (about 1½ lb)",
+      "prep": "boneless, skinless",
+      "display": "3 (about 1½ lb) chicken breast, boneless, skinless",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "whole peeled tomatoes",
+      "qty": "1 can (14.5 oz)",
+      "prep": "drained",
+      "display": "1 can (14.5 oz) whole peeled tomatoes, drained",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "sour cream",
+      "qty": "½ cup",
+      "optional": true,
+      "display": "½ cup sour cream (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C) with a rack in the middle. Pierce the whole squash 8 to 10 times with a fork or skewer so steam can escape, and set it on a sheet pan."
+    },
+    {
+      "step": 2,
+      "text": "Roast 45 minutes, turn the squash over with tongs or oven mitts and roast 10 minutes more, until a knife slides in easily. Let it cool on the pan for 10 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Meanwhile, thinly slice the onion, mince the garlic and dice the bell pepper. Heat the oil in a 12-inch cast-iron skillet over medium-high and add the vegetables with the paprika, salt, caraway and black pepper. Keep stirring for about 5 minutes, until the onion softens and turns see-through, lowering the heat if the paprika starts to darken. Transfer the vegetables to a plate, leaving the oil behind."
+    },
+    {
+      "step": 4,
+      "text": "Lower the heat to medium. Brown the chicken in the same skillet, 8 to 10 minutes per side, until the thickest part reads 165°F (74°C) on a meat thermometer."
+    },
+    {
+      "step": 5,
+      "text": "Slice the chicken on the diagonal about ½ inch thick. Put it back in the skillet with the vegetables and the drained tomatoes, crushing the tomatoes with a spoon. Bring to a gentle simmer, then turn the heat to low to hold while the squash finishes."
+    },
+    {
+      "step": 6,
+      "text": "Halve the squash lengthwise and scoop out the seeds. Rake a fork through the flesh from end to end to pull it into strands, and discard the skin."
+    },
+    {
+      "step": 7,
+      "text": "Add the squash strands to the skillet, raise the heat to high and bring to a boil, about 3 minutes. Lower the heat and simmer 10 minutes, until the sauce clings to the strands."
+    },
+    {
+      "step": 8,
+      "text": "Take the skillet off the heat. Stir in the sour cream, if using, now that it is off the heat so it does not curdle, and serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Roast squash 55 min · Skillet simmer 10 min",
+    "done_when": "Chicken 165°F (74°C); squash strands tender; sauce coats the strands",
+    "gear": "Sheet pan + 12-inch cast-iron skillet + meat thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Roast squash",
+      "heat": "Oven 350°F (175°C)",
+      "time": "45 min + 10 min after turning",
+      "done_when": "A knife slides in easily"
+    },
+    {
+      "stage": "Cool squash",
+      "heat": "—",
+      "time": "10 min",
+      "done_when": "Cool enough to handle"
+    },
+    {
+      "stage": "Cook onion mixture",
+      "heat": "Skillet, medium-high",
+      "time": "~5 min",
+      "done_when": "Onion soft and see-through"
+    },
+    {
+      "stage": "Cook chicken",
+      "heat": "Skillet, medium",
+      "time": "8–10 min per side",
+      "done_when": "165°F (74°C) in the thickest part"
+    },
+    {
+      "stage": "Simmer with tomatoes",
+      "heat": "Skillet, simmer then low",
+      "time": "Until the squash is ready, about 7 min",
+      "done_when": "Hot and bubbling"
+    },
+    {
+      "stage": "Boil, then simmer with squash",
+      "heat": "Skillet, high then low",
+      "time": "~3 min + 10 min",
+      "done_when": "Sauce coats the strands"
+    }
+  ],
+  "tips": [
+    "Faster squash: microwave the whole squash 3 to 4 minutes to soften the skin, halve it and scoop the seeds, then roast cut side down on an oiled sheet pan at 400°F (205°C) for 30 to 35 minutes. Saves about 25 minutes.",
+    "If the strands look wet, drain them in a colander for 5 minutes first, or they thin the sauce.",
+    "Use sweet paprika. Smoked paprika changes the dish and hot paprika makes it spicy.",
+    "Leftovers keep 3 to 4 days in the fridge. Reheat in the microwave about 2 minutes, stirring halfway."
+  ],
+  "variations": [
+    "Boneless thighs: 1½ lb, 6 to 7 minutes per side, to 175°F (80°C).",
+    "Plain Greek yogurt in place of the sour cream, stirred in off the heat the same way.",
+    "For heat, stir a pinch of cayenne or hot paprika into individual bowls.",
+    "Serve over spaghetti or egg noodles in place of the squash."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/230832/chicken-paprika-with-spaghetti-squash/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/chicken-paprikash-with-spaghetti-squash/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 40 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

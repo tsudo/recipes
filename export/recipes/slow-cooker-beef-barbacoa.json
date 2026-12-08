@@ -1,0 +1,278 @@
+{
+  "name": "Slow Cooker Beef Barbacoa",
+  "slug": "slow-cooker-beef-barbacoa",
+  "description": "Chuck roast browned, then slow-cooked in a guajillo and pasilla chile sauce with lime, cumin and cinnamon and shredded for tacos.",
+  "serves": 10,
+  "timing": {
+    "prep_time_min": 30,
+    "cook_time_min": 505,
+    "total_time_min": 535,
+    "active_time_min": 50
+  },
+  "equipment": [
+    "slow-cooker",
+    "cast-iron-skillet",
+    "blender",
+    "stovetop",
+    "tongs",
+    "dutch-oven"
+  ],
+  "cuisine": "mexican",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "beef-chuck-roast"
+  ],
+  "main_veg": [
+    "onion"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "dried guajillo chiles",
+      "qty": "3",
+      "prep": "stemmed and seeded after soaking",
+      "display": "3 dried guajillo chiles, stemmed and seeded after soaking",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "dried pasilla chiles",
+      "qty": "3",
+      "prep": "stemmed and seeded after soaking",
+      "display": "3 dried pasilla chiles, stemmed and seeded after soaking",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "beef chuck roast",
+      "qty": "4 lb",
+      "prep": "cut into 2-inch chunks",
+      "display": "4 lb beef chuck roast, cut into 2-inch chunks",
+      "qty_num": 4.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "2 tsp",
+      "prep": "1 tsp for the beef, 1 tsp for the sauce",
+      "display": "2 tsp salt, 1 tsp for the beef, 1 tsp for the sauce",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1 tsp",
+      "display": "1 tsp black pepper",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tbsp",
+      "prep": "for browning",
+      "display": "1 tbsp olive oil, for browning",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1",
+      "prep": "quartered",
+      "display": "1 yellow onion, quartered",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cider vinegar",
+      "qty": "¼ cup",
+      "prep": "apple cider vinegar",
+      "display": "¼ cup cider vinegar, apple cider vinegar",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "5",
+      "prep": "peeled",
+      "display": "5 garlic cloves, peeled",
+      "qty_num": 5.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "lime",
+      "qty": "1",
+      "prep": "juiced (2 tbsp)",
+      "display": "1 lime, juiced (2 tbsp)",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1 tbsp",
+      "prep": "ground",
+      "display": "1 tbsp cumin, ground",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "1 tbsp",
+      "display": "1 tbsp dried oregano",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "honey",
+      "qty": "1 tbsp",
+      "prep": "or agave nectar",
+      "display": "1 tbsp honey, or agave nectar",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "ground cinnamon",
+      "qty": "1 tsp",
+      "display": "1 tsp ground cinnamon",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "corn tortillas",
+      "qty": "12",
+      "prep": "about 3 per person",
+      "display": "12 corn tortillas, about 3 per person",
+      "qty_num": 12.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salsa",
+      "qty": "to taste",
+      "prep": "for the table",
+      "display": "to taste salsa, for the table",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Cover the dried chiles with hot water in a large bowl, weigh them down with a small plate and soak until soft, 20 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Cut the chuck into 2-inch chunks, trimming away any thick, hard fat, and season with 1 tsp salt and the pepper."
+    },
+    {
+      "step": 3,
+      "text": "Heat the oil in a cast-iron skillet over medium-high for 3 minutes. Brown the beef in 2 or 3 batches without crowding, turning with tongs, until deep brown on all sides, 7 to 10 minutes per batch. Transfer each batch to the slow cooker. A crowded pan steams the meat instead of browning it."
+    },
+    {
+      "step": 4,
+      "text": "Meanwhile, drain the chiles, pull off the stems and shake out most of the seeds, which hold the heat. Blend the chiles with the onion, vinegar, garlic, lime juice, cumin, oregano, honey, cinnamon and 1 tsp salt until smooth, about 1 minute, adding a few spoonfuls of the soaking water if the blender stalls."
+    },
+    {
+      "step": 5,
+      "text": "Off the heat, pour ¼ cup water into the skillet and scrape up the browned bits with a wooden spoon (deglazing). Pour this over the beef, add the chile sauce and stir to coat. Cover and cook on low 8 hours or high 5 hours."
+    },
+    {
+      "step": 6,
+      "text": "When a chunk falls apart under a fork, well past the safe 145°F (63°C), shred the beef in the cooker with two forks and stir it through the sauce. Switch to warm and let the meat soak up the sauce for 10 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Warm the tortillas in a dry skillet over medium heat, about 30 seconds per side, and stack them in a clean towel. Lift the beef out with tongs or a slotted spoon so the extra sauce drains away, and serve with salsa."
+    }
+  ],
+  "cook_card": {
+    "headline": "Slow cooker low 8 hr (or high 5 hr) · Brown first in a skillet · Rest 10 min on warm",
+    "done_when": "A chunk falls apart when pressed with a fork",
+    "gear": "Cast-iron skillet + blender + slow cooker"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soak chiles",
+      "heat": "—",
+      "time": "20 min",
+      "done_when": "Soft and bendable"
+    },
+    {
+      "stage": "Brown beef",
+      "heat": "Cast-iron skillet, medium-high",
+      "time": "7–10 min per batch",
+      "done_when": "Dark brown on all sides"
+    },
+    {
+      "stage": "Slow cook",
+      "heat": "Slow cooker, low (or high)",
+      "time": "8 hr (or 5 hr)",
+      "done_when": "Falls apart when pressed with a fork"
+    },
+    {
+      "stage": "Rest in sauce",
+      "heat": "Slow cooker, warm",
+      "time": "10 min",
+      "done_when": "Shredded meat has soaked up the sauce"
+    },
+    {
+      "stage": "Warm tortillas",
+      "heat": "Skillet, medium",
+      "time": "30 sec per side",
+      "done_when": "Soft and bendable"
+    }
+  ],
+  "tips": [
+    "Seeded guajillo and pasilla chiles are mild; the sauce tastes more of chile, cinnamon and lime than of heat.",
+    "Chuck is safe long before it is tender. It needs the long cook to break down, so judge doneness with a fork.",
+    "Freeze leftovers flat in quart bags with some of the sauce for up to 3 months."
+  ],
+  "variations": [
+    "Dutch oven braise: heat the oven to 325°F (165°C). Brown the beef in batches in the Dutch oven and set it aside. Deglaze with 1 cup water, return the beef, add the chile sauce and bring to a bubble. Cover and braise 3 to 3½ hours, stirring once halfway and adding ½ cup water if it looks dry, until a chunk falls apart under a fork.",
+    "Leaner: trim the chuck well, and after shredding, chill a cup of the sauce and lift off the fat before stirring it back in.",
+    "Lower carb: serve over shredded lettuce or cabbage with pickled onions and avocado instead of tortillas."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/266830/instant-pot-barbacoa/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/slow-cooker-beef-barbacoa/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "8 hr 55 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

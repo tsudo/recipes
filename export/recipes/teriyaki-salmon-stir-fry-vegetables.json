@@ -1,0 +1,260 @@
+{
+  "name": "Teriyaki-Glazed Salmon with Stir-Fried Vegetables",
+  "slug": "teriyaki-salmon-stir-fry-vegetables",
+  "description": "Salmon fillets marinated in teriyaki, mirin and ginger and baked, served with frozen stir-fry vegetables tossed with garlic, ginger and soy sauce.",
+  "serves": 4,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 15,
+    "total_time_min": 35
+  },
+  "equipment": [
+    "sheet-pan",
+    "oven-standard",
+    "cast-iron-skillet",
+    "stovetop",
+    "microwave",
+    "meat-thermometer"
+  ],
+  "cuisine": "asian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "salmon"
+  ],
+  "main_veg": [
+    "frozen stir-fry vegetables"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": true,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "light teriyaki sauce",
+      "qty": "2 tbsp",
+      "group": "Salmon",
+      "display": "2 tbsp light teriyaki sauce",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "mirin",
+      "qty": "¼ cup",
+      "group": "Salmon",
+      "prep": "or sweet rice wine",
+      "display": "¼ cup mirin, or sweet rice wine",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "rice vinegar",
+      "qty": "2 tbsp",
+      "group": "Salmon",
+      "display": "2 tbsp rice vinegar",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "2 tbsp",
+      "group": "Salmon",
+      "prep": "rinsed and minced",
+      "display": "2 tbsp green onions, rinsed and minced",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1½ tbsp",
+      "group": "Salmon",
+      "prep": "minced, or 1 tsp ground",
+      "display": "1½ tbsp fresh ginger, minced, or 1 tsp ground",
+      "qty_num": 1.5,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salmon fillets",
+      "qty": "12 oz",
+      "group": "Salmon",
+      "prep": "cut into 4 portions, 3 oz each",
+      "display": "12 oz salmon fillets, cut into 4 portions, 3 oz each",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "frozen vegetable stir-fry",
+      "qty": "1 bag (12 oz)",
+      "group": "Vegetables",
+      "display": "1 bag (12 oz) frozen vegetable stir-fry",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "½ tbsp",
+      "group": "Vegetables",
+      "prep": "or peanut oil",
+      "display": "½ tbsp vegetable oil, or peanut oil",
+      "qty_num": 0.5,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "1 clove (about ½ tbsp minced)",
+      "group": "Vegetables",
+      "prep": "minced",
+      "display": "1 clove (about ½ tbsp minced) garlic cloves, minced",
+      "qty_num": 1.0,
+      "qty_unit": "clove",
+      "scalable": true
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1 tbsp",
+      "group": "Vegetables",
+      "prep": "minced, or 1 tsp ground",
+      "display": "1 tbsp fresh ginger, minced, or 1 tsp ground",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "1 tbsp",
+      "group": "Vegetables",
+      "prep": "rinsed and minced",
+      "display": "1 tbsp green onions, rinsed and minced",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "reduced-sodium soy sauce",
+      "qty": "1 tbsp",
+      "group": "Vegetables",
+      "prep": "lite",
+      "display": "1 tbsp reduced-sodium soy sauce, lite",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Thaw the vegetables in the microwave, or set the sealed bag in a bowl of hot water for about 10 minutes. Set them aside for step 7."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oven to 350°F (175°C)."
+    },
+    {
+      "step": 3,
+      "text": "In a shallow dish, mix the teriyaki sauce, mirin, rice vinegar, green onions and ginger. Add the salmon and marinate (let it sit in the sauce to take on flavor) 10 to 15 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Lift the salmon out and discard the marinade; it has touched raw fish."
+    },
+    {
+      "step": 5,
+      "text": "Bake the salmon on a sheet pan at 350°F (175°C) until it flakes easily with a fork in the thickest part and reads 145°F (63°C), 10 to 15 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Meanwhile, heat the oil in a large skillet over medium-low heat and cook the garlic, ginger and green onions without browning, 30 seconds to 1 minute."
+    },
+    {
+      "step": 7,
+      "text": "Add the thawed vegetables, raise the heat to medium-high and stir-fry, keeping them moving, until hot through, 2 to 3 minutes. Stir in the soy sauce."
+    },
+    {
+      "step": 8,
+      "text": "Serve each piece of salmon with 1 cup of the vegetables."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Bake salmon 10–15 min · Stir-fry vegetables 2–3 min",
+    "done_when": "Salmon flakes easily with a fork in the thickest part; 145°F (63°C)",
+    "gear": "Sheet pan + large skillet + shallow dish for the marinade; microwave to thaw the vegetables"
+  },
+  "cook_stages": [
+    {
+      "stage": "Thaw vegetables",
+      "heat": "Microwave (or bag in a bowl of hot water)",
+      "time": "~10 min in hot water",
+      "done_when": "Thawed"
+    },
+    {
+      "stage": "Marinate salmon",
+      "heat": "—",
+      "time": "10–15 min",
+      "done_when": "Time is up"
+    },
+    {
+      "stage": "Bake salmon",
+      "heat": "Oven 350°F (175°C)",
+      "time": "10–15 min",
+      "done_when": "Flakes easily in the thickest part; 145°F (63°C)"
+    },
+    {
+      "stage": "Cook aromatics",
+      "heat": "Skillet, gentle",
+      "time": "30 sec–1 min",
+      "done_when": "Softened, not brown"
+    },
+    {
+      "stage": "Stir-fry vegetables",
+      "heat": "Skillet, medium-high",
+      "time": "2–3 min",
+      "done_when": "Heated through"
+    }
+  ],
+  "tips": [
+    "Steamed rice or soba or udon noodles go well alongside.",
+    "Line the sheet pan with foil or parchment; the sugars in the teriyaki and mirin stick and scorch on bare metal.",
+    "Salmon is best the day it is cooked. Leftovers are good cold, flaked over a salad."
+  ],
+  "variations": [
+    "Larger portions: use 1½ lb salmon cut into 4 pieces; the marinade covers it.",
+    "Glossier: brush a spoonful of fresh teriyaki sauce, never the used marinade, over the salmon for the last 2 minutes.",
+    "Honey-garlic glaze: in place of the teriyaki marinade, whisk 2 tbsp honey, 2 tbsp reduced-sodium soy sauce, the juice of half a lime and 2 minced garlic cloves. Brush it on the salmon before baking and toss the vegetables with the rest. No mirin or rice vinegar needed."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/teriyaki-salmon-stir-fry-vegetables/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "35 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "fish",
+    "wheat",
+    "soybeans"
+  ],
+  "safety": [
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

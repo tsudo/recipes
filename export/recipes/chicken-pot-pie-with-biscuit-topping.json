@@ -1,0 +1,332 @@
+{
+  "name": "Chicken Pot Pie with Biscuit Topping",
+  "slug": "chicken-pot-pie-with-biscuit-topping",
+  "description": "Chunks of chicken, carrots, celery and peas in a creamy sherry-scented gravy, baked under hand-mixed cream biscuits.",
+  "serves": 8,
+  "cook_temp_f": 425,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 55,
+    "total_time_min": 85,
+    "active_time_min": 45,
+    "rest_time_min": 10
+  },
+  "equipment": [
+    "dutch-oven",
+    "baking-dish",
+    "oven-standard",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "carrots",
+    "celery",
+    "peas"
+  ],
+  "tags": [
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "butter",
+      "qty": "4 tbsp",
+      "group": "Filling",
+      "display": "4 tbsp butter",
+      "qty_num": 4.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "3",
+      "group": "Filling",
+      "prep": "peeled and sliced 1/4 inch thick",
+      "display": "3 carrots, peeled and sliced 1/4 inch thick",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "celery",
+      "qty": "2 ribs",
+      "group": "Filling",
+      "prep": "sliced 1/4 inch thick",
+      "display": "2 ribs celery, sliced 1/4 inch thick",
+      "qty_num": 2.0,
+      "qty_unit": "ribs",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1",
+      "group": "Filling",
+      "prep": "finely chopped",
+      "display": "1 onion, finely chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "group": "Filling",
+      "prep": "plus more to taste",
+      "display": "1 tsp salt, plus more to taste",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "group": "Filling",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "group": "Filling",
+      "prep": "minced",
+      "display": "2 garlic cloves, minced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "dried thyme",
+      "qty": "1/2 tsp",
+      "group": "Filling",
+      "prep": "or 2 tsp minced fresh",
+      "display": "1/2 tsp dried thyme, or 2 tsp minced fresh",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "1/2 cup",
+      "group": "Filling",
+      "display": "1/2 cup all-purpose flour",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "dry sherry",
+      "qty": "1/4 cup",
+      "group": "Filling",
+      "optional": true,
+      "display": "1/4 cup dry sherry (optional)",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "3 cups",
+      "group": "Filling",
+      "display": "3 cups chicken broth",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "heavy cream",
+      "qty": "1/4 cup",
+      "group": "Filling",
+      "display": "1/4 cup heavy cream",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "bay leaf",
+      "qty": "2",
+      "group": "Filling",
+      "display": "2 bay leaf",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chicken breast",
+      "qty": "3 lb",
+      "group": "Filling",
+      "prep": "boneless, skinless, trimmed and cut into 1-inch pieces",
+      "display": "3 lb chicken breast, boneless, skinless, trimmed and cut into 1-inch pieces",
+      "qty_num": 3.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "frozen peas",
+      "qty": "1 cup",
+      "group": "Filling",
+      "display": "1 cup frozen peas",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "2 cups",
+      "group": "Biscuits",
+      "prep": "10 oz, plus more for the counter",
+      "display": "2 cups all-purpose flour, 10 oz, plus more for the counter",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "2 tsp",
+      "group": "Biscuits",
+      "display": "2 tsp sugar",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "baking powder",
+      "qty": "2 tsp",
+      "group": "Biscuits",
+      "display": "2 tsp baking powder",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1/2 tsp",
+      "group": "Biscuits",
+      "display": "1/2 tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "heavy cream",
+      "qty": "1 1/2 cups",
+      "group": "Biscuits",
+      "display": "1 1/2 cups heavy cream",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set a rack in the lower-middle position and heat the oven to 425°F (220°C). Melt the butter in a Dutch oven on medium. Add the carrots, celery, onion and 1/4 tsp salt and cook until softened, about 6 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Stir in the garlic and thyme until fragrant, about 15 seconds. Sprinkle in the flour and stir for 1 minute; the flour cooked in fat (a roux) is what thickens the gravy."
+    },
+    {
+      "step": 3,
+      "text": "Slowly whisk in the sherry, scraping up any browned bits, then the broth, 1/4 cup cream and the bay leaves. Simmer until thickened, about 10 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Season the gravy with salt and pepper. Add the chicken and keep the gravy at a gentle bubble for about 5 minutes, until the outside of the pieces turns white. It should still be a little underdone; it finishes in the oven."
+    },
+    {
+      "step": 5,
+      "text": "Whisk the 2 cups flour, sugar, baking powder and 1/2 tsp salt in a large bowl. Stir in 1 1/2 cups cream with a wooden spoon until a dough forms, about 30 seconds. Turn it onto a floured counter, knead until smooth, about 30 seconds, and pat it 1/2 inch thick. Cut eight 3-inch rounds with a biscuit cutter or the rim of a glass, patting the scraps together for the last ones."
+    },
+    {
+      "step": 6,
+      "text": "Remove the bay leaves and stir in the peas. Pour the hot filling into a 13x9 baking dish and lay the biscuits on top about 1/4 inch apart. The filling has to be hot, or the biscuit bottoms stay doughy."
+    },
+    {
+      "step": 7,
+      "text": "Bake until the biscuits are golden brown, the filling bubbles, and the chicken reaches 165°F (74°C), about 20 minutes."
+    },
+    {
+      "step": 8,
+      "text": "Let the pot pie cool 10 minutes before serving."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 425°F (220°C) · Bake 20 min · Cool 10 min",
+    "done_when": "Biscuits golden; filling bubbling",
+    "gear": "Dutch oven + 13x9 baking dish + biscuit cutter or glass"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soften vegetables",
+      "heat": "Dutch oven, medium",
+      "time": "~6 min",
+      "done_when": "Softened"
+    },
+    {
+      "stage": "Gravy",
+      "heat": "Dutch oven, simmer",
+      "time": "~10 min",
+      "done_when": "Thickened"
+    },
+    {
+      "stage": "Poach chicken",
+      "heat": "Dutch oven, gentle simmer",
+      "time": "~5 min",
+      "done_when": "No longer pink outside"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 425°F (220°C)",
+      "time": "~20 min",
+      "done_when": "Biscuits golden; bubbling"
+    },
+    {
+      "stage": "Cool",
+      "heat": "—",
+      "time": "10 min",
+      "done_when": "Gravy settled"
+    }
+  ],
+  "tips": [
+    "Make ahead: refrigerate the filling through step 4 for up to 2 days. Reheat it in the pot with a splash of broth until hot, then add the peas, top and bake.",
+    "Make the biscuit dough right before baking, and get the biscuits on the hot filling straight away.",
+    "No cutter or glass: pat the dough into a rectangle and cut 8 squares with a knife. (Added.)"
+  ],
+  "variations": [
+    "Pie crust topping: overlap two store-bought pie dough rounds by half, brush water between them, and roll into a 15 by 11-inch rectangle. Drape it over the hot filling, tuck the edges under, crimp, cut a few vents, and bake until golden, about 20 minutes."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/chicken-pot-pie-with-biscuit-topping/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "1 hr 25 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

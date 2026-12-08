@@ -1,0 +1,260 @@
+{
+  "name": "Baked Cheesy Shrimp and Grits",
+  "slug": "baked-shrimp-and-grits",
+  "description": "Creamy cheese grits mixed with sautéed shrimp, peppers, green onions and tomatoes with green chiles, then baked until the top is bubbling and browned.",
+  "serves": 6,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 65,
+    "total_time_min": 90,
+    "active_time_min": 45,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "saucepan",
+    "cast-iron-skillet",
+    "baking-dish",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "shrimp"
+  ],
+  "main_veg": [
+    "green-bell-pepper",
+    "green-onions",
+    "tomatoes"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "nonstick spray",
+      "qty": "as needed",
+      "prep": "for the baking dish",
+      "display": "as needed nonstick spray, for the baking dish",
+      "scalable": false
+    },
+    {
+      "item": "chicken broth",
+      "qty": "4 cups",
+      "display": "4 cups chicken broth",
+      "qty_num": 4.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "display": "1 tsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "quick grits",
+      "qty": "1 cup",
+      "prep": "quick-cooking, not instant",
+      "display": "1 cup quick grits, quick-cooking, not instant",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "2 tbsp",
+      "display": "2 tbsp butter",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "1 bunch",
+      "prep": "chopped",
+      "display": "1 bunch green onions, chopped",
+      "qty_num": 1.0,
+      "qty_unit": "bunch",
+      "scalable": false
+    },
+    {
+      "item": "green bell pepper",
+      "qty": "1",
+      "prep": "diced",
+      "display": "1 green bell pepper, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "prep": "minced",
+      "display": "2 garlic cloves, minced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "frozen raw shrimp",
+      "qty": "1 lb",
+      "prep": "small, or large cut in half; peeled, deveined and thawed",
+      "display": "1 lb frozen raw shrimp, small, or large cut in half; peeled, deveined and thawed",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "Monterey Jack cheese",
+      "qty": "1 cup",
+      "prep": "shredded",
+      "display": "1 cup Monterey Jack cheese, shredded",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sharp cheddar cheese",
+      "qty": "1 cup",
+      "prep": "shredded; ¾ cup stirred in, ¼ cup on top",
+      "display": "1 cup sharp cheddar cheese, shredded; ¾ cup stirred in, ¼ cup on top",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "Rotel",
+      "qty": "1 can (10 oz)",
+      "prep": "diced tomatoes and green chiles, with their juice",
+      "display": "1 can (10 oz) Rotel, diced tomatoes and green chiles, with their juice",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Thaw the shrimp in a colander under cold running water, about 10 minutes, and pat dry; halve any large ones. Chop the green onions, dice the pepper and mince the garlic. Spray a 9x13 baking dish."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oven to 350°F (175°C)."
+    },
+    {
+      "step": 3,
+      "text": "Pour the broth into a large saucepan, add the salt and heat on high until it boils, about 8 minutes. Whisk in the grits in a slow stream so they don't clump. Once it bubbles again, lower to medium-low and cook, stirring often and scraping the bottom, until thick and soft, 20 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Meanwhile, melt the butter in a cast-iron skillet over medium heat. Cook the green onions, pepper and garlic, stirring, until the pepper softens, about 5 minutes. Add the shrimp and cook only until they begin to turn pink and firm, 2 to 3 minutes; the oven finishes them."
+    },
+    {
+      "step": 5,
+      "text": "Take the grits off the heat and stir in the Monterey Jack, ¾ cup cheddar, the shrimp and vegetables with their butter, the tomatoes and green chiles with their juice, and the pepper. Spread in the dish and top with the remaining ¼ cup cheddar."
+    },
+    {
+      "step": 6,
+      "text": "Bake uncovered until the cheese bubbles and browns at the edges and the shrimp in the center are opaque, 145°F (63°C), about 35 minutes (30 to 45)."
+    },
+    {
+      "step": 7,
+      "text": "Rest 5 minutes so it firms up enough to scoop. Serve with a green vegetable."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Bake 35 min (30–45) · Rest 5 min",
+    "done_when": "Cheese on top bubbling and browning at the edges",
+    "gear": "Large saucepan + cast-iron skillet + 9x13 baking dish"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil broth",
+      "heat": "Saucepan, high",
+      "time": "~8 min",
+      "done_when": "Rolling boil"
+    },
+    {
+      "stage": "Cook grits",
+      "heat": "Saucepan, medium-low",
+      "time": "20 min",
+      "done_when": "Thick and soft"
+    },
+    {
+      "stage": "Soften vegetables",
+      "heat": "Cast-iron skillet, medium",
+      "time": "~5 min",
+      "done_when": "Pepper softened"
+    },
+    {
+      "stage": "Cook shrimp",
+      "heat": "Cast-iron skillet, medium",
+      "time": "2–3 min",
+      "done_when": "Just starting to turn pink and firm"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 350°F (175°C)",
+      "time": "35 min (30–45)",
+      "done_when": "Cheese bubbling and browning"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Firm enough to scoop"
+    }
+  ],
+  "tips": [
+    "Cook the shrimp only until they begin to firm; they bake another 35 minutes, and shrimp fully cooked in the skillet turn rubbery.",
+    "In a 9x13 dish the layer is a little thin, so start checking at 30 minutes.",
+    "Leftovers keep 3 days. Reheat covered in a 350°F (175°C) oven for 20 minutes, or by the plate in the microwave.",
+    "Cold leftovers make grit cakes: cut into squares and brown in a little butter in a skillet, 3 minutes per side, and top with a fried egg."
+  ],
+  "variations": [
+    "Leaner: cut the cheese to 1½ cups total and use reduced-fat sharp cheddar.",
+    "More vegetables: stir in 2 cups chopped fresh spinach with the shrimp; it wilts in a minute.",
+    "Smoked sausage: brown 7 oz sliced turkey smoked sausage in the skillet before the vegetables."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/160194/spicy-shrimp-and-grits/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/baked-shrimp-and-grits/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 30 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "shellfish"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook fish and shellfish to 145°F (63°C)."
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "name": "Pot of S'mores",
+  "slug": "pot-of-smores",
+  "description": "A graham cracker crust topped with condensed milk, chocolate and butterscotch chips and marshmallows, baked in a foil-lined Dutch oven and served by the scoop.",
+  "serves": 12,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 20,
+    "total_time_min": 45,
+    "active_time_min": 20,
+    "rest_time_min": 10
+  },
+  "equipment": [
+    "dutch-oven",
+    "oven-standard",
+    "microwave"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dessert"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "graham crackers",
+      "qty": "1 box (14.4 oz)",
+      "group": "Crust",
+      "prep": "crushed fine, all 3 sleeves",
+      "display": "1 box (14.4 oz) graham crackers, crushed fine, all 3 sleeves",
+      "qty_num": 1.0,
+      "qty_unit": "box",
+      "scalable": false
+    },
+    {
+      "item": "butter",
+      "qty": "1/2 cup",
+      "group": "Crust",
+      "prep": "1 stick, melted",
+      "display": "1/2 cup butter, 1 stick, melted",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sweetened condensed milk",
+      "qty": "1 can (14 oz)",
+      "group": "Filling",
+      "display": "1 can (14 oz) sweetened condensed milk",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "semisweet chocolate chips",
+      "qty": "2 cups",
+      "group": "Filling",
+      "display": "2 cups semisweet chocolate chips",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "butterscotch chips",
+      "qty": "1 cup",
+      "group": "Filling",
+      "display": "1 cup butterscotch chips",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "mini marshmallows",
+      "qty": "2 cups",
+      "group": "Filling",
+      "display": "2 cups mini marshmallows",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "heavy-duty aluminum foil",
+      "qty": "1 roll (50 sq ft)",
+      "prep": "to line the pot",
+      "display": "1 roll (50 sq ft) heavy-duty aluminum foil, to line the pot",
+      "qty_num": 1.0,
+      "qty_unit": "roll",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C), about 15 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Press heavy-duty foil into the Dutch oven over the bottom and up the sides, so the hot sugar can't stick and the dessert lifts out whole. Melt the butter in the microwave, about 45 seconds. Seal the graham crackers in a gallon zip-top bag and crush them to fine crumbs with a rolling pin or a heavy can. Mix the crumbs into the butter until evenly moistened, then pack them into a firm, even layer on the bottom of the pot using the base of a measuring cup."
+    },
+    {
+      "step": 3,
+      "text": "Drizzle the condensed milk over the crust, sprinkle on the chocolate and butterscotch chips, and finish with the marshmallows."
+    },
+    {
+      "step": 4,
+      "text": "Cover and bake 15 minutes to melt the chips. Uncover and bake until the marshmallows puff and brown at the edges, about 5 minutes more, watching closely; they scorch quickly."
+    },
+    {
+      "step": 5,
+      "text": "Cool 10 minutes, since the molten sugar is very hot, then scoop into bowls with a large spoon."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Covered 15 min, uncovered 5 min · Cool 10 min",
+    "done_when": "Chips melted; marshmallows puffed and tan at the edges",
+    "gear": "Dutch oven with lid + heavy-duty foil + gallon zip-top bag"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat",
+      "heat": "Oven 350°F (175°C)",
+      "time": "~15 min",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Melt butter",
+      "heat": "Microwave",
+      "time": "~45 sec",
+      "done_when": "Melted"
+    },
+    {
+      "stage": "Bake covered",
+      "heat": "Oven 350°F (175°C), lid on",
+      "time": "15 min",
+      "done_when": "Chips melted"
+    },
+    {
+      "stage": "Bake uncovered",
+      "heat": "Oven 350°F (175°C), lid off",
+      "time": "5 min",
+      "done_when": "Marshmallows puffed, tan at the edges"
+    },
+    {
+      "stage": "Cool",
+      "heat": "—",
+      "time": "10 min",
+      "done_when": "Cool enough to scoop"
+    }
+  ],
+  "tips": [
+    "Very rich: a small scoop is a serving, and the pot serves 12.",
+    "For bars, cool it in the pot for 1 hour, lift it out by the foil and cut into squares.",
+    "Covered, it keeps 2 days at room temperature. It firms as it cools; 15 seconds in the microwave softens a square."
+  ],
+  "variations": [
+    "Less sugar: leave out the butterscotch chips, use about ¾ cup condensed milk (two-thirds of the can) and 1½ cups marshmallows. Chocolate-forward, firmer and less gooey. Refrigerate the rest of the condensed milk in a covered jar up to a week.",
+    "Campfire: light 16 to 18 charcoal briquettes, or build a low fire, and wait until the coals are ashed over white. Assemble the pot the same way, cover, set it on 6 coals and heap the rest on the lid with long tongs. Cook about 15 minutes, until the marshmallows begin to melt, lifting the lid with the tongs to check.",
+    "Use peanut butter chips for the butterscotch, or milk chocolate chips for a milder chocolate."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/pot-of-s-mores/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/pot-of-smores/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": []
+}

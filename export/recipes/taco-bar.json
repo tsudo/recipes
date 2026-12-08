@@ -1,0 +1,317 @@
+{
+  "name": "Taco Bar",
+  "slug": "taco-bar",
+  "description": "Seasoned ground beef tacos set out as a build-your-own bar with warm corn and flour tortillas, crisp shells, black beans and fresh toppings.",
+  "serves": 6,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 15,
+    "total_time_min": 25
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "saucepan",
+    "sheet-pan",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-beef"
+  ],
+  "main_veg": [
+    "lettuce",
+    "tomatoes",
+    "avocado"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "ground beef",
+      "qty": "2 lb",
+      "group": "Taco meat",
+      "prep": "90/10 or 85/15; a leaner grind leaves less fat to drain",
+      "display": "2 lb ground beef, 90/10 or 85/15; a leaner grind leaves less fat to drain",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "white onion",
+      "qty": "1/2",
+      "group": "Taco meat",
+      "prep": "finely diced",
+      "display": "1/2 white onion, finely diced",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "taco seasoning",
+      "qty": "4 tbsp (or 2 packets, 1 oz each)",
+      "group": "Taco meat",
+      "prep": "mild; homemade blend in Variations",
+      "display": "4 tbsp (or 2 packets, 1 oz each) taco seasoning, mild; homemade blend in Variations",
+      "qty_num": 4.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "1 cup",
+      "group": "Taco meat",
+      "display": "1 cup water",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "black beans",
+      "qty": "1 can (15 oz)",
+      "group": "Bar",
+      "prep": "drained and rinsed, served warm",
+      "display": "1 can (15 oz) black beans, drained and rinsed, served warm",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "corn tortillas",
+      "qty": "1 package (30 ct)",
+      "group": "Bar",
+      "display": "1 package (30 ct) corn tortillas",
+      "qty_num": 1.0,
+      "qty_unit": "package",
+      "scalable": false
+    },
+    {
+      "item": "flour tortillas",
+      "qty": "1 package (10 ct, 8-inch)",
+      "group": "Bar",
+      "display": "1 package (10 ct, 8-inch) flour tortillas",
+      "qty_num": 1.0,
+      "qty_unit": "package",
+      "scalable": false
+    },
+    {
+      "item": "hard taco shells",
+      "qty": "1 box (12 ct, 4.6 oz)",
+      "group": "Bar",
+      "optional": true,
+      "display": "1 box (12 ct, 4.6 oz) hard taco shells (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "box",
+      "scalable": false
+    },
+    {
+      "item": "shredded iceberg lettuce",
+      "qty": "1 bag (8 oz)",
+      "group": "Bar",
+      "display": "1 bag (8 oz) shredded iceberg lettuce",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "Roma tomatoes",
+      "qty": "3",
+      "group": "Bar",
+      "prep": "diced",
+      "display": "3 Roma tomatoes, diced",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "shredded cheddar cheese",
+      "qty": "1 bag (8 oz)",
+      "group": "Bar",
+      "display": "1 bag (8 oz) shredded cheddar cheese",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "sour cream",
+      "qty": "1 container (8 oz)",
+      "group": "Bar",
+      "display": "1 container (8 oz) sour cream",
+      "qty_num": 1.0,
+      "qty_unit": "container",
+      "scalable": false
+    },
+    {
+      "item": "sliced black olives",
+      "qty": "1 can (2.25 oz)",
+      "group": "Bar",
+      "prep": "drained",
+      "display": "1 can (2.25 oz) sliced black olives, drained",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "salsa",
+      "qty": "1 cup",
+      "group": "Bar",
+      "prep": "mild",
+      "display": "1 cup salsa, mild",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "salsa verde",
+      "qty": "1/2 cup",
+      "group": "Bar",
+      "prep": "mild",
+      "display": "1/2 cup salsa verde, mild",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "avocado",
+      "qty": "2",
+      "group": "Bar",
+      "prep": "diced just before serving",
+      "display": "2 avocado, diced just before serving",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "limes",
+      "qty": "2",
+      "group": "Bar",
+      "prep": "cut into wedges",
+      "display": "2 limes, cut into wedges",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "hot sauce",
+      "qty": "to taste",
+      "group": "Bar",
+      "prep": "on the side",
+      "display": "to taste hot sauce, on the side",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C). Finely dice the onion."
+    },
+    {
+      "step": 2,
+      "text": "Brown the beef and onion in a 12-inch cast-iron skillet over medium-high, breaking the meat into small crumbles with a wooden spoon, until no pink remains and it reads 160°F (71°C), 10 to 12 minutes."
+    },
+    {
+      "step": 3,
+      "text": "While the meat cooks, put the lettuce, tomatoes, cheese, sour cream, olives, salsa and salsa verde into serving bowls. Drain and rinse the beans."
+    },
+    {
+      "step": 4,
+      "text": "Tilt the pan and spoon the fat into a heatproof cup to throw away once it cools, never down the drain. Add the taco seasoning and 1 cup water, lower the heat to medium-low and simmer gently, stirring occasionally, until the sauce thickens and coats the meat, about 5 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Meanwhile, heat the beans in a small saucepan over medium-low, stirring once or twice, until hot, about 5 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Wrap the corn tortillas and the flour tortillas in separate foil packets and warm them in the oven 10 minutes. Put the hard shells on a sheet pan and add them for the final 5 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Dice the avocados and cut the limes into wedges just before serving so the avocado stays green."
+    },
+    {
+      "step": 8,
+      "text": "Set the skillet on a heatproof mat beside the toppings, tortillas, shells and beans and let everyone build their own."
+    }
+  ],
+  "cook_card": {
+    "headline": "Cast iron, medium-high · Brown 10–12 min · Simmer 5 min",
+    "done_when": "No pink in the beef (160°F (71°C)); seasoning liquid thickened and clinging",
+    "gear": "12-inch cast-iron skillet + small saucepan + sheet pan + foil"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown beef + onion",
+      "heat": "Cast iron, medium-high",
+      "time": "10–12 min",
+      "done_when": "No pink; 160°F (71°C)"
+    },
+    {
+      "stage": "Simmer with seasoning",
+      "heat": "Cast iron, medium-low",
+      "time": "~5 min",
+      "done_when": "Liquid thickened and clinging"
+    },
+    {
+      "stage": "Warm beans",
+      "heat": "Saucepan, medium-low",
+      "time": "~5 min",
+      "done_when": "Hot through"
+    },
+    {
+      "stage": "Warm tortillas",
+      "heat": "Oven 350°F (175°C)",
+      "time": "10 min",
+      "done_when": "Soft and warm"
+    },
+    {
+      "stage": "Warm hard shells",
+      "heat": "Oven 350°F (175°C)",
+      "time": "5 min",
+      "done_when": "Fragrant, lightly crisp"
+    }
+  ],
+  "tips": [
+    "The cooked meat keeps 3 to 4 days in the fridge. Rewarm it in a skillet with a splash of water so it stays moist.",
+    "Packaged seasonings vary in salt; taste after simmering before adding any.",
+    "Leftover meat makes taco salads or quesadillas: fill a flour tortilla with about ½ cup meat and a handful of cheese and cook in a skillet over medium until golden, 2 to 3 minutes per side."
+  ],
+  "variations": [
+    "Homemade mild seasoning for 2 lb meat, in place of the 4 tbsp packaged: chili powder (2 tbsp); cumin and paprika (2 tsp of each); oregano, salt, onion powder and garlic powder (1 tsp of each); and ½ tsp black pepper. Cook it with the drained meat 1 minute before the water goes in. Add cayenne to individual portions for heat.",
+    "Chicken: use 2 lb boneless chicken breast in ½-inch pieces, cooked in 1 tbsp olive oil over medium-high until 165°F (74°C), 6 to 8 minutes, then season and simmer as above with ¾ cup water.",
+    "Ground turkey: add 1 tbsp olive oil to the pan first, since turkey is lean, and cook until 165°F (74°C)."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "RecipeTin Eats, Budget Bytes and The Kitchn",
+    "source_urls": [
+      "https://www.recipetineats.com/ground-beef-tacos-recipe/",
+      "https://www.budgetbytes.com/taco-seasoning/",
+      "https://www.thekitchn.com/taco-seasoning-recipe-23023048"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/taco-bar/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by RecipeTin Eats, Budget Bytes and The Kitchn",
+  "total_text": "25 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

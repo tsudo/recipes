@@ -1,0 +1,246 @@
+{
+  "name": "Peach Crumble",
+  "slug": "peach-crumble",
+  "description": "Sliced fresh peaches with brown sugar and cinnamon under a crisp sugar-and-egg crumb topping, baked in a Dutch oven.",
+  "serves": 12,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 25,
+    "cook_time_min": 35,
+    "total_time_min": 75,
+    "active_time_min": 25,
+    "rest_time_min": 15
+  },
+  "equipment": [
+    "dutch-oven",
+    "oven-standard",
+    "microwave"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dessert"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "summer"
+  },
+  "ingredients": [
+    {
+      "item": "peaches",
+      "qty": "6 cups",
+      "group": "Peaches",
+      "prep": "peeled and sliced; about 6 medium ripe peaches (3 lb)",
+      "display": "6 cups peaches, peeled and sliced; about 6 medium ripe peaches (3 lb)",
+      "qty_num": 6.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "brown sugar",
+      "qty": "1/4 cup",
+      "group": "Peaches",
+      "prep": "packed",
+      "display": "1/4 cup brown sugar, packed",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "3 tbsp",
+      "group": "Peaches",
+      "display": "3 tbsp all-purpose flour",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "lemon",
+      "qty": "1",
+      "group": "Peaches",
+      "prep": "for 1 tsp juice and ½ tsp grated zest",
+      "display": "1 lemon, for 1 tsp juice and ½ tsp grated zest",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "ground cinnamon",
+      "qty": "1/2 tsp",
+      "group": "Peaches",
+      "display": "1/2 tsp ground cinnamon",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "1 cup",
+      "group": "Topping",
+      "display": "1 cup all-purpose flour",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "1 cup",
+      "group": "Topping",
+      "display": "1 cup sugar",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "baking powder",
+      "qty": "1 tsp",
+      "group": "Topping",
+      "display": "1 tsp baking powder",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1/4 tsp",
+      "group": "Topping",
+      "display": "1/4 tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground nutmeg",
+      "qty": "1/4 tsp",
+      "group": "Topping",
+      "display": "1/4 tsp ground nutmeg",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "eggs",
+      "qty": "1 large",
+      "group": "Topping",
+      "prep": "lightly beaten",
+      "display": "1 large eggs, lightly beaten",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1/2 cup",
+      "group": "Topping",
+      "prep": "1 stick, melted and cooled, plus a little for greasing the pot",
+      "display": "1/2 cup butter, 1 stick, melted and cooled, plus a little for greasing the pot",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "vanilla ice cream",
+      "qty": "1 carton (48 oz)",
+      "group": "To serve",
+      "optional": true,
+      "display": "1 carton (48 oz) vanilla ice cream (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "carton",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 375°F (190°C), about 15 minutes. Lightly butter the inside of a Dutch oven. Melt the ½ cup butter in the microwave, about 45 seconds, and leave it to cool."
+    },
+    {
+      "step": 2,
+      "text": "Peel the peaches: a vegetable peeler works on firm fruit; for soft fruit, dip them in boiling water for 30 to 60 seconds and then into ice water, and the skins slip off. Slice them about ½ inch thick and spread them in the buttered pot."
+    },
+    {
+      "step": 3,
+      "text": "Combine the brown sugar, 3 tbsp flour, 1 tsp lemon juice, ½ tsp zest and cinnamon in a small bowl and sprinkle it evenly over the fruit."
+    },
+    {
+      "step": 4,
+      "text": "Whisk the 1 cup flour, sugar, baking powder, salt and nutmeg in a medium bowl. Work in the beaten egg with a fork, pressing, until the mixture clumps into pea-size crumbs. Spread the crumbs over the peaches and drizzle the cooled butter over everything."
+    },
+    {
+      "step": 5,
+      "text": "Bake uncovered at 375°F (190°C) until the topping is golden and juice bubbles at the edges, 35 to 40 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Cool 15 minutes so the juices set, then serve warm, with vanilla ice cream if you like."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 375°F (190°C) · Uncovered 35 min (35–40) · Cool 15 min",
+    "done_when": "Topping golden; juice bubbling around the edges",
+    "gear": "Dutch oven (2 1/2 qt or larger), lid not needed + 2 mixing bowls"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat",
+      "heat": "Oven 375°F (190°C)",
+      "time": "~15 min",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Melt butter",
+      "heat": "Microwave",
+      "time": "~45 sec",
+      "done_when": "Melted; cool before using"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 375°F (190°C), uncovered",
+      "time": "35 min (35–40)",
+      "done_when": "Topping golden; juice bubbling at the edges"
+    },
+    {
+      "stage": "Cool",
+      "heat": "—",
+      "time": "15 min",
+      "done_when": "Juice thickened"
+    }
+  ],
+  "tips": [
+    "In a 2½-quart pot the fruit sits deep; in a 5- or 6-quart pot it spreads thinner and bakes faster, so start checking at 30 minutes.",
+    "Let the melted butter cool first. Hot butter dissolves the sugar in the crumbs into a sheet instead of leaving crisp bits.",
+    "Ripe peaches release plenty of juice; the flour in the fruit layer thickens it in the oven and the rest afterward sets it.",
+    "Keeps 3 days covered in the fridge. Warm a bowl in the microwave about 30 seconds."
+  ],
+  "variations": [
+    "Less sugar: use 3 tbsp brown sugar and ⅔ cup topping sugar, with very ripe peaches. The topping browns less and turns sandy rather than crisp; bake the full 40 minutes for color.",
+    "Frozen peaches: two 16 oz bags of frozen slices (about 6 cups, already peeled). Thaw 30 minutes, pour off most of the juice, add 1 more tbsp flour to the fruit layer and bake 45 to 50 minutes.",
+    "Canned peaches: three 15 oz cans in juice, well drained, with the brown sugar cut to 2 tbsp. The fruit comes out softer."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/peach-crumble-dessert/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/peach-crumble/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "1 hr 15 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

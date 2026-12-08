@@ -1,0 +1,289 @@
+{
+  "name": "Pork Pozole Rojo",
+  "slug": "pork-pozole-rojo",
+  "description": "Mexican red pozole: pork shoulder simmered with hominy in a toasted guajillo and ancho chile broth, served with lime, radish, avocado and onion.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 75,
+    "total_time_min": 90,
+    "active_time_min": 40
+  },
+  "equipment": [
+    "dutch-oven",
+    "blender",
+    "stovetop",
+    "tongs"
+  ],
+  "cuisine": "mexican",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "pork-shoulder"
+  ],
+  "main_veg": [
+    "hominy"
+  ],
+  "tags": [
+    "freezer-friendly"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "dried guajillo chiles",
+      "qty": "4",
+      "group": "Chile sauce",
+      "prep": "or pasilla",
+      "display": "4 dried guajillo chiles, or pasilla",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "dried ancho chiles",
+      "qty": "4",
+      "group": "Chile sauce",
+      "display": "4 dried ancho chiles",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "group": "Chile sauce",
+      "prep": "or canola, for toasting the chiles",
+      "display": "1 tbsp vegetable oil, or canola, for toasting the chiles",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "1½ cups",
+      "group": "Chile sauce",
+      "prep": "boiling, for soaking the chiles",
+      "display": "1½ cups water, boiling, for soaking the chiles",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "boneless pork shoulder",
+      "qty": "2 lb",
+      "group": "Pozole",
+      "prep": "or boneless country-style ribs, cut into 1-inch cubes",
+      "display": "2 lb boneless pork shoulder, or boneless country-style ribs, cut into 1-inch cubes",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "group": "Pozole",
+      "prep": "or canola, for browning the pork",
+      "display": "1 tbsp vegetable oil, or canola, for browning the pork",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "½ cup",
+      "group": "Pozole",
+      "prep": "chopped, about ½ medium onion",
+      "display": "½ cup onion, chopped, about ½ medium onion",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "group": "Pozole",
+      "prep": "minced",
+      "display": "4 garlic cloves, minced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "3 cups",
+      "group": "Pozole",
+      "display": "3 cups chicken broth",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "white hominy",
+      "qty": "2 cans (29 oz each)",
+      "group": "Pozole",
+      "prep": "rinsed and drained",
+      "display": "2 cans (29 oz each) white hominy, rinsed and drained",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "dried oregano",
+      "qty": "1½ tsp",
+      "group": "Pozole",
+      "prep": "Mexican oregano if you have it",
+      "display": "1½ tsp dried oregano, Mexican oregano if you have it",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "group": "Pozole",
+      "display": "1 tsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "limes",
+      "qty": "2",
+      "group": "Toppings",
+      "prep": "cut into wedges",
+      "display": "2 limes, cut into wedges",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "radishes",
+      "qty": "1 bunch",
+      "group": "Toppings",
+      "prep": "thinly sliced",
+      "display": "1 bunch radishes, thinly sliced",
+      "qty_num": 1.0,
+      "qty_unit": "bunch",
+      "scalable": false
+    },
+    {
+      "item": "avocado",
+      "qty": "1",
+      "group": "Toppings",
+      "prep": "diced",
+      "display": "1 avocado, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "red onion",
+      "qty": "1 small",
+      "group": "Toppings",
+      "prep": "thinly sliced",
+      "display": "1 small red onion, thinly sliced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Bring 1½ cups water to a boil for soaking the chiles. Meanwhile cut the pork into 1-inch cubes, chop the onion and mince the garlic."
+    },
+    {
+      "step": 2,
+      "text": "Warm 1 tbsp oil in a Dutch oven over medium heat. Toast the dried chiles, pressing them flat with a spatula, until pliable and fragrant, 1 to 2 minutes; stop before they brown, or they turn bitter. Move them with tongs to a heatproof bowl, cover with the boiling water and soak until soft, about 20 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Meanwhile, raise the heat to medium-high, add the second 1 tbsp oil and brown the pork in 2 or 3 batches, turning to color a few sides, 4 to 5 minutes per batch; a crowded pot steams the meat instead of browning it. Add the onion and garlic with the final batch and cook until the onion softens."
+    },
+    {
+      "step": 4,
+      "text": "Put all the pork back in the pot, add the broth and bring to a boil, about 5 minutes. Cover, lower the heat and simmer gently for 30 minutes, until a cube is tender when bitten. The pork is safe at 145°F (63°C) well before this, but needs the full time to soften; if it is still chewy, give it 10 to 15 minutes more."
+    },
+    {
+      "step": 5,
+      "text": "As the pork cooks, stem and seed the soaked chiles; most of the heat is in the seeds. Blend the chiles with all their soaking water until smooth, then press the purée through a fine-mesh strainer into a bowl with a spoon and discard the skins left behind."
+    },
+    {
+      "step": 6,
+      "text": "Add the strained chile sauce, hominy, oregano and salt to the pot, return to a simmer, cover and cook on low 20 minutes more to blend the flavors. Adjust the salt and ladle into bowls, with the lime, radishes, avocado and red onion on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, low simmer · 30 min + 20 min · Serve with toppings",
+    "done_when": "Pork cubes are tender when bitten",
+    "gear": "Dutch oven with lid + blender + fine-mesh strainer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Toast chiles",
+      "heat": "Dutch oven, medium",
+      "time": "1–2 min",
+      "done_when": "Soft and fragrant, not brown"
+    },
+    {
+      "stage": "Soak chiles",
+      "heat": "—",
+      "time": "~20 min",
+      "done_when": "Chiles soft"
+    },
+    {
+      "stage": "Brown pork",
+      "heat": "Dutch oven, medium-high",
+      "time": "4–5 min per batch",
+      "done_when": "Browned on a few sides"
+    },
+    {
+      "stage": "Simmer pork",
+      "heat": "Dutch oven, low, lid on",
+      "time": "30 min (+10–15 if chewy)",
+      "done_when": "Pork tender"
+    },
+    {
+      "stage": "Simmer with chile and hominy",
+      "heat": "Dutch oven, low, lid on",
+      "time": "20 min",
+      "done_when": "Hot through; flavors blended"
+    }
+  ],
+  "tips": [
+    "Pozole keeps 3 to 4 days in the fridge and freezes well for up to 3 months.",
+    "Give the pork the full simmer; it takes on the chile flavor as it cooks.",
+    "Removing the chile seeds keeps the pot mild. For more heat, offer hot sauce at the table instead."
+  ],
+  "variations": [
+    "Leaner: use 2 lb pork loin and shorten the first simmer to 20 minutes, or boneless chicken thighs, cooked until they reach 165°F (74°C).",
+    "Top with shredded green cabbage for crunch."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/posole/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/pork-pozole-rojo/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "1 hr 30 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

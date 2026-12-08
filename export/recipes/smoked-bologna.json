@@ -1,0 +1,133 @@
+{
+  "name": "Smoked Bologna",
+  "slug": "smoked-bologna",
+  "description": "A whole bologna chub scored, coated in mustard and dry rub, and smoked for several hours with two coats of barbecue sauce.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 270,
+    "total_time_min": 280
+  },
+  "equipment": [
+    "smoker"
+  ],
+  "cuisine": "bbq",
+  "meal_type": [
+    "snack",
+    "dinner"
+  ],
+  "proteins": [
+    "bologna"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "bologna",
+      "qty": "1 whole chub",
+      "prep": "whole, scored",
+      "display": "1 whole chub bologna, whole, scored",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "yellow mustard",
+      "qty": "not specified",
+      "prep": "as a binder for the rub",
+      "display": "not specified yellow mustard, as a binder for the rub",
+      "scalable": false
+    },
+    {
+      "item": "dry rub",
+      "qty": "not specified",
+      "prep": "any barbecue rub",
+      "display": "not specified dry rub, any barbecue rub",
+      "scalable": false
+    },
+    {
+      "item": "BBQ sauce",
+      "qty": "not specified",
+      "prep": "for two coats",
+      "display": "not specified BBQ sauce, for two coats",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Cut shallow crosshatch slashes all over the surface of the bologna."
+    },
+    {
+      "step": 2,
+      "text": "Brush yellow mustard over the whole chub; it holds the rub in place."
+    },
+    {
+      "step": 3,
+      "text": "Pat the dry rub over the mustard until covered."
+    },
+    {
+      "step": 4,
+      "text": "Set the bologna in the smoker at low smoking heat."
+    },
+    {
+      "step": 5,
+      "text": "After 3 hours, brush the bologna with barbecue sauce."
+    },
+    {
+      "step": 6,
+      "text": "Brush on a second coat of sauce later in the cook."
+    },
+    {
+      "step": 7,
+      "text": "Take it off the smoker after 4 to 5 hours in all, when the outside is glazed and the scored edges have opened and browned. Bologna is already cooked; to serve it hot, check that the center reaches 165°F (74°C)."
+    }
+  ],
+  "cook_card": {
+    "headline": "Smoker, low heat · 4–5 hr · Sauce at 3 hr, then again",
+    "done_when": "Glazed outside, scored edges opened; 165°F (74°C) in the center to serve hot",
+    "gear": "smoker",
+    "total_text": "~4 hr 20 min – 5 hr 10 min"
+  },
+  "cook_stages": [
+    {
+      "stage": "Smoke",
+      "heat": "Smoker, low heat",
+      "time": "3 hr",
+      "done_when": "Ready for the first coat of sauce"
+    },
+    {
+      "stage": "First sauce, keep smoking",
+      "heat": "Smoker, low heat",
+      "time": "Until the second coat",
+      "done_when": "Sauce on"
+    },
+    {
+      "stage": "Second sauce, finish",
+      "heat": "Smoker, low heat",
+      "time": "Until 4–5 hr total",
+      "done_when": "Pull at 4–5 hr total"
+    }
+  ],
+  "tips": [
+    "Slice it thick for sandwiches."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/smoked-bologna/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "4 hr 40 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": []
+}

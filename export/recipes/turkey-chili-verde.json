@@ -1,0 +1,276 @@
+{
+  "name": "Turkey Chili Verde",
+  "slug": "turkey-chili-verde",
+  "description": "Ground turkey simmered in broth with a broiled tomatillo and poblano sauce, cumin and coriander, finished with fresh cilantro.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 50,
+    "total_time_min": 70,
+    "active_time_min": 40
+  },
+  "equipment": [
+    "dutch-oven",
+    "sheet-pan",
+    "oven-standard",
+    "blender",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "ground-turkey"
+  ],
+  "main_veg": [
+    "tomatillos",
+    "poblano-peppers",
+    "onion"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "tomatillos",
+      "qty": "1½ lb",
+      "group": "Sauce",
+      "prep": "husks removed, rinsed and halved",
+      "display": "1½ lb tomatillos, husks removed, rinsed and halved",
+      "qty_num": 1.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "poblano peppers",
+      "qty": "2",
+      "group": "Sauce",
+      "prep": "halved and seeded; mild",
+      "display": "2 poblano peppers, halved and seeded; mild",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "jalapeño peppers",
+      "qty": "2",
+      "group": "Sauce",
+      "optional": true,
+      "prep": "seeded; for heat",
+      "display": "2 jalapeño peppers, seeded; for heat (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "1 tsp",
+      "group": "Sauce",
+      "display": "1 tsp kosher salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "group": "Chili",
+      "display": "2 tbsp olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1",
+      "group": "Chili",
+      "prep": "large, chopped",
+      "display": "1 yellow onion, large, chopped",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "group": "Chili",
+      "prep": "chopped",
+      "display": "4 garlic cloves, chopped",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "ground turkey",
+      "qty": "1 lb",
+      "group": "Chili",
+      "prep": "thawed",
+      "display": "1 lb ground turkey, thawed",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "2 tsp",
+      "group": "Chili",
+      "prep": "ground",
+      "display": "2 tsp cumin, ground",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground coriander",
+      "qty": "1 tsp",
+      "group": "Chili",
+      "display": "1 tsp ground coriander",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "4 cups",
+      "group": "Chili",
+      "prep": "low-sodium",
+      "display": "4 cups chicken broth, low-sodium",
+      "qty_num": 4.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "fresh cilantro",
+      "qty": "1 bunch",
+      "group": "To serve",
+      "prep": "leaves chopped, about 1 cup",
+      "display": "1 bunch fresh cilantro, leaves chopped, about 1 cup",
+      "qty_num": 1.0,
+      "qty_unit": "bunch",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Remove the husks from the tomatillos and rinse off their sticky coating under warm water. Halve the tomatillos; halve and seed the poblanos and jalapeños. Chop the onion, garlic and cilantro leaves."
+    },
+    {
+      "step": 2,
+      "text": "Set a rack so the pan will sit about 3 inches from the broiler and heat the broiler on high for 5 minutes. Arrange the tomatillos and peppers cut side down on a sheet pan and broil, watching closely, until the skins blister and char in spots, 3 to 5 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Put the peppers in a bowl, leaving the tomatillos on the pan, cover tightly with a plate and let them steam 10 minutes to loosen their skins."
+    },
+    {
+      "step": 4,
+      "text": "Meanwhile, heat the oil in a Dutch oven over medium-high. Add the turkey and cook, breaking it up with a wooden spoon, until no pink remains and a thermometer reads 165°F (74°C), about 8 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Slip the skins off the peppers; a few bits left on are fine. Blend the tomatillos, peppers and salt until smooth, about 30 seconds."
+    },
+    {
+      "step": 6,
+      "text": "Add the onion and garlic to the turkey and cook until the onion is tender, about 5 minutes. Stir in the cumin and coriander and cook 1 minute."
+    },
+    {
+      "step": 7,
+      "text": "Add the tomatillo sauce and broth and bring to a boil over high heat, about 8 minutes. Lower the heat to medium-low and simmer uncovered for 20 minutes."
+    },
+    {
+      "step": 8,
+      "text": "Season with salt to taste, ladle into bowls and top with the cilantro."
+    }
+  ],
+  "cook_card": {
+    "headline": "Broil 3–5 min · Dutch oven boil then simmer 20 min",
+    "done_when": "Turkey at 165°F (74°C); chili simmered 20 min and slightly thickened",
+    "gear": "Sheet pan + blender + Dutch oven"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat broiler",
+      "heat": "Broiler, high",
+      "time": "5 min",
+      "done_when": "Element glowing"
+    },
+    {
+      "stage": "Broil tomatillos and peppers",
+      "heat": "Broiler, high, rack 3 in from heat",
+      "time": "3–5 min",
+      "done_when": "Skins blackened in spots and blistered"
+    },
+    {
+      "stage": "Steam peppers",
+      "heat": "—",
+      "time": "10 min",
+      "done_when": "Skins slip off"
+    },
+    {
+      "stage": "Brown turkey",
+      "heat": "Dutch oven, medium-high",
+      "time": "~8 min",
+      "done_when": "No pink; 165°F (74°C)"
+    },
+    {
+      "stage": "Soften onion and garlic; spices",
+      "heat": "Dutch oven, medium-high",
+      "time": "5 min + 1 min",
+      "done_when": "Onion tender; spices fragrant"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, high",
+      "time": "~8 min",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Dutch oven, medium-low, uncovered",
+      "time": "20 min",
+      "done_when": "Slightly thickened"
+    }
+  ],
+  "tips": [
+    "Broilers vary. Check at 3 minutes; tomatillos go from charred to burst quickly.",
+    "Tomatillos are small green fruit in papery husks, sold near the tomatoes. Choose firm ones that fill their husks.",
+    "Freeze in 2-cup containers up to 3 months. Leftovers are good over a baked potato with cheese, or simmered down 10 minutes until thick as an enchilada filling."
+  ],
+  "variations": [
+    "Use 2 lb ground turkey with everything else the same for a meatier pot that serves 6.",
+    "Stir in a drained 15 oz can of great northern beans with the broth.",
+    "Serve with plain Greek yogurt, shredded Monterey Jack and warm corn tortillas."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/247315/denver-turkey-chili-verde/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/turkey-chili-verde/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 10 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

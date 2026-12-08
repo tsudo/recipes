@@ -1,0 +1,256 @@
+{
+  "name": "Stir-Fried Orange Beef",
+  "slug": "orange-beef-stir-fry",
+  "description": "Flank steak strips coated in egg white and cornstarch, stir-fried with ginger and garlic and finished in a hoisin-orange sauce with mixed vegetables.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "total_time_min": 30
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop",
+    "microwave"
+  ],
+  "cuisine": "chinese",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "beef-flank-steak"
+  ],
+  "main_veg": [
+    "frozen stir-fry vegetables"
+  ],
+  "tags": [
+    "freezer-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "frozen vegetable stir-fry",
+      "qty": "1 bag (12 oz)",
+      "group": "Vegetables",
+      "display": "1 bag (12 oz) frozen vegetable stir-fry",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "group": "Stir-fry",
+      "prep": "or peanut oil",
+      "display": "1 tbsp vegetable oil, or peanut oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1 tbsp",
+      "group": "Stir-fry",
+      "prep": "minced, or ½ tbsp dried minced onion",
+      "display": "1 tbsp onion, minced, or ½ tbsp dried minced onion",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2–3 cloves (about 1 tbsp minced)",
+      "group": "Stir-fry",
+      "prep": "minced",
+      "display": "2–3 cloves (about 1 tbsp minced) garlic cloves, minced",
+      "scalable": false
+    },
+    {
+      "item": "fresh ginger",
+      "qty": "1 tbsp",
+      "group": "Stir-fry",
+      "prep": "minced",
+      "display": "1 tbsp fresh ginger, minced",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "egg white",
+      "qty": "1",
+      "group": "Coating",
+      "prep": "lightly beaten, or liquid egg white",
+      "display": "1 egg white, lightly beaten, or liquid egg white",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cornstarch",
+      "qty": "2 tbsp",
+      "group": "Coating",
+      "display": "2 tbsp cornstarch",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "beef flank steak",
+      "qty": "12 oz",
+      "group": "Beef",
+      "prep": "sliced into thin strips",
+      "display": "12 oz beef flank steak, sliced into thin strips",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "hoisin sauce",
+      "qty": "3 tbsp",
+      "group": "Sauce",
+      "display": "3 tbsp hoisin sauce",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "reduced-sodium soy sauce",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "display": "1 tbsp reduced-sodium soy sauce",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "orange juice",
+      "qty": "½ cup",
+      "group": "Sauce",
+      "display": "½ cup orange juice",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "dry sherry",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "optional": true,
+      "display": "1 tbsp dry sherry (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Thaw the vegetables in the microwave, or set the sealed bag in a bowl of hot water for about 10 minutes. Set aside."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oil in a large skillet over medium-high heat until it shimmers."
+    },
+    {
+      "step": 3,
+      "text": "Add the onion, garlic and ginger and stir-fry, keeping them moving, until tender but not browned, 30 seconds to 1 minute."
+    },
+    {
+      "step": 4,
+      "text": "Put the egg white in one shallow bowl and the cornstarch in another. Dip the beef strips in the egg white, then coat them in cornstarch."
+    },
+    {
+      "step": 5,
+      "text": "Add the beef and stir-fry until lightly browned and 145°F (63°C), 5 to 8 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Add the hoisin, soy sauce, orange juice and sherry, if using, and bring to a boil over high heat. Lower at once to a gentle simmer."
+    },
+    {
+      "step": 7,
+      "text": "Stir in the vegetables and simmer until heated through, 3 to 4 minutes."
+    },
+    {
+      "step": 8,
+      "text": "Divide into 4 portions of about 2 cups each and serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Large skillet, high heat · Steak 5–8 min · Simmer with vegetables 3–4 min",
+    "done_when": "Steak lightly browned; sauce boiled once; vegetables heated through",
+    "gear": "Large skillet (cast iron) + two shallow bowls; microwave to thaw the vegetables"
+  },
+  "cook_stages": [
+    {
+      "stage": "Thaw vegetables",
+      "heat": "Microwave (or bag in a bowl of hot water)",
+      "time": "~10 min in hot water",
+      "done_when": "Thawed"
+    },
+    {
+      "stage": "Stir-fry aromatics",
+      "heat": "Skillet, medium-high",
+      "time": "30 sec–1 min",
+      "done_when": "Tender, not brown"
+    },
+    {
+      "stage": "Stir-fry steak",
+      "heat": "Skillet, medium-high",
+      "time": "5–8 min",
+      "done_when": "Lightly browned"
+    },
+    {
+      "stage": "Boil sauce",
+      "heat": "Skillet, high, then gentle simmer",
+      "time": "Until boiling, then lower at once",
+      "done_when": "Boiled once"
+    },
+    {
+      "stage": "Heat vegetables",
+      "heat": "Skillet, gentle simmer",
+      "time": "3–4 min",
+      "done_when": "Vegetables heated through"
+    }
+  ],
+  "tips": [
+    "Serve over rice or Asian noodles such as soba or udon.",
+    "Flank steak slices thinner when half-frozen: give a thawed steak 20 minutes in the freezer, then cut across the grain.",
+    "The cornstarch coating sticks if the pan is not hot enough; wait for the oil to shimmer.",
+    "Leftovers reheat in the microwave the next day; the coating softens but the flavor holds."
+  ],
+  "variations": [
+    "Grate a little orange zest into the sauce for a stronger orange flavor.",
+    "For heat, serve red pepper flakes or sriracha at the table."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/orange-beef-stir-fry/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "eggs",
+    "wheat",
+    "soybeans"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes.",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

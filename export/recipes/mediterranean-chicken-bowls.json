@@ -1,0 +1,365 @@
+{
+  "name": "Mediterranean Chicken Bowls",
+  "slug": "mediterranean-chicken-bowls",
+  "description": "Lemon, garlic and oregano chicken over quinoa with tomato, cucumber, red onion and feta, finished with a lemon-Dijon dressing.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 20,
+    "total_time_min": 40,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "chicken"
+  ],
+  "main_veg": [
+    "cucumber",
+    "cherry-tomatoes"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "chicken breasts",
+      "qty": "2 large (or 4 small)",
+      "group": "Chicken",
+      "prep": "boneless, skinless",
+      "display": "2 large (or 4 small) chicken breasts, boneless, skinless",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tablespoons",
+      "group": "Chicken",
+      "prep": "for the marinade",
+      "display": "2 tablespoons olive oil, for the marinade",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "lemon juice",
+      "qty": "2 tablespoons",
+      "group": "Chicken",
+      "prep": "for the marinade",
+      "display": "2 tablespoons lemon juice, for the marinade",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "garlic",
+      "qty": "2 cloves",
+      "group": "Chicken",
+      "prep": "minced",
+      "display": "2 cloves garlic, minced",
+      "qty_num": 2.0,
+      "qty_unit": "cloves",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "1 teaspoon",
+      "group": "Chicken",
+      "display": "1 teaspoon dried oregano",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1/2 teaspoon",
+      "group": "Chicken",
+      "prep": "ground",
+      "display": "1/2 teaspoon cumin, ground",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1/2 teaspoon",
+      "group": "Chicken",
+      "display": "1/2 teaspoon salt",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/4 teaspoon",
+      "group": "Chicken",
+      "display": "1/4 teaspoon black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "quinoa",
+      "qty": "1 cup",
+      "group": "Quinoa",
+      "prep": "rinsed",
+      "display": "1 cup quinoa, rinsed",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "water or chicken broth",
+      "qty": "2 cups",
+      "group": "Quinoa",
+      "display": "2 cups water or chicken broth",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1/2 teaspoon",
+      "group": "Quinoa",
+      "display": "1/2 teaspoon salt",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "cherry tomatoes",
+      "qty": "1 cup",
+      "group": "Bowls",
+      "prep": "halved",
+      "display": "1 cup cherry tomatoes, halved",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "cucumber",
+      "qty": "1 cup",
+      "group": "Bowls",
+      "prep": "diced",
+      "display": "1 cup cucumber, diced",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "red onion",
+      "qty": "1/4",
+      "group": "Bowls",
+      "prep": "thinly sliced",
+      "display": "1/4 red onion, thinly sliced",
+      "qty_num": 0.25,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "feta cheese",
+      "qty": "1/2 cup",
+      "group": "Bowls",
+      "prep": "crumbled",
+      "display": "1/2 cup feta cheese, crumbled",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "1/4 cup",
+      "group": "Bowls",
+      "prep": "chopped",
+      "display": "1/4 cup fresh parsley, chopped",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "3 tablespoons",
+      "group": "Dressing",
+      "display": "3 tablespoons olive oil",
+      "qty_num": 3.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "lemon juice",
+      "qty": "1 tablespoon",
+      "group": "Dressing",
+      "display": "1 tablespoon lemon juice",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "garlic",
+      "qty": "1 clove",
+      "group": "Dressing",
+      "prep": "minced",
+      "display": "1 clove garlic, minced",
+      "qty_num": 1.0,
+      "qty_unit": "clove",
+      "scalable": true
+    },
+    {
+      "item": "Dijon mustard",
+      "qty": "1/2 teaspoon",
+      "group": "Dressing",
+      "display": "1/2 teaspoon Dijon mustard",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "honey",
+      "qty": "1/2 teaspoon",
+      "group": "Dressing",
+      "display": "1/2 teaspoon honey",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "salt & pepper",
+      "qty": "to taste",
+      "group": "Dressing",
+      "display": "to taste salt & pepper",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Rinse the quinoa in a fine-mesh strainer under cold water; rinsing washes off its bitter coating."
+    },
+    {
+      "step": 2,
+      "text": "Bring 2 cups water or broth and ½ tsp salt to a boil in a medium saucepan."
+    },
+    {
+      "step": 3,
+      "text": "Stir in the quinoa, cover, turn the heat to low and simmer until the liquid is absorbed, 12 to 15 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Take the pan off the heat and let it stand, covered, 5 minutes. Fluff with a fork."
+    },
+    {
+      "step": 5,
+      "text": "For the chicken, stir the olive oil, lemon juice, garlic, oregano, cumin, salt and pepper together in a bowl."
+    },
+    {
+      "step": 6,
+      "text": "Turn the chicken in the marinade and leave it at least 15 minutes, or refrigerate up to 2 hours."
+    },
+    {
+      "step": 7,
+      "text": "Heat a skillet or grill pan over medium heat and cook the chicken until golden and 165°F (74°C) in the thickest part, 6 to 7 minutes per side."
+    },
+    {
+      "step": 8,
+      "text": "Move the chicken to a board, rest it 5 minutes, then slice."
+    },
+    {
+      "step": 9,
+      "text": "Divide the quinoa among four bowls or containers."
+    },
+    {
+      "step": 10,
+      "text": "Top with the chicken, tomatoes, cucumber, red onion and feta."
+    },
+    {
+      "step": 11,
+      "text": "Whisk the dressing ingredients together and spoon it over the bowls."
+    },
+    {
+      "step": 12,
+      "text": "Scatter the parsley over the top and serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet or grill pan, medium heat · 6–7 min per side · Rest 5 min",
+    "done_when": "165°F (74°C) internal; golden and fully cooked",
+    "gear": "medium saucepan + skillet or grill pan"
+  },
+  "cook_stages": [
+    {
+      "stage": "Marinate chicken",
+      "heat": "—",
+      "time": "15 min–2 hr",
+      "done_when": "At least 15 min; longer for more flavor"
+    },
+    {
+      "stage": "Boil water",
+      "heat": "Saucepan",
+      "time": "Until boiling",
+      "done_when": "At a boil"
+    },
+    {
+      "stage": "Simmer quinoa",
+      "heat": "Saucepan, low, covered",
+      "time": "12–15 min",
+      "done_when": "Liquid absorbed"
+    },
+    {
+      "stage": "Rest quinoa",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Fluff with a fork"
+    },
+    {
+      "stage": "Cook chicken",
+      "heat": "Skillet or grill pan, medium",
+      "time": "6–7 min per side",
+      "done_when": "165°F (74°C) internal; golden and fully cooked"
+    },
+    {
+      "stage": "Rest chicken",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Then slice"
+    }
+  ],
+  "tips": [
+    "Keeps up to 4 days in covered containers in the fridge; keep the dressing separate until serving so the cucumber stays crisp."
+  ],
+  "variations": [
+    "Use rice or cauliflower rice in place of the quinoa.",
+    "Add kalamata olives or a spoonful of hummus to each bowl."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/mediterranean-chicken-bowls/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "40 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

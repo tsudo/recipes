@@ -1,0 +1,239 @@
+{
+  "name": "Garlicky Ham, Mushroom and Spinach Frittata",
+  "slug": "ham-mushroom-spinach-frittata",
+  "description": "An oven-finished egg frittata filled with butter-softened garlic and shallot, browned mushrooms, wilted spinach and diced ham, with optional cheddar on top.",
+  "serves": 6,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 50,
+    "total_time_min": 65,
+    "active_time_min": 35,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "oven-standard",
+    "stovetop",
+    "microwave"
+  ],
+  "cuisine": "breakfast",
+  "meal_type": [
+    "breakfast",
+    "lunch"
+  ],
+  "proteins": [
+    "eggs",
+    "ham"
+  ],
+  "main_veg": [
+    "mushrooms",
+    "spinach"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "butter",
+      "qty": "2 tbsp",
+      "display": "2 tbsp butter",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "8",
+      "prep": "smashed and peeled",
+      "display": "8 garlic cloves, smashed and peeled",
+      "qty_num": 8.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "shallot",
+      "qty": "1",
+      "prep": "thinly sliced",
+      "display": "1 shallot, thinly sliced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "sliced mushrooms",
+      "qty": "1 package (8 oz)",
+      "display": "1 package (8 oz) sliced mushrooms",
+      "qty_num": 1.0,
+      "qty_unit": "package",
+      "scalable": false
+    },
+    {
+      "item": "fresh spinach",
+      "qty": "4 cups (about 4 oz, from a 10 oz bag)",
+      "display": "4 cups (about 4 oz, from a 10 oz bag) fresh spinach",
+      "qty_num": 4.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "diced cooked ham",
+      "qty": "¾ cup",
+      "display": "¾ cup diced cooked ham",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "large eggs",
+      "qty": "9",
+      "display": "9 large eggs",
+      "qty_num": 9.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "display": "½ tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "display": "¼ tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "shredded cheddar cheese",
+      "qty": "1 cup",
+      "optional": true,
+      "display": "1 cup shredded cheddar cheese (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C) with a rack in the middle. Smash each garlic clove under the flat of a chef's knife until it splits, then peel it. Thinly slice the shallot. Beat the eggs with the salt and pepper until evenly yellow."
+    },
+    {
+      "step": 2,
+      "text": "Melt the butter in a 10- or 12-inch cast-iron skillet over medium heat. Cook the garlic and shallot, stirring, until the shallot is soft, about 5 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Add the mushrooms and cook, stirring only occasionally so they brown, until their liquid is gone and the edges are golden, 8 to 10 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Add the spinach by handfuls, cover the skillet with a lid and cook, stirring once or twice, until wilted, about 5 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Uncover, add the ham and cook until it browns at the edges, about 5 minutes. Spread the filling out evenly."
+    },
+    {
+      "step": 6,
+      "text": "Pour the eggs evenly over the filling without stirring, and move the skillet to the oven using oven mitts."
+    },
+    {
+      "step": 7,
+      "text": "Bake uncovered until the top is lightly puffed and the center is set, about 25 minutes; a knife in the middle should come out free of runny egg and the center should read 160°F (71°C). The handle stays oven-hot, so cover it with a towel or mitt."
+    },
+    {
+      "step": 8,
+      "text": "Sprinkle on the cheddar, if using, and let stand 5 minutes to melt it. Cut into 6 wedges."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Bake 25 min · Stand 5 min",
+    "done_when": "Center set and lightly puffed, 160°F (71°C); a knife in the middle comes out clean",
+    "gear": "10- or 12-inch cast-iron skillet with a lid"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soften garlic + shallot",
+      "heat": "Skillet, medium",
+      "time": "~5 min",
+      "done_when": "Shallot soft"
+    },
+    {
+      "stage": "Brown mushrooms",
+      "heat": "Skillet, medium",
+      "time": "8–10 min",
+      "done_when": "Liquid gone; edges golden"
+    },
+    {
+      "stage": "Wilt spinach",
+      "heat": "Skillet, medium, covered",
+      "time": "~5 min",
+      "done_when": "Wilted"
+    },
+    {
+      "stage": "Brown ham",
+      "heat": "Skillet, medium",
+      "time": "5 min",
+      "done_when": "Edges browning"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 350°F (175°C)",
+      "time": "25 min",
+      "done_when": "Center set, 160°F (71°C); knife comes out clean"
+    },
+    {
+      "stage": "Stand",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Cheese melted"
+    }
+  ],
+  "tips": [
+    "Cool, cut into wedges and refrigerate covered up to 4 days. Reheat a wedge at 50% power for 60 to 90 seconds; full power makes the eggs rubbery. It is also good cold or at room temperature.",
+    "Eight cloves of garlic cook down soft and mild in the butter.",
+    "Season the eggs before they go in so every bite is seasoned.",
+    "Bake it uncovered; a lid holds in steam and the top won't puff."
+  ],
+  "variations": [
+    "Leaner: replace 3 of the eggs with ¾ cup liquid egg whites, and use reduced-fat cheddar or skip the cheese.",
+    "Use crumbled bacon or cooked breakfast sausage in place of the ham.",
+    "Add a diced red bell pepper with the mushrooms."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/230676/garlicky-ham-mushroom-and-spinach-frittata/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/ham-mushroom-spinach-frittata/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "1 hr 5 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "eggs"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes.",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

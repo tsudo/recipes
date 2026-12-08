@@ -1,0 +1,212 @@
+{
+  "name": "Garlic Butter Steak Bites",
+  "slug": "garlic-butter-steak-bites",
+  "description": "Cubes of sirloin, ribeye or strip steak seared hard in a hot skillet, then tossed in butter with garlic, Worcestershire and parsley.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 10,
+    "total_time_min": 20
+  },
+  "equipment": [
+    "stovetop",
+    "cast-iron-skillet"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "steak"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "steak (sirloin, ribeye, or strip)",
+      "qty": "1 1/2 lbs",
+      "group": "Steak",
+      "prep": "cut into 1-inch cubes",
+      "display": "1 1/2 lbs steak (sirloin, ribeye, or strip), cut into 1-inch cubes",
+      "qty_num": 1.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "group": "Steak",
+      "display": "1 tsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "group": "Steak",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "smoked paprika",
+      "qty": "1/2 tsp",
+      "group": "Steak",
+      "display": "1/2 tsp smoked paprika",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tbsp",
+      "group": "Steak",
+      "prep": "for searing",
+      "display": "1 tbsp olive oil, for searing",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "3 tbsp",
+      "group": "Garlic butter",
+      "display": "3 tbsp butter",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "group": "Garlic butter",
+      "prep": "minced",
+      "display": "4 garlic cloves, minced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "Worcestershire sauce",
+      "qty": "1 tsp",
+      "group": "Garlic butter",
+      "display": "1 tsp Worcestershire sauce",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "1 tbsp",
+      "group": "To serve",
+      "prep": "chopped",
+      "display": "1 tbsp fresh parsley, chopped",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "red pepper flakes",
+      "qty": "1/2 tsp",
+      "group": "Garlic butter",
+      "optional": true,
+      "display": "1/2 tsp red pepper flakes (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Dry the steak cubes with paper towels and season them with the salt, pepper and smoked paprika."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oil in a large skillet over medium-high until it shimmers. Add the steak in one layer with space between the pieces, working in batches if the pan is crowded."
+    },
+    {
+      "step": 3,
+      "text": "Sear without moving for 2 to 3 minutes, turn and sear 2 to 3 minutes more, for medium doneness: browned outside, with the center of a large cube at 145°F (63°C). Move the steak to a plate to rest while you make the sauce."
+    },
+    {
+      "step": 4,
+      "text": "Lower the heat to medium-low, melt the butter and cook the garlic until fragrant, about 30 seconds."
+    },
+    {
+      "step": 5,
+      "text": "Stir in the Worcestershire sauce and the red pepper flakes, if using."
+    },
+    {
+      "step": 6,
+      "text": "Return the steak and toss it in the garlic butter for 1 minute, then take the pan off the heat."
+    },
+    {
+      "step": 7,
+      "text": "Scatter the parsley over and serve right away."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium-high · Sear 2–3 min per side · Garlic butter, medium-low, 1 min toss",
+    "done_when": "Medium doneness after 2–3 min per side; 145°F (63°C) in the center of a large cube",
+    "gear": "large skillet (cast iron)"
+  },
+  "cook_stages": [
+    {
+      "stage": "Sear side 1",
+      "heat": "Skillet, medium-high",
+      "time": "2–3 min, no stirring",
+      "done_when": "Browned underneath; flip"
+    },
+    {
+      "stage": "Sear side 2",
+      "heat": "Skillet, medium-high",
+      "time": "2–3 min",
+      "done_when": "145°F (63°C) in the center; remove from skillet"
+    },
+    {
+      "stage": "Garlic butter",
+      "heat": "Skillet, medium-low",
+      "time": "30 sec",
+      "done_when": "Garlic fragrant"
+    },
+    {
+      "stage": "Toss steak in sauce",
+      "heat": "Skillet, medium-low",
+      "time": "1 min",
+      "done_when": "Bites coated in garlic butter sauce; remove from heat"
+    }
+  ],
+  "tips": [
+    "For more flavor, marinate the cubes in Worcestershire sauce and olive oil for 30 minutes before searing.",
+    "Crowded cubes steam instead of browning; sear in batches if they don't fit in one loose layer."
+  ],
+  "variations": [
+    "Serve with chimichurri or horseradish cream for dipping."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/garlic-butter-steak-bites/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "20 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "fish"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

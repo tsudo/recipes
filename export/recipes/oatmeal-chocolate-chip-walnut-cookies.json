@@ -1,0 +1,216 @@
+{
+  "name": "Oatmeal Chocolate Chip Walnut Cookies",
+  "slug": "oatmeal-chocolate-chip-walnut-cookies",
+  "description": "Large chocolate chip cookies with walnuts, rolled oats, a pinch of cinnamon and a little lemon juice, baked low so the centers stay soft.",
+  "yield": "~26 cookies",
+  "cook_temp_f": 300,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 23,
+    "total_time_min": 103,
+    "active_time_min": 20,
+    "rest_time_min": 60
+  },
+  "equipment": [
+    "stand-mixer",
+    "sheet-pan",
+    "oven-standard"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dessert",
+    "snack"
+  ],
+  "tags": [
+    "freezer-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "butter",
+      "qty": "½ pound (2 sticks)",
+      "prep": "softened",
+      "display": "½ pound (2 sticks) butter, softened",
+      "qty_num": 0.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "granulated sugar",
+      "qty": "¾ cup + 1 tablespoon",
+      "display": "¾ cup + 1 tablespoon granulated sugar",
+      "scalable": false
+    },
+    {
+      "item": "light brown sugar",
+      "qty": "¾ cup",
+      "prep": "packed",
+      "display": "¾ cup light brown sugar, packed",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "eggs",
+      "qty": "2 large",
+      "display": "2 large eggs",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "vanilla extract",
+      "qty": "1¼ teaspoons",
+      "display": "1¼ teaspoons vanilla extract",
+      "qty_num": 1.25,
+      "qty_unit": "teaspoons",
+      "scalable": true
+    },
+    {
+      "item": "lemon juice",
+      "qty": "¼ teaspoon",
+      "prep": "freshly squeezed",
+      "display": "¼ teaspoon lemon juice, freshly squeezed",
+      "qty_num": 0.25,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "flour",
+      "qty": "2¼ cups",
+      "display": "2¼ cups flour",
+      "qty_num": 2.25,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "rolled oats",
+      "qty": "½ cup",
+      "display": "½ cup rolled oats",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "baking soda",
+      "qty": "1 teaspoon",
+      "display": "1 teaspoon baking soda",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 teaspoon",
+      "display": "1 teaspoon salt",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "cinnamon",
+      "qty": "pinch",
+      "display": "pinch cinnamon",
+      "scalable": false
+    },
+    {
+      "item": "Nestle Tollhouse semi-sweet chocolate chips",
+      "qty": "2⅔ cups",
+      "prep": "semisweet",
+      "display": "2⅔ cups Nestle Tollhouse semi-sweet chocolate chips, semisweet",
+      "qty_num": 2.6667,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "walnuts",
+      "qty": "1¾ cups",
+      "prep": "chopped",
+      "display": "1¾ cups walnuts, chopped",
+      "qty_num": 1.75,
+      "qty_unit": "cups",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Beat the butter, granulated sugar and brown sugar in a stand mixer on medium speed until creamy, about 2 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Add the eggs, vanilla and lemon juice. Mix on low for 30 seconds, then on medium for about 2 minutes, until light and fluffy, scraping down the bowl once."
+    },
+    {
+      "step": 3,
+      "text": "With the mixer on low, add the flour, oats, baking soda, salt and cinnamon and mix just until no dry flour shows, about 45 seconds. Overmixing makes tough cookies."
+    },
+    {
+      "step": 4,
+      "text": "Lift the bowl off the mixer and stir in the chocolate chips and walnuts by hand."
+    },
+    {
+      "step": 5,
+      "text": "Scoop the dough into 3-tablespoon mounds and set them 2 inches apart on a baking sheet lined with parchment."
+    },
+    {
+      "step": 6,
+      "text": "Heat the oven to 300°F (150°C) and bake until the edges are golden brown but the centers still look soft, 20 to 23 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Leave the cookies on the baking sheet to cool and set, about 1 hour."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 300°F (150°C) · Bake 20–23 min · Cool on sheet ~1 hr",
+    "done_when": "Edges golden brown, center still soft",
+    "gear": "stand mixer + parchment-lined baking sheet + cookie scoop"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bake",
+      "heat": "Oven 300°F (150°C)",
+      "time": "20–23 min",
+      "done_when": "Edges golden brown, center still soft"
+    },
+    {
+      "stage": "Cool on sheet",
+      "heat": "—",
+      "time": "~1 hr",
+      "done_when": "Set enough to move off the sheet"
+    }
+  ],
+  "tips": [
+    "Freeze the scooped dough on a tray, then bag it. Bake straight from frozen at 300°F (150°C) on a parchment-lined sheet, 2 inches apart, until the edges are golden and the centers soft."
+  ],
+  "variations": [
+    "Leave out the walnuts for a nut-free batch."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/oatmeal-chocolate-chip-walnut-cookies/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "1 hr 43 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "tree nuts",
+    "wheat"
+  ],
+  "safety": [
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

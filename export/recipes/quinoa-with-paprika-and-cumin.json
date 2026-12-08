@@ -1,0 +1,138 @@
+{
+  "name": "Quinoa with Paprika and Cumin",
+  "slug": "quinoa-with-paprika-and-cumin",
+  "description": "Quinoa simmered with paprika, cumin and a little salt; a simple grain side.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 15,
+    "total_time_min": 20
+  },
+  "equipment": [
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "other",
+  "meal_type": [
+    "side"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "quinoa",
+      "qty": "1 cup",
+      "display": "1 cup quinoa",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "¼ tsp",
+      "display": "¼ tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "½ tsp",
+      "prep": "or smoked paprika",
+      "display": "½ tsp paprika, or smoked paprika",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "½ tsp",
+      "prep": "ground",
+      "display": "½ tsp cumin, ground",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "2 cups",
+      "display": "2 cups water",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Rinse the quinoa in a fine-mesh strainer under cold water."
+    },
+    {
+      "step": 2,
+      "text": "Combine the quinoa, salt, paprika, cumin and 2 cups water in a saucepan and cover."
+    },
+    {
+      "step": 3,
+      "text": "Bring to a boil over high heat."
+    },
+    {
+      "step": 4,
+      "text": "Lower the heat to a gentle simmer and cook until the water is absorbed, 10 to 15 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Fluff with a fork and serve, or refrigerate to reheat later."
+    }
+  ],
+  "cook_card": {
+    "headline": "Saucepan, covered · Boil, then simmer 10–15 min",
+    "done_when": "All the water is absorbed",
+    "gear": "Saucepan with lid + fine-mesh colander"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bring to a boil",
+      "heat": "Saucepan, covered, high",
+      "time": "Until boiling",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Saucepan, covered, low",
+      "time": "10–15 min",
+      "done_when": "All water absorbed"
+    }
+  ],
+  "tips": [
+    "One serving is ½ cup.",
+    "Rinsing removes quinoa's natural bitter coating. If the strainer holes are too large, rinse it in the saucepan instead: swirl with water and carefully pour the water off, twice.",
+    "Keeps 4 to 5 days in the fridge. Reheat covered in the microwave with a splash of water, about 1 minute."
+  ],
+  "variations": [
+    "Use smoked paprika for a smokier flavor.",
+    "Cook it in chicken broth in place of water for a more savory side.",
+    "Stir in a squeeze of lime and chopped cilantro to serve with Mexican dishes."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/quinoa-with-paprika-and-cumin/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "20 min",
+  "time_bucket": "30 min or less",
+  "contains": [],
+  "safety": []
+}

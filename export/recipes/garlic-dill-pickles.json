@@ -1,0 +1,168 @@
+{
+  "name": "Garlic Dill Pickles",
+  "slug": "garlic-dill-pickles",
+  "description": "Whole cucumbers packed in quart jars with garlic, dill seed and a hot pepper, covered in a hot vinegar brine, water-bath canned and cured for two months.",
+  "yield": "per quart jar (scale brine to number of jars)",
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 35,
+    "total_time_min": 86455,
+    "active_time_min": 55,
+    "rest_time_min": 86400
+  },
+  "equipment": [
+    "stockpot",
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "condiment"
+  ],
+  "main_veg": [
+    "cucumbers"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "summer"
+  },
+  "ingredients": [
+    {
+      "item": "cucumbers",
+      "qty": "not stated (enough to pack each quart jar)",
+      "prep": "dry and at room temperature; enough to pack each quart jar",
+      "display": "not stated (enough to pack each quart jar) cucumbers, dry and at room temperature; enough to pack each quart jar",
+      "scalable": false
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "prep": "per quart jar",
+      "display": "1 tsp salt, per quart jar",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dill seed",
+      "qty": "1 tsp",
+      "prep": "per quart jar",
+      "display": "1 tsp dill seed, per quart jar",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "hot pepper",
+      "qty": "1",
+      "prep": "any small hot pepper; per quart jar",
+      "display": "1 hot pepper, any small hot pepper; per quart jar",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "3",
+      "prep": "per quart jar",
+      "display": "3 garlic cloves, per quart jar",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "brine: water and vinegar",
+      "qty": "roughly 1/2 water, 1/2 vinegar — just a bit more vinegar than water",
+      "prep": "slightly more vinegar than water; use vinegar labeled 5% acidity",
+      "display": "roughly 1/2 water, 1/2 vinegar — just a bit more vinegar than water brine: water and vinegar, slightly more vinegar than water; use vinegar labeled 5% acidity",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Use cucumbers that are dry and at room temperature."
+    },
+    {
+      "step": 2,
+      "text": "For the brine, combine slightly more vinegar than water in a stockpot and heat until just short of boiling, about 10 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Fill each quart jar in order: garlic, salt, dill seed and hot pepper, then pack in the cucumbers."
+    },
+    {
+      "step": 4,
+      "text": "Pour the hot brine over the cucumbers, leaving ½ inch of headspace."
+    },
+    {
+      "step": 5,
+      "text": "Wipe the rims and put on the lids and bands. Keep the jars level and out of drafts from here on."
+    },
+    {
+      "step": 6,
+      "text": "Set the jars on the rack of a boiling-water canner with water covering the lids by 1 to 2 inches. Once the water is back at a full rolling boil, process quarts 15 minutes or pints 10 minutes, then lift the jars straight up onto a towel."
+    },
+    {
+      "step": 7,
+      "text": "Let the jars cool undisturbed until the lids seal, about 24 hours; a sealed lid is curved down and does not flex when pressed."
+    },
+    {
+      "step": 8,
+      "text": "Store the jars 2 months before opening so the pickles cure."
+    }
+  ],
+  "cook_card": {
+    "headline": "Brine almost to a boil · Water-bath quarts 15 min · Cure 2 months",
+    "done_when": "Lids sealed; wait 2 months before eating",
+    "gear": "stockpot for brine + boiling-water canner + quart canning jars",
+    "total_text": "~55 min active + 2 months cure"
+  },
+  "cook_stages": [
+    {
+      "stage": "Heat brine",
+      "heat": "Stockpot, almost to a boil",
+      "time": "~10 min",
+      "done_when": "Just short of boiling"
+    },
+    {
+      "stage": "Water-bath process",
+      "heat": "Canner, full rolling boil",
+      "time": "15 min quarts / 10 min pints",
+      "done_when": "Timer done; lift jars out"
+    },
+    {
+      "stage": "Set and seal",
+      "heat": "—",
+      "time": "~24 hr",
+      "done_when": "Lids sealed; jars not tilted, no fans"
+    },
+    {
+      "stage": "Cure",
+      "heat": "—",
+      "time": "2 months",
+      "done_when": "2 months from jarring"
+    }
+  ],
+  "tips": [
+    "Use vinegar labeled 5% acidity and keep vinegar at least half of the brine; the acid is what makes the jars safe to store.",
+    "Processing times are for elevations up to 1,000 feet; above that, add time according to the USDA altitude chart.",
+    "Refrigerate any jar that did not seal and eat it within a few weeks."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/garlic-dill-pickles/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "1440 hr 55 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": []
+}

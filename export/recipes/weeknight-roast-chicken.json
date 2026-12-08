@@ -1,0 +1,148 @@
+{
+  "name": "Weeknight Roast Chicken",
+  "slug": "weeknight-roast-chicken",
+  "description": "A whole chicken roasted in a preheated skillet at high heat, then finished in the turned-off oven so the meat stays juicy.",
+  "serves": 4,
+  "cook_temp_f": 450,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 60,
+    "total_time_min": 95,
+    "active_time_min": 15,
+    "rest_time_min": 20
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "oven-standard",
+    "meat-thermometer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "whole-chicken"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "whole chicken",
+      "qty": "1",
+      "prep": "about 4 lb, giblets removed",
+      "display": "1 whole chicken, about 4 lb, giblets removed",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "display": "1 tbsp vegetable oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "display": "1 tsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set a 12-inch oven-safe skillet on the middle rack and heat the oven to 450°F (230°C) with the skillet inside, so the pan is very hot when the chicken goes in."
+    },
+    {
+      "step": 2,
+      "text": "While the oven heats, pat the chicken dry all over with paper towels. Rub it with the oil, then sprinkle with the salt and pepper. Tie the ends of the drumsticks together with kitchen twine and fold the wingtips behind the back so they do not scorch."
+    },
+    {
+      "step": 3,
+      "text": "With oven mitts, pull out the rack and set the chicken breast side up in the hot skillet. Roast until an instant-read thermometer reads 120°F (49°C) in the thickest part of the breast and 135°F (57°C) in the thigh, about 30 minutes. The hot pan starts the thighs cooking from below, so they finish with the breast."
+    },
+    {
+      "step": 4,
+      "text": "Turn the oven off and leave the door closed. Let the chicken finish in the falling heat until the breast reads 165°F (74°C) and the thigh 175°F (79°C), about 30 minutes. The gentle heat keeps the breast from drying out."
+    },
+    {
+      "step": 5,
+      "text": "Lift the chicken onto a cutting board and let it rest, untouched, for 20 minutes so the juices settle back into the meat. Carve and serve."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 450°F (230°C) · Roast 30 min, then oven off 30 min · Rest 20 min",
+    "done_when": "Breast 165°F (74°C); thigh 175°F (79°C)",
+    "gear": "12-inch oven-safe skillet + instant-read thermometer + kitchen twine"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat skillet",
+      "heat": "Oven 450°F (230°C)",
+      "time": "~15 min",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Roast",
+      "heat": "Oven 450°F (230°C)",
+      "time": "~30 min",
+      "done_when": "Breast 120°F (49°C); thigh 135°F (57°C)"
+    },
+    {
+      "stage": "Finish",
+      "heat": "Oven off, door closed",
+      "time": "~30 min",
+      "done_when": "Breast 165°F (74°C); thigh 175°F (79°C)"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "20 min",
+      "done_when": "Juices settled"
+    }
+  ],
+  "tips": [
+    "The skillet handle stays dangerously hot long after it leaves the oven. Leave a mitt or towel over it as a reminder.",
+    "Save 1 tbsp of the pan drippings if you want a quick pan sauce: simmer them with a minced shallot, 3/4 cup chicken broth and a squeeze of lemon, then whisk in 1 tbsp butter. (Added.)",
+    "Leftover meat keeps 4 days in the fridge; pull it off the bones while it is still warm, when it comes away easily."
+  ],
+  "variations": [
+    "Lemon and herb: put a halved lemon and a few thyme or rosemary sprigs in the cavity before tying. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/weeknight-roast-chicken/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "1 hr 35 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

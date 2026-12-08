@@ -1,0 +1,321 @@
+{
+  "name": "Macaroni and Cheese Carbonara",
+  "slug": "macaroni-and-cheese-carbonara",
+  "description": "Baked macaroni in a Fontina and Parmesan sauce thickened with egg yolks, with peas stirred through and a crisp bacon and breadcrumb topping.",
+  "serves": 10,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "total_time_min": 80,
+    "active_time_min": 45,
+    "rest_time_min": 15
+  },
+  "equipment": [
+    "stockpot",
+    "dutch-oven",
+    "baking-dish",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "bacon"
+  ],
+  "main_veg": [
+    "peas"
+  ],
+  "tags": [
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "large elbow macaroni",
+      "qty": "11 oz",
+      "group": "Pasta",
+      "prep": "about 3 1/4 cups",
+      "display": "11 oz large elbow macaroni, about 3 1/4 cups",
+      "qty_num": 11.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tbsp plus 1 1/2 tsp",
+      "group": "Pasta",
+      "prep": "1 tbsp for the pasta water, 1 1/2 tsp for the sauce",
+      "display": "1 tbsp plus 1 1/2 tsp salt, 1 tbsp for the pasta water, 1 1/2 tsp for the sauce",
+      "scalable": false
+    },
+    {
+      "item": "butter",
+      "qty": "1 tbsp",
+      "group": "Pasta",
+      "prep": "for the baking dish",
+      "display": "1 tbsp butter, for the baking dish",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "bacon",
+      "qty": "1 package (12 oz)",
+      "group": "Topping",
+      "prep": "about 12 slices",
+      "display": "1 package (12 oz) bacon, about 12 slices",
+      "qty_num": 1.0,
+      "qty_unit": "package",
+      "scalable": false
+    },
+    {
+      "item": "French bread",
+      "qty": "4 oz",
+      "group": "Topping",
+      "prep": "torn into about 3 cups coarse crumbs",
+      "display": "4 oz French bread, torn into about 3 cups coarse crumbs",
+      "qty_num": 4.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "group": "Sauce",
+      "prep": "minced",
+      "display": "2 garlic cloves, minced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "3 tbsp",
+      "group": "Sauce",
+      "display": "3 tbsp all-purpose flour",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "whole milk",
+      "qty": "6 cups",
+      "group": "Sauce",
+      "display": "6 cups whole milk",
+      "qty_num": 6.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "large eggs",
+      "qty": "6",
+      "group": "Sauce",
+      "prep": "yolks only",
+      "display": "6 large eggs, yolks only",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "3/4 tsp",
+      "group": "Sauce",
+      "display": "3/4 tsp black pepper",
+      "qty_num": 0.75,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "Parmesan cheese",
+      "qty": "1 cup",
+      "group": "Cheese and finish",
+      "prep": "finely grated and packed, about 4 oz; 1/4 cup for the topping, 3/4 cup for the sauce",
+      "display": "1 cup Parmesan cheese, finely grated and packed, about 4 oz; 1/4 cup for the topping, 3/4 cup for the sauce",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "Fontina cheese",
+      "qty": "14 oz",
+      "group": "Cheese and finish",
+      "prep": "coarsely grated, about 3 1/2 cups packed; 2 cups for the sauce, 1 1/2 cups stirred in",
+      "display": "14 oz Fontina cheese, coarsely grated, about 3 1/2 cups packed; 2 cups for the sauce, 1 1/2 cups stirred in",
+      "qty_num": 14.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "frozen peas",
+      "qty": "6 oz",
+      "group": "Cheese and finish",
+      "prep": "about 1 1/4 cups",
+      "display": "6 oz frozen peas, about 1 1/4 cups",
+      "qty_num": 6.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "1/2 cup",
+      "group": "Cheese and finish",
+      "prep": "chopped Italian (flat-leaf); 1/4 cup for the topping, 1/4 cup to finish",
+      "display": "1/2 cup fresh parsley, chopped Italian (flat-leaf); 1/4 cup for the topping, 1/4 cup to finish",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C). Rub 1 tbsp butter over the bottom and sides of a 13x9-inch baking dish. Fill a large pot about two-thirds with water, add 1 tbsp salt, cover and bring to a boil over high heat."
+    },
+    {
+      "step": 2,
+      "text": "Cut the bacon crosswise into 1/2-inch pieces. Tear the bread, crust and all, into pea-size pieces until you have about 3 cups, or rub day-old bread over the large holes of a box grater. Coarsely grate the Fontina. Mince the garlic and chop the parsley. Separate the eggs, putting the yolks in a medium bowl."
+    },
+    {
+      "step": 3,
+      "text": "Cook the bacon in the Dutch oven over medium heat, stirring now and then, until browned and crisp, about 10 minutes."
+    },
+    {
+      "step": 4,
+      "text": "When the water boils, add the macaroni and cook it 2 minutes less than the package's al dente time (about 6 minutes for large elbows); it finishes cooking in the sauce and the oven. Drain, rinse with cold water to stop the cooking and drain well."
+    },
+    {
+      "step": 5,
+      "text": "With a slotted spoon, lift the bacon into a large bowl. Pour the fat into a heat-safe measuring cup. Spoon 1/4 cup over the bacon and return 1/4 cup to the Dutch oven; cool and discard the rest. If there is less than 1/2 cup, make up the pot's share with butter. Add the crumbs, 1/4 cup Parmesan and 1/4 cup parsley to the bacon and toss until the crumbs are coated."
+    },
+    {
+      "step": 6,
+      "text": "Set the Dutch oven over medium heat, add the garlic and stir until fragrant but not browned, about 30 seconds. Sprinkle in the flour and whisk for 3 minutes; this roux cooks the raw taste out of the flour and should stay pale."
+    },
+    {
+      "step": 7,
+      "text": "Whisk in the milk about 1 cup at a time, smoothing each addition before the next, and heat until steaming with small bubbles at the edge. Whisk about 1/2 cup of the hot milk into the yolks in a thin stream to warm them, then whisk the yolks into the pot with 1 1/2 tsp salt and the pepper. Keep at a bare simmer, whisking constantly, until the sauce coats the back of a spoon like heavy cream, about 12 minutes. Do not let it boil."
+    },
+    {
+      "step": 8,
+      "text": "Move the pot off the heat. Whisk in 2 cups of the Fontina and the remaining 3/4 cup Parmesan until melted and smooth."
+    },
+    {
+      "step": 9,
+      "text": "Stir in the frozen peas (no need to thaw), the macaroni and the remaining 1 1/2 cups Fontina; a few streaks of cheese are fine. Spread in the baking dish and scatter the bacon crumb mixture evenly over the top."
+    },
+    {
+      "step": 10,
+      "text": "Bake uncovered on the middle rack until the crumbs are golden and the sauce bubbles at the edges, about 15 minutes."
+    },
+    {
+      "step": 11,
+      "text": "If the crumbs are still pale, broil on high for 1 to 2 minutes, watching the whole time; they go from golden to burnt quickly."
+    },
+    {
+      "step": 12,
+      "text": "Let rest 15 minutes so the sauce thickens and the portions hold together. Scatter the remaining 1/4 cup parsley over the top, or pass it at the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Bake 15 min uncovered · Rest 15 min",
+    "done_when": "Crumbs golden; sauce bubbling at the edges",
+    "gear": "Large pot + Dutch oven (5 1/2 qt or larger) + 13x9 baking dish + whisk + box grater"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil pasta water",
+      "heat": "Large pot, high",
+      "time": "~15 min",
+      "done_when": "Rolling boil"
+    },
+    {
+      "stage": "Crisp bacon",
+      "heat": "Dutch oven, medium",
+      "time": "~10 min",
+      "done_when": "Browned and crisp"
+    },
+    {
+      "stage": "Boil macaroni",
+      "heat": "Large pot, high",
+      "time": "~6 min",
+      "done_when": "2 min short of al dente; firm center"
+    },
+    {
+      "stage": "Garlic + roux",
+      "heat": "Dutch oven, medium",
+      "time": "30 sec + 3 min",
+      "done_when": "Garlic fragrant, not brown; roux pale"
+    },
+    {
+      "stage": "Simmer sauce",
+      "heat": "Dutch oven, bare simmer",
+      "time": "~12 min",
+      "done_when": "Coats a spoon like heavy cream"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 350°F (175°C)",
+      "time": "~15 min",
+      "done_when": "Crumbs golden; edges bubbling"
+    },
+    {
+      "stage": "Broil (if pale)",
+      "heat": "Broiler, high",
+      "time": "1–2 min",
+      "done_when": "Crumbs golden; watch the whole time"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "15 min",
+      "done_when": "Sauce set; portions hold together"
+    }
+  ],
+  "tips": [
+    "Make ahead: assemble through step 9, keeping the crumb topping in its own covered bowl, and refrigerate both up to 6 hours. Bake covered at 350°F (175°C) about 30 minutes, until hot through, then uncover, add the topping and finish with step 10.",
+    "Leftovers: reheat covered at 350°F (175°C) about 20 minutes, or microwave a portion 2 minutes with a splash of milk stirred in. The topping softens on reheating.",
+    "Bacon fat: 12 slices usually give more than 1/2 cup. Measuring it keeps the sauce from turning greasy.",
+    "The yolks: the 12-minute simmer takes the sauce well past 160°F (71°C), so the yolks are fully cooked. A boil is what scrambles them.",
+    "Pot size: everything is stirred together in the Dutch oven, about 4 quarts, so it needs to hold at least 5 1/2 quarts. With a smaller one, combine everything in the pasta pot instead.",
+    "For a pea-free portion, scoop about 1 1/2 cups of the sauced macaroni into a small baking dish before the peas go in, top it with some crumbs and bake it alongside."
+  ],
+  "variations": [
+    "Pecorino: replace half the Parmesan (1/2 cup) with grated Pecorino Romano and cut the salt to 1 1/4 tsp.",
+    "Pancetta or guanciale: use 12 oz, diced, in place of the bacon.",
+    "More pepper: use coarse-cracked pepper, up to 1 1/2 tsp.",
+    "Half batch: halve everything (3 yolks) and bake in an 8x8-inch dish for about the same time."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Pittsburgh Post-Gazette, via Food.com",
+    "source_urls": [
+      "https://www.food.com/recipe/macaroni-and-cheese-carbonara-80858",
+      "https://baconshow.blogspot.com/2006/05/382-macaroni-and-cheese-carbonara.html"
+    ],
+    "created": "2026-12-05",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/macaroni-and-cheese-carbonara/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Pittsburgh Post-Gazette, via Food.com",
+  "total_text": "1 hr 20 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "name": "Pizza Tortellini Skillet",
+  "slug": "pizza-tortellini-skillet",
+  "description": "Cheese tortellini cooked right in a creamy marinara with ground beef and mini pepperoni, then topped with mozzarella and cheddar and broiled.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 20,
+    "total_time_min": 30
+  },
+  "equipment": [
+    "stovetop",
+    "cast-iron-skillet",
+    "oven-standard"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-beef",
+    "pepperoni"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "ground beef",
+      "qty": "1 lb",
+      "display": "1 lb ground beef",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "frozen cheese tortellini",
+      "qty": "19 oz",
+      "prep": "do not thaw",
+      "display": "19 oz frozen cheese tortellini, do not thaw",
+      "qty_num": 19.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "marinara sauce",
+      "qty": "24 oz jar",
+      "display": "24 oz jar marinara sauce",
+      "qty_num": 24.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "cream cheese",
+      "qty": "4 oz (½ block)",
+      "prep": "cut into cubes and softened",
+      "display": "4 oz (½ block) cream cheese, cut into cubes and softened",
+      "qty_num": 4.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "minced garlic",
+      "qty": "1 tbsp",
+      "display": "1 tbsp minced garlic",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "mini pepperoni",
+      "qty": "⅓ cup",
+      "prep": "plus extra for the top",
+      "display": "⅓ cup mini pepperoni, plus extra for the top",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "shredded mozzarella",
+      "qty": "1 cup",
+      "display": "1 cup shredded mozzarella",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "shredded cheddar",
+      "qty": "½ cup",
+      "display": "½ cup shredded cheddar",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "display": "½ tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "onion powder",
+      "qty": "1 tsp",
+      "display": "1 tsp onion powder",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "Italian seasoning",
+      "qty": "1 tsp",
+      "display": "1 tsp Italian seasoning",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Brown the ground beef in a big ovenproof skillet, breaking it apart, until no pink remains and it reaches 160°F (71°C), 8 to 10 minutes on medium-high. Season the meat as it browns with the Italian seasoning, onion powder, salt and pepper."
+    },
+    {
+      "step": 2,
+      "text": "Add ⅓ cup mini pepperoni and cook with the beef until it begins to crisp and give up its oil, 2 to 3 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Spoon off the excess fat, then stir in the garlic and cook just until fragrant, about 30 seconds, without letting it brown."
+    },
+    {
+      "step": 4,
+      "text": "Add the marinara and cream cheese and stir, breaking up the cream cheese, until it melts and the sauce is smooth."
+    },
+    {
+      "step": 5,
+      "text": "Stir in the frozen tortellini to coat. Cover, lower the heat to medium-low and cook until the pasta is hot and tender, about 5 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Scatter the mozzarella, cheddar and extra pepperoni over the top. Broil until bubbling, 2 to 3 minutes, or cover and leave on low until the cheese melts. Serve hot."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet medium-low, covered · Tortellini ~5 min · Broil 2–3 min (or melt under lid on low)",
+    "done_when": "Tortellini heated through and tender; cheese melted and bubbly",
+    "gear": "large oven-safe skillet (cast iron) with a lid"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown beef",
+      "heat": "Skillet, medium-high",
+      "time": "8–10 min",
+      "done_when": "Browned, no pink; 160°F (71°C)"
+    },
+    {
+      "stage": "Crisp pepperoni",
+      "heat": "Skillet, medium-high",
+      "time": "2–3 min",
+      "done_when": "Pepperoni starts to crisp and releases its oil"
+    },
+    {
+      "stage": "Garlic",
+      "heat": "Skillet, medium-high",
+      "time": "30 sec",
+      "done_when": "Fragrant, not burnt"
+    },
+    {
+      "stage": "Build sauce",
+      "heat": "Skillet, medium-high",
+      "time": "Until smooth",
+      "done_when": "Cream cheese melted in; sauce smooth"
+    },
+    {
+      "stage": "Cook tortellini",
+      "heat": "Skillet, medium-low, covered",
+      "time": "~5 min",
+      "done_when": "Heated through and tender"
+    },
+    {
+      "stage": "Melt cheese",
+      "heat": "Broiler (or lid on low)",
+      "time": "2–3 min under broiler",
+      "done_when": "Cheese bubbly / melted"
+    }
+  ],
+  "tips": [
+    "Broil only in an oven-safe skillet; otherwise melt the cheese under the lid on low.",
+    "Cube the cream cheese and let it soften while the beef browns so it melts quickly into the sauce.",
+    "Drain the fat well: beef fat plus pepperoni oil makes the sauce greasy and can split it.",
+    "Stay by the oven while it broils; the cheese goes from bubbly to scorched within a minute or two.",
+    "If the sauce thickens too much while the tortellini cook, thin it with a splash of water or milk."
+  ],
+  "variations": [
+    "Use Italian sausage for some or all of the beef.",
+    "Stir in sliced mushrooms, diced bell pepper or black olives with the garlic.",
+    "Add red pepper flakes with the seasoning for heat.",
+    "Quartered full-size pepperoni stands in for mini."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Recipes by Clare on X",
+    "source_urls": [
+      "https://x.com/recipesbyclare/status/2090758929772916894"
+    ],
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/pizza-tortellini-skillet/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Recipes by Clare on X",
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

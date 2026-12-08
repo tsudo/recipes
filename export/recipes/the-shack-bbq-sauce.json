@@ -1,0 +1,149 @@
+{
+  "name": "The Shack BBQ Sauce",
+  "slug": "the-shack-bbq-sauce",
+  "description": "A thin, peppery barbecue sauce of cider vinegar, ketchup and dark chili powder, simmered until it turns from red to deep brown. The quantities are a commercial batch; a home-size version is under Variations.",
+  "yield": "very large batch (commercial quantities — scale down heavily for home use)",
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 45,
+    "total_time_min": 80,
+    "active_time_min": 10
+  },
+  "equipment": [
+    "stockpot",
+    "stovetop"
+  ],
+  "cuisine": "bbq",
+  "meal_type": [
+    "condiment"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "onion",
+      "qty": "1.5 cups",
+      "prep": "chopped",
+      "display": "1.5 cups onion, chopped",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "cider vinegar",
+      "qty": "3 quarts",
+      "display": "3 quarts cider vinegar",
+      "qty_num": 3.0,
+      "qty_unit": "quarts",
+      "scalable": true
+    },
+    {
+      "item": "ketchup",
+      "qty": "140 oz",
+      "display": "140 oz ketchup",
+      "qty_num": 140.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "138 oz",
+      "display": "138 oz water",
+      "qty_num": 138.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 cup, 3 Tbsp",
+      "display": "1 cup, 3 Tbsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "1 cup + 3 Tbsp",
+      "display": "1 cup + 3 Tbsp sugar",
+      "scalable": false
+    },
+    {
+      "item": "black pepper",
+      "qty": "1 cup",
+      "display": "1 cup black pepper",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "dark chili powder",
+      "qty": "1 cup",
+      "prep": "dark variety",
+      "display": "1 cup dark chili powder, dark variety",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Combine everything in a very large pot and bring it to a boil over high heat."
+    },
+    {
+      "step": 2,
+      "text": "Lower the heat and simmer, stirring now and then, 30 to 45 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Keep simmering until the sauce has darkened from red to a deep brown."
+    }
+  ],
+  "cook_card": {
+    "headline": "Stovetop · Boil, then simmer 30–45 min",
+    "done_when": "Sauce turns dark (not red)",
+    "gear": "very large pot"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bring to a boil",
+      "heat": "Stockpot, high",
+      "time": "~25 min (large batch)",
+      "done_when": "Full boil"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Stockpot, reduced to a simmer",
+      "time": "30–45 min",
+      "done_when": "Sauce turns dark (not red)"
+    }
+  ],
+  "tips": [
+    "The Shack was a barbecue stand Casey Slaughter opened in Little Rock in 1934, beside the Arkansas State Capitol. It later moved to Third and Victory and closed in 1988. Its thin, slightly sweet vinegar-and-tomato sauce went on hickory-smoked pork sandwiches with slaw, and many versions of the recipe have circulated since.",
+    "Let the sauce cool before bottling it, and keep it refrigerated."
+  ],
+  "variations": [
+    "Home batch, about 1 quart (roughly one-eighth scale; adjust the salt and heat to taste): 3 tbsp chopped onion, 1½ cups cider vinegar, about 17 oz ketchup, about 2 cups water, and 2 tbsp each of salt, sugar, black pepper and dark chili powder."
+  ],
+  "provenance": {
+    "credit": "none",
+    "source_urls": [
+      "https://www.rexnelsonsouthernfried.com/post/the-shack-s-barbecue"
+    ],
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/the-shack-bbq-sauce/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "1 hr 20 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": []
+}

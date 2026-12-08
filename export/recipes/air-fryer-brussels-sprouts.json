@@ -1,0 +1,165 @@
+{
+  "name": "Air-Fryer Brussels Sprouts (Garlic, Balsamic & Soy)",
+  "slug": "air-fryer-brussels-sprouts",
+  "description": "Air-fried Brussels sprouts with crisp sliced garlic, tossed in a balsamic glaze brightened with lime and soy sauce.",
+  "serves": 4,
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 19,
+    "total_time_min": 25
+  },
+  "equipment": [
+    "air-fryer",
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "brussels-sprouts"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "Brussels sprouts",
+      "qty": "1 lb",
+      "group": "Sprouts",
+      "prep": "trimmed and halved",
+      "display": "1 lb Brussels sprouts, trimmed and halved",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "extra-virgin olive oil",
+      "qty": "3 tbsp",
+      "prep": "1 tbsp for the sprouts, 2 tbsp for the glaze",
+      "display": "3 tbsp extra-virgin olive oil, 1 tbsp for the sprouts, 2 tbsp for the glaze",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "¼ tsp",
+      "group": "Sprouts",
+      "display": "¼ tsp kosher salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "group": "Sprouts",
+      "prep": "thinly sliced",
+      "display": "2 garlic cloves, thinly sliced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "balsamic vinegar",
+      "qty": "¼ cup",
+      "group": "Glaze",
+      "display": "¼ cup balsamic vinegar",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fresh lime juice",
+      "qty": "1 tsp",
+      "group": "Glaze",
+      "prep": "plus more for serving",
+      "display": "1 tsp fresh lime juice, plus more for serving",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "soy sauce",
+      "qty": "½ tsp",
+      "group": "Glaze",
+      "display": "½ tsp soy sauce",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Trim the sprouts and halve them through the stem, quartering any large ones. Heat the air fryer to 400°F (205°C) if yours needs preheating."
+    },
+    {
+      "step": 2,
+      "text": "Put the sprouts in the basket, drizzle with 1 tbsp oil, sprinkle with the salt and air fry 15 minutes, shaking the basket halfway."
+    },
+    {
+      "step": 3,
+      "text": "Scatter the garlic over the sprouts and air fry until the garlic is golden, 2 to 4 minutes more."
+    },
+    {
+      "step": 4,
+      "text": "Meanwhile, simmer the balsamic vinegar in a small saucepan until syrupy, 2 to 3 minutes. Off the heat, whisk in 2 tbsp oil, the lime juice and the soy sauce."
+    },
+    {
+      "step": 5,
+      "text": "Pour the glaze over the sprouts, toss to coat and serve with a squeeze of lime, if you like."
+    }
+  ],
+  "cook_card": {
+    "headline": "Air fryer 400°F (205°C) · 15 min, shake halfway, then 2–4 min with garlic",
+    "done_when": "Garlic golden; sprouts crisp",
+    "gear": "air fryer + small saucepan"
+  },
+  "cook_stages": [
+    {
+      "stage": "Air fry sprouts",
+      "heat": "Air fryer 400°F (205°C)",
+      "time": "15 min, shake halfway",
+      "done_when": "Ready for garlic"
+    },
+    {
+      "stage": "Air fry with garlic",
+      "heat": "Air fryer 400°F (205°C)",
+      "time": "2–4 min",
+      "done_when": "Garlic golden"
+    },
+    {
+      "stage": "Reduce balsamic",
+      "heat": "Saucepan, simmer",
+      "time": "2–3 min",
+      "done_when": "Syrupy"
+    }
+  ],
+  "tips": [
+    "Watch the balsamic closely; once it thickens it scorches fast."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/air-fryer-brussels-sprouts/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "25 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "wheat",
+    "soybeans"
+  ],
+  "safety": []
+}

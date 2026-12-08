@@ -1,0 +1,256 @@
+{
+  "name": "Black Bean and Butternut Squash Enchilada Casserole",
+  "slug": "black-bean-butternut-squash-enchilada-casserole",
+  "description": "Flour tortillas rolled around roasted butternut squash, black beans and cheddar, baked under enchilada sauce and more cheese.",
+  "serves": 4,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 35,
+    "cook_time_min": 90,
+    "total_time_min": 125,
+    "active_time_min": 45,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "sheet-pan",
+    "cast-iron-skillet",
+    "baking-dish",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "black-beans"
+  ],
+  "main_veg": [
+    "butternut-squash",
+    "onion"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "butternut squash",
+      "qty": "1",
+      "group": "Filling",
+      "prep": "about 2 to 2½ lb, halved lengthwise and seeded, skin left on",
+      "display": "1 butternut squash, about 2 to 2½ lb, halved lengthwise and seeded, skin left on",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "3 tbsp",
+      "group": "Filling",
+      "prep": "plus a little to oil the sheet pan",
+      "display": "3 tbsp vegetable oil, plus a little to oil the sheet pan",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1",
+      "group": "Filling",
+      "prep": "small, diced",
+      "display": "1 yellow onion, small, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "3",
+      "group": "Filling",
+      "prep": "minced",
+      "display": "3 garlic cloves, minced",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1 tsp",
+      "group": "Filling",
+      "display": "1 tsp cumin",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground coriander",
+      "qty": "1 tsp",
+      "group": "Filling",
+      "display": "1 tsp ground coriander",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "2 pinches",
+      "group": "Filling",
+      "optional": true,
+      "display": "2 pinches cayenne pepper (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "pinches",
+      "scalable": true
+    },
+    {
+      "item": "black beans",
+      "qty": "2 cans (15.5 oz each)",
+      "group": "Filling",
+      "prep": "rinsed and drained",
+      "display": "2 cans (15.5 oz each) black beans, rinsed and drained",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "shredded cheddar cheese",
+      "qty": "3 cups (12 oz)",
+      "group": "Filling",
+      "prep": "1½ cups for the filling, 1½ cups for the top",
+      "display": "3 cups (12 oz) shredded cheddar cheese, 1½ cups for the filling, 1½ cups for the top",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "mild enchilada sauce",
+      "qty": "2 cans (10 oz each)",
+      "group": "Assembly",
+      "display": "2 cans (10 oz each) mild enchilada sauce",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "flour tortillas",
+      "qty": "8 (8 inch)",
+      "group": "Assembly",
+      "display": "8 (8 inch) flour tortillas",
+      "qty_num": 8.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C). Halve the squash lengthwise with a heavy knife, scrape out the seeds and prick the cut faces all over with a fork. Lightly oil a sheet pan and set the halves on it cut side down."
+    },
+    {
+      "step": 2,
+      "text": "Roast at 350°F (175°C) until a knife meets no resistance in the thickest part of the neck, about 45 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Meanwhile, dice the onion, mince the garlic, and rinse and drain the beans."
+    },
+    {
+      "step": 4,
+      "text": "Also while the squash roasts, warm the 3 tbsp oil in a large skillet over medium heat. Cook the onion and garlic, stirring, until the onion is soft and translucent, about 8 minutes. Add the cumin, coriander and cayenne, if using, stir, and remove from the heat."
+    },
+    {
+      "step": 5,
+      "text": "Take out the squash and leave the oven at 350°F (175°C). Turn the halves over and, steadying each with a towel, spoon the soft flesh into the skillet. Discard the skins."
+    },
+    {
+      "step": 6,
+      "text": "Return the skillet to medium heat. Add the beans and 1½ cups of the cheddar and stir, lightly mashing the squash, until hot and the cheese has melted in, about 5 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Spread a thin layer of enchilada sauce in a 9x13 or 11x7 baking dish and pour the remainder into a pie plate. Coat a tortilla on both sides in the sauce, spoon about ⅔ cup of filling down its center, roll it up and set it seam side down in the baking dish. Fill the rest the same way, pour any remaining sauce over them, scatter the last of the cheddar on top and seal the dish with foil."
+    },
+    {
+      "step": 8,
+      "text": "Bake covered at 350°F (175°C) until the sauce bubbles around the edges and the cheese has melted, about 40 minutes."
+    },
+    {
+      "step": 9,
+      "text": "Uncover and rest 5 minutes before cutting so the enchiladas hold their shape."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Roast squash 45 min · Bake covered 40 min · Rest 5 min",
+    "done_when": "Sauce bubbling at the edges; cheese melted",
+    "gear": "Sheet pan + cast-iron skillet + 9x13 or 11x7 baking dish + foil"
+  },
+  "cook_stages": [
+    {
+      "stage": "Roast squash",
+      "heat": "Oven 350°F (175°C)",
+      "time": "45 min",
+      "done_when": "Knife slides through the neck with no resistance"
+    },
+    {
+      "stage": "Soften onion and garlic",
+      "heat": "Skillet, medium",
+      "time": "~8 min",
+      "done_when": "Onion soft and see-through"
+    },
+    {
+      "stage": "Heat filling",
+      "heat": "Skillet, medium",
+      "time": "~5 min",
+      "done_when": "Hot through; cheese melted in"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 350°F (175°C), covered",
+      "time": "40 min",
+      "done_when": "Sauce bubbling at the edges; cheese melted"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Holds together when cut"
+    }
+  ],
+  "tips": [
+    "Roasting the squash in its skin and scooping out the flesh is easier and safer than peeling a raw squash.",
+    "Roast and scoop the squash up to a day ahead and refrigerate it covered; that brings the day-of time to about 75 minutes.",
+    "If there is filling left over, roll one or two more tortillas.",
+    "Reheat leftovers covered in a 350°F (175°C) oven for about 20 minutes, or by the plate in the microwave."
+  ],
+  "variations": [
+    "More protein: stir 2 cups shredded cooked chicken into the filling with the beans, or brown 1 lb ground turkey in the skillet to 165°F (74°C) before the onion goes in.",
+    "Lower carb: use low-carb tortillas, or skip the tortillas and layer the filling, sauce and cheese as a casserole.",
+    "Use a cubed sweet potato, roasted at 400°F (205°C) for 25 minutes, in place of the squash."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/244861/black-bean-and-butternut-squash-enchilada-casserole/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/black-bean-butternut-squash-enchilada-casserole/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "2 hr 5 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": []
+}

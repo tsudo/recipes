@@ -1,0 +1,222 @@
+{
+  "name": "One-Pan Chicken Thighs with Store-Bought Saffron Rice",
+  "slug": "one-pan-chicken-thighs-with-store-bought-saffron-rice",
+  "description": "Seared bone-in chicken thighs finished on a boxed saffron rice mix in one covered pan, so the rice cooks in the chicken juices.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 35,
+    "total_time_min": 48,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "dutch-oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-thighs"
+  ],
+  "main_veg": [
+    "onion"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "chicken thighs, bone-in, skin-on",
+      "qty": "4",
+      "prep": "bone-in, skin-on",
+      "display": "4 chicken thighs, bone-in, skin-on, bone-in, skin-on",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 teaspoon",
+      "display": "1 teaspoon salt",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "½ teaspoon",
+      "display": "½ teaspoon paprika",
+      "qty_num": 0.5,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tablespoon",
+      "display": "1 tablespoon olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "saffron rice mix",
+      "qty": "1 package (~5–6 oz)",
+      "prep": "about 5 to 6 oz",
+      "display": "1 package (~5–6 oz) saffron rice mix, about 5 to 6 oz",
+      "qty_num": 1.0,
+      "qty_unit": "package",
+      "scalable": false
+    },
+    {
+      "item": "water and butter called for on the rice package",
+      "qty": "usually ~2 ½ cups water and 1 tablespoon butter",
+      "prep": "as the rice package directs",
+      "display": "usually ~2 ½ cups water and 1 tablespoon butter water and butter called for on the rice package, as the rice package directs",
+      "scalable": false
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "optional": true,
+      "prep": "minced",
+      "display": "2 garlic cloves, minced (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "½ small",
+      "optional": true,
+      "prep": "finely chopped",
+      "display": "½ small onion, finely chopped (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "lemon juice",
+      "qty": "½ lemon",
+      "optional": true,
+      "prep": "juice only",
+      "display": "½ lemon lemon juice, juice only (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "lemon",
+      "scalable": true
+    },
+    {
+      "item": "chopped parsley or frozen peas",
+      "qty": "to garnish",
+      "optional": true,
+      "prep": "for garnish",
+      "display": "to garnish chopped parsley or frozen peas, for garnish (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Pat the chicken thighs dry with paper towels and season them all over with the salt, pepper and paprika."
+    },
+    {
+      "step": 2,
+      "text": "Warm the olive oil in a large lidded skillet or Dutch oven over medium heat."
+    },
+    {
+      "step": 3,
+      "text": "Lay the thighs in skin side down and cook until the skin is golden, 4 to 5 minutes. Turn them, cook 3 minutes more and move them to a plate; they finish cooking later."
+    },
+    {
+      "step": 4,
+      "text": "If using the onion and garlic, add a little more oil if the pan looks dry and cook them, stirring, until soft, 2 to 3 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Stir in the rice mix with the water and butter the package calls for, plus the lemon juice if using, and bring to a gentle boil."
+    },
+    {
+      "step": 6,
+      "text": "Set the thighs on the rice skin side up, pressing them in slightly. Cover, turn the heat to low and simmer until the rice is tender and the thickest thigh reads 165°F (74°C) near the bone, 20 to 25 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Take the pan off the heat and leave it covered 5 minutes. Fluff the rice around the chicken and finish with parsley or peas if you like."
+    }
+  ],
+  "cook_card": {
+    "headline": "Stovetop low, covered · Simmer 20–25 min · Rest 5 min",
+    "done_when": "Rice tender; chicken 165°F (74°C) internal",
+    "gear": "large skillet or Dutch oven with a lid"
+  },
+  "cook_stages": [
+    {
+      "stage": "Sear thighs",
+      "heat": "Skillet, medium",
+      "time": "4–5 min skin-side down + 3 min",
+      "done_when": "Skin golden"
+    },
+    {
+      "stage": "Sauté aromatics (optional)",
+      "heat": "Skillet, medium",
+      "time": "2–3 min",
+      "done_when": "Onion and garlic softened"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Skillet, stovetop",
+      "time": "Until boiling",
+      "done_when": "At a gentle boil"
+    },
+    {
+      "stage": "Simmer covered",
+      "heat": "Skillet, low, covered",
+      "time": "20–25 min",
+      "done_when": "Rice tender; chicken 165°F (74°C) internal"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min, covered",
+      "done_when": "Fluff rice; top with parsley or peas"
+    }
+  ],
+  "tips": [
+    "A boxed rice mix carries the seasoning, so the only real prep is the chicken.",
+    "For crisper skin, slide an ovenproof pan under a hot broiler for 2 to 3 minutes before serving."
+  ],
+  "variations": [
+    "Boneless, skinless thighs work in place of bone-in and cook 10 to 15 minutes faster. They are safe at 165°F (74°C) but turn more tender closer to 175°F (80°C)."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/one-pan-chicken-thighs-with-store-bought-saffron-rice/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "48 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

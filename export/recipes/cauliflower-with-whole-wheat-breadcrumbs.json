@@ -1,0 +1,159 @@
+{
+  "name": "Cauliflower with Whole-Wheat Breadcrumbs",
+  "slug": "cauliflower-with-whole-wheat-breadcrumbs",
+  "description": "Steamed cauliflower florets tossed in a skillet with butter, black pepper and toasted whole-wheat breadcrumbs.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 10,
+    "total_time_min": 20
+  },
+  "equipment": [
+    "saucepan",
+    "cast-iron-skillet",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "cauliflower"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "whole-wheat bread",
+      "qty": "1 slice",
+      "prep": "or 2 tbsp store-bought whole-wheat breadcrumbs",
+      "display": "1 slice whole-wheat bread, or 2 tbsp store-bought whole-wheat breadcrumbs",
+      "qty_num": 1.0,
+      "qty_unit": "slice",
+      "scalable": true
+    },
+    {
+      "item": "cauliflower",
+      "qty": "1 medium head",
+      "prep": "rinsed",
+      "display": "1 medium head cauliflower, rinsed",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "¼ tsp",
+      "display": "¼ tsp salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1 tbsp",
+      "prep": "or soft tub margarine",
+      "display": "1 tbsp butter, or soft tub margarine",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "ground black pepper",
+      "qty": "⅛ tsp",
+      "display": "⅛ tsp ground black pepper",
+      "qty_num": 0.125,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Toast the bread on very low heat as long as you can without burning it, about 5 minutes."
+    },
+    {
+      "step": 2,
+      "text": "While the bread toasts, trim the leaves and stalk from the cauliflower and cut it into florets."
+    },
+    {
+      "step": 3,
+      "text": "Pour 1 inch of water into a 4-quart saucepan with a lid, set a steamer basket in it and add the cauliflower. Sprinkle with the salt and cover. Bring to a boil over high heat, then lower to medium and steam until a sharp knife slides in easily, 5 to 8 minutes. Do not overcook."
+    },
+    {
+      "step": 4,
+      "text": "While the cauliflower steams, break the toast into small pieces and crush them into medium crumbs, or measure 2 tbsp store-bought whole-wheat breadcrumbs."
+    },
+    {
+      "step": 5,
+      "text": "Take the pan off the heat. Melt the butter in a skillet over medium heat, add the breadcrumbs and pepper and cook, stirring, about 5 minutes. Add the cauliflower and toss until well coated. Serve right away."
+    }
+  ],
+  "cook_card": {
+    "headline": "Steam 5–8 min · Skillet, medium · Crumbs ~5 min, then toss",
+    "done_when": "A sharp knife slides into the cauliflower easily; florets coated in toasted crumbs",
+    "gear": "Toaster oven, 4-quart pot with lid and steamer basket, skillet, cutting board"
+  },
+  "cook_stages": [
+    {
+      "stage": "Toast bread",
+      "heat": "Toaster oven, very low",
+      "time": "~5 min",
+      "done_when": "Toasted dry, not burned"
+    },
+    {
+      "stage": "Steam cauliflower",
+      "heat": "4-quart pot, covered, high to boil then medium",
+      "time": "5–8 min at medium",
+      "done_when": "Easily pierced with a sharp knife"
+    },
+    {
+      "stage": "Cook crumbs",
+      "heat": "Skillet, medium",
+      "time": "~5 min",
+      "done_when": "Crumbs coated in butter and toasted"
+    },
+    {
+      "stage": "Toss",
+      "heat": "Skillet, medium",
+      "time": "Under 1 min",
+      "done_when": "Cauliflower well coated"
+    }
+  ],
+  "tips": [
+    "To crush toast by hand, seal the pieces in a zip-top bag and roll over it with a rolling pin or press it with the bottom of a heavy mug.",
+    "No toaster oven? Use a regular toaster on its lowest setting, or an air fryer at 300°F (150°C) for 4 to 5 minutes, until the bread is dry. Watch it so it doesn't burn.",
+    "No steamer basket? Simmer the florets in about 1 inch of salted water for 4 to 6 minutes and drain.",
+    "Serve it right away; the crumbs go soft as the dish sits, so it does not keep or make ahead.",
+    "Any sliced bread works for the crumbs if you have no whole-wheat."
+  ],
+  "variations": [
+    "Add a pinch of garlic powder or grated Parmesan to the crumbs in step 5.",
+    "Use 2 tbsp store-bought whole-wheat breadcrumbs in place of the toasted slice."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+    "source_urls": [
+      "https://www.nhlbi.nih.gov/resources/keep-beat-recipes-deliciously-healthy-dinners"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/cauliflower-with-whole-wheat-breadcrumbs/",
+  "license": "Public domain",
+  "credit_line": "Adapted from National Heart, Lung, and Blood Institute, Keep the Beat Recipes: Deliciously Healthy Dinners",
+  "total_text": "20 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": []
+}

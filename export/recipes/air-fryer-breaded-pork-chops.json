@@ -1,0 +1,169 @@
+{
+  "name": "Air Fryer Breaded Pork Chops (Crouton Cajun)",
+  "slug": "air-fryer-breaded-pork-chops",
+  "description": "Pork chops coated in crushed seasoned croutons and Cajun spice and cooked crisp in an air fryer.",
+  "serves": 3,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "total_time_min": 30,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "air-fryer",
+    "food-processor"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "pork-chops"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "pork chops",
+      "qty": "2–4",
+      "prep": "center-cut, ¾ to 1 inch thick",
+      "display": "2–4 pork chops, center-cut, ¾ to 1 inch thick",
+      "scalable": false
+    },
+    {
+      "item": "croutons",
+      "qty": "1½ cups",
+      "prep": "any flavor, crushed fine",
+      "display": "1½ cups croutons, any flavor, crushed fine",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "Cajun seasoning",
+      "qty": "1–1½ tsp",
+      "display": "1–1½ tsp Cajun seasoning",
+      "scalable": false
+    },
+    {
+      "item": "egg",
+      "qty": "1",
+      "display": "1 egg",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "1–2 tbsp",
+      "display": "1–2 tbsp milk",
+      "scalable": false
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "¼ tsp",
+      "optional": true,
+      "display": "¼ tsp garlic powder (optional)",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "spray oil",
+      "qty": "light spray",
+      "optional": true,
+      "prep": "for extra crisping",
+      "display": "light spray spray oil, for extra crisping (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Pat the chops dry with paper towels and season them lightly with a little of the Cajun seasoning and the pepper."
+    },
+    {
+      "step": 2,
+      "text": "Crush the croutons to fine crumbs in a food processor, or in a zip-top bag with a rolling pin, and stir in the rest of the Cajun seasoning and the garlic powder."
+    },
+    {
+      "step": 3,
+      "text": "Whisk the egg and milk together in a shallow bowl."
+    },
+    {
+      "step": 4,
+      "text": "Dip each chop in the egg mixture, then press it firmly into the crumbs to coat both sides well."
+    },
+    {
+      "step": 5,
+      "text": "Heat the air fryer to 375°F (190°C) for 3 to 5 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Arrange the chops in one layer in the basket, mist the tops with oil and air fry, turning them halfway, 10 to 14 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Check that the thickest part reads 145°F (63°C), then rest the chops at least 3 minutes, ideally 5, before serving."
+    }
+  ],
+  "cook_card": {
+    "headline": "Air fryer 375°F (190°C) · 10–14 min, flip halfway · Rest 5 min",
+    "done_when": "145°F (63°C) internal, then rest at least 3 min",
+    "gear": "air fryer + food processor (or zip bag and rolling pin)"
+  },
+  "cook_stages": [
+    {
+      "stage": "Air fry, flip halfway",
+      "heat": "Air fryer 375°F (190°C)",
+      "time": "10–14 min",
+      "done_when": "145°F (63°C) internal"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Rested at least 3 min"
+    }
+  ],
+  "tips": [
+    "Thinner chops need closer to 10 minutes, thicker ones closer to 14.",
+    "Cook in batches rather than crowding the basket.",
+    "Croutons are already seasoned, so go easy on added salt.",
+    "A very thin layer of mayonnaise or Dijon mustard on the chops before coating helps the crumbs stick and browns the crust."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/air-fryer-breaded-pork-chops/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes.",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

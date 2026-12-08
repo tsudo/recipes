@@ -1,0 +1,271 @@
+{
+  "name": "Dutch Oven Chicken Thighs with Golden Rice",
+  "slug": "dutch-oven-chicken-thighs-with-golden-rice",
+  "description": "Paprika-rubbed chicken thighs seared in a Dutch oven, then baked on a bed of saffron-yellow rice cooked in broth with onion, garlic and lemon.",
+  "serves": 4,
+  "cook_temp_f": 375,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "total_time_min": 65,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "dutch-oven",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-thighs"
+  ],
+  "main_veg": [
+    "onion"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "chicken thighs, bone-in, skin-on",
+      "qty": "4-6",
+      "group": "Chicken",
+      "display": "4-6 chicken thighs, bone-in, skin-on",
+      "scalable": false
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "group": "Chicken",
+      "display": "1 tsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "group": "Chicken",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "smoked paprika",
+      "qty": "1/2 tsp",
+      "group": "Chicken",
+      "display": "1/2 tsp smoked paprika",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1/2 tsp",
+      "group": "Chicken",
+      "display": "1/2 tsp garlic powder",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tbsp",
+      "group": "Chicken",
+      "prep": "for searing",
+      "display": "1 tbsp olive oil, for searing",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "saffron rice mix",
+      "qty": "1 package (~5-6 oz)",
+      "group": "Rice",
+      "prep": "a 5 to 6 oz package of yellow saffron rice",
+      "display": "1 package (~5-6 oz) saffron rice mix, a 5 to 6 oz package of yellow saffron rice",
+      "qty_num": 1.0,
+      "qty_unit": "package",
+      "scalable": false
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1/2 small",
+      "group": "Rice",
+      "prep": "finely chopped",
+      "display": "1/2 small yellow onion, finely chopped",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "group": "Rice",
+      "prep": "minced",
+      "display": "2 garlic cloves, minced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "lemon juice",
+      "qty": "1/2 lemon",
+      "group": "Rice",
+      "prep": "from ½ lemon",
+      "display": "1/2 lemon lemon juice, from ½ lemon",
+      "qty_num": 0.5,
+      "qty_unit": "lemon",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "2 1/2 cups",
+      "group": "Rice",
+      "prep": "low-sodium",
+      "display": "2 1/2 cups chicken broth, low-sodium",
+      "qty_num": 2.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1 tbsp",
+      "group": "Rice",
+      "prep": "or as the rice package directs",
+      "display": "1 tbsp butter, or as the rice package directs",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "frozen peas or chopped spinach",
+      "qty": "1/2 cup",
+      "group": "Rice",
+      "optional": true,
+      "display": "1/2 cup frozen peas or chopped spinach (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "parsley",
+      "qty": "chopped, to garnish",
+      "group": "To serve",
+      "prep": "chopped",
+      "display": "chopped, to garnish parsley, chopped",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 375°F (190°C) with a rack in the lower-middle."
+    },
+    {
+      "step": 2,
+      "text": "Dry the thighs with paper towels and season them all over with the salt, pepper, smoked paprika and garlic powder."
+    },
+    {
+      "step": 3,
+      "text": "Warm the oil in a Dutch oven over medium heat. Lay the thighs in skin side down and leave them until the skin is golden, 4 to 5 minutes; turn and cook 3 minutes more. Move them to a plate; they finish cooking in the oven."
+    },
+    {
+      "step": 4,
+      "text": "In the fat left in the pot, cook the onion until soft, 2 to 3 minutes. Add the garlic and stir until fragrant, about 30 seconds."
+    },
+    {
+      "step": 5,
+      "text": "Add the rice mix, broth, lemon juice and butter, stir, and bring to a gentle simmer."
+    },
+    {
+      "step": 6,
+      "text": "Set the thighs on the rice skin side up, cover the pot and move it to the oven."
+    },
+    {
+      "step": 7,
+      "text": "Bake covered 30 minutes. Uncover and bake 10 to 15 minutes more, until the rice is tender and the thickest thigh reads 165°F (74°C) near the bone."
+    },
+    {
+      "step": 8,
+      "text": "Let it stand, covered, 5 minutes. Fluff the rice, stir in the peas or spinach if using, and scatter the parsley over the top."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 375°F (190°C) · Bake 30 min covered + 10–15 min uncovered · Rest 5 min",
+    "done_when": "165°F (74°C) internal; rice tender",
+    "gear": "Dutch oven with lid (stovetop sear, then oven)"
+  },
+  "cook_stages": [
+    {
+      "stage": "Sear thighs",
+      "heat": "Dutch oven, medium",
+      "time": "4–5 min skin-side down + 3 min",
+      "done_when": "Skin golden"
+    },
+    {
+      "stage": "Sauté aromatics",
+      "heat": "Dutch oven, medium",
+      "time": "2–3 min onion + 30 sec garlic",
+      "done_when": "Onion softened; garlic fragrant"
+    },
+    {
+      "stage": "Simmer rice",
+      "heat": "Dutch oven, stovetop",
+      "time": "Until simmering",
+      "done_when": "At a low simmer"
+    },
+    {
+      "stage": "Bake covered",
+      "heat": "Oven 375°F (190°C)",
+      "time": "30 min",
+      "done_when": "Timer up; uncover"
+    },
+    {
+      "stage": "Bake uncovered",
+      "heat": "Oven 375°F (190°C)",
+      "time": "10–15 min",
+      "done_when": "Rice tender; chicken 165°F (74°C)"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min, covered",
+      "done_when": "Fluff rice; add peas or spinach and parsley"
+    }
+  ],
+  "tips": [
+    "Low-sodium broth leaves room to salt the dish to taste; seasoned rice mixes are already salty.",
+    "For crisper skin, slide the uncovered pot under the broiler for 2 to 3 minutes at the end and watch it closely."
+  ],
+  "variations": [
+    "Stir in grated cheese or roasted vegetables just before serving.",
+    "Add ½ cup frozen peas or chopped spinach with the rice.",
+    "Boneless, skinless thighs: bake 10 to 15 minutes less. They are safe at 165°F (74°C) and most tender at about 175°F (80°C)."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/dutch-oven-chicken-thighs-with-golden-rice/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "1 hr 5 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

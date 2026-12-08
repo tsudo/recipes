@@ -1,0 +1,237 @@
+{
+  "name": "Weeknight Chicken Noodle Soup",
+  "slug": "weeknight-chicken-noodle-soup",
+  "description": "Store-bought broth deepened with herbs and browned chicken, simmered with carrots and celery, then finished with egg noodles and shredded chicken.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 25,
+    "total_time_min": 35,
+    "active_time_min": 20
+  },
+  "equipment": [
+    "dutch-oven",
+    "microwave",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "carrots",
+    "celery"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "chicken broth",
+      "qty": "6 cups",
+      "display": "6 cups chicken broth",
+      "qty_num": 6.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "dried thyme",
+      "qty": "1/4 tsp",
+      "prep": "or 1 tsp minced fresh",
+      "display": "1/4 tsp dried thyme, or 1 tsp minced fresh",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "bay leaf",
+      "qty": "2",
+      "display": "2 bay leaf",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chicken breast",
+      "qty": "1 lb",
+      "prep": "boneless, skinless, trimmed",
+      "display": "1 lb chicken breast, boneless, skinless, trimmed",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 1/2 tsp",
+      "prep": "1 tsp for the chicken, 1/2 tsp for the onion",
+      "display": "1 1/2 tsp salt, 1 tsp for the chicken, 1/2 tsp for the onion",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "1 tbsp",
+      "display": "1 tbsp vegetable oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1",
+      "prep": "minced",
+      "display": "1 onion, minced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "2",
+      "prep": "peeled and sliced 1/4 inch thick",
+      "display": "2 carrots, peeled and sliced 1/4 inch thick",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "celery",
+      "qty": "1 rib",
+      "prep": "sliced 1/4 inch thick",
+      "display": "1 rib celery, sliced 1/4 inch thick",
+      "qty_num": 1.0,
+      "qty_unit": "rib",
+      "scalable": true
+    },
+    {
+      "item": "egg noodles",
+      "qty": "3 oz",
+      "prep": "about 2 cups",
+      "display": "3 oz egg noodles, about 2 cups",
+      "qty_num": 3.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "2 tbsp",
+      "optional": true,
+      "prep": "minced",
+      "display": "2 tbsp fresh parsley, minced (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Microwave the broth, thyme and bay leaves in a large microwave-safe bowl or 8-cup measuring cup until just boiling, about 3 minutes. Meanwhile, pat the chicken dry and season with 1 tsp salt and the pepper."
+    },
+    {
+      "step": 2,
+      "text": "Get the oil smoking-hot in a Dutch oven on medium-high. Sear the chicken until pale gold, about 2 1/2 minutes a side, then set it on a plate."
+    },
+    {
+      "step": 3,
+      "text": "Lower the heat to medium. Add the onion and 1/2 tsp salt to the fat in the pot and stir until it takes on light color, about 5 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Turn the heat to low and pour in the hot broth, scraping up the browned bits (fond) from the bottom. Add the carrots, celery, and the chicken with its juices. Cover and simmer gently until the chicken reads 165°F (74°C), about 12 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Move the chicken to a cutting board. Raise the heat to medium-high, add the noodles and simmer until just tender, about 6 minutes. While they cook, shred the chicken into bite-size pieces with two forks."
+    },
+    {
+      "step": 6,
+      "text": "Take the pot off the heat, fish out the bay leaves, and stir the shredded chicken and parsley back in. Taste for salt and pepper."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, low · Simmer chicken 12 min · Noodles 6 min",
+    "done_when": "Chicken 165°F (74°C); noodles just tender",
+    "gear": "Dutch oven + 8-cup microwave-safe measuring cup"
+  },
+  "cook_stages": [
+    {
+      "stage": "Heat broth",
+      "heat": "Microwave, high",
+      "time": "~3 min",
+      "done_when": "Just boiling"
+    },
+    {
+      "stage": "Brown chicken",
+      "heat": "Dutch oven, medium-high",
+      "time": "~5 min",
+      "done_when": "Lightly browned"
+    },
+    {
+      "stage": "Brown onion",
+      "heat": "Dutch oven, medium",
+      "time": "~5 min",
+      "done_when": "Lightly browned"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Dutch oven, low, covered",
+      "time": "~12 min",
+      "done_when": "Chicken 165°F (74°C)"
+    },
+    {
+      "stage": "Noodles",
+      "heat": "Dutch oven, medium-high",
+      "time": "~6 min",
+      "done_when": "Just tender"
+    }
+  ],
+  "tips": [
+    "Noodles keep soaking up broth as the soup sits. For leftovers, cook the noodles separately and add them to each bowl.",
+    "Poaching the breasts whole and shredding them keeps the chicken tender; cubes simmered in broth turn tough."
+  ],
+  "variations": [
+    "Chicken and rice: skip the noodles and stir 2 cups cooked white rice in with the chicken at the end. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/weeknight-chicken-noodle-soup/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "35 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

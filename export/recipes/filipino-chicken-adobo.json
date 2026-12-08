@@ -1,0 +1,189 @@
+{
+  "name": "Filipino Chicken Adobo",
+  "slug": "filipino-chicken-adobo",
+  "description": "Bone-in chicken thighs marinated in soy sauce and simmered with vinegar, garlic, bay leaves, black pepper and coconut milk until the sauce is glossy.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 50,
+    "total_time_min": 100,
+    "active_time_min": 25
+  },
+  "equipment": [
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "asian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-thighs"
+  ],
+  "tags": [
+    "low-carb"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "bone-in chicken thighs",
+      "qty": "8",
+      "prep": "5 to 7 oz each, trimmed",
+      "display": "8 bone-in chicken thighs, 5 to 7 oz each, trimmed",
+      "qty_num": 8.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "soy sauce",
+      "qty": "1/3 cup",
+      "display": "1/3 cup soy sauce",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "coconut milk",
+      "qty": "1 can (13.5 oz)",
+      "prep": "regular or light",
+      "display": "1 can (13.5 oz) coconut milk, regular or light",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "cider vinegar",
+      "qty": "3/4 cup",
+      "display": "3/4 cup cider vinegar",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "8",
+      "prep": "peeled",
+      "display": "8 garlic cloves, peeled",
+      "qty_num": 8.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "bay leaf",
+      "qty": "4",
+      "display": "4 bay leaf",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "2 tsp",
+      "display": "2 tsp black pepper",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "scallion",
+      "qty": "1",
+      "prep": "thinly sliced",
+      "display": "1 scallion, thinly sliced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Toss the thighs with the soy sauce in a large bowl, cover, and refrigerate at least 30 minutes and up to 1 hour."
+    },
+    {
+      "step": 2,
+      "text": "Lift the thighs out, letting the soy drip back into the bowl, and keep the soy. Lay the chicken skin side down in a cold 12-inch nonstick skillet, then set it over medium-high heat and cook until the skin is deep brown, about 8 minutes. While it browns, add the coconut milk, vinegar, pepper, bay leaves and garlic to the reserved soy sauce and whisk."
+    },
+    {
+      "step": 3,
+      "text": "Move the chicken to a plate and pour off the fat. Return the thighs skin side down, pour in the coconut mixture and bring to a boil. Lower the heat to medium-low and let it bubble gently, lid off, for 20 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Turn the thighs skin side up and simmer uncovered until they read 175°F (79°C), about 15 minutes. Move them to a platter and tent with foil."
+    },
+    {
+      "step": 5,
+      "text": "Remove the bay leaves and spoon the fat off the surface of the sauce. Boil the sauce over medium-high heat until it thickens enough to coat a spoon, about 6 minutes. Pour it over the chicken and scatter the scallion on top."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium-low · Simmer 20 min + 15 min uncovered · Reduce 6 min",
+    "done_when": "Thighs 175°F (79°C); sauce coats a spoon",
+    "gear": "12-inch nonstick skillet + instant-read thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Marinate",
+      "heat": "— (fridge)",
+      "time": "30–60 min",
+      "done_when": "Chicken coated"
+    },
+    {
+      "stage": "Brown skin",
+      "heat": "Skillet, medium-high",
+      "time": "~8 min",
+      "done_when": "Skin deep brown"
+    },
+    {
+      "stage": "Simmer skin down",
+      "heat": "Skillet, medium-low",
+      "time": "20 min",
+      "done_when": "—"
+    },
+    {
+      "stage": "Simmer skin up",
+      "heat": "Skillet, medium-low",
+      "time": "~15 min",
+      "done_when": "Thighs 175°F (79°C)"
+    },
+    {
+      "stage": "Reduce sauce",
+      "heat": "Skillet, medium-high",
+      "time": "~6 min",
+      "done_when": "Coats a spoon"
+    }
+  ],
+  "tips": [
+    "Serve over rice to catch the sauce.",
+    "The coconut milk softens the sharpness of the vinegar and the saltiness of the soy; light coconut milk gives a thinner sauce.",
+    "Thighs are safe at 165°F (74°C) but turn tender and silky closer to 175°F (79°C)."
+  ],
+  "variations": [
+    "Drumsticks: use 8 drumsticks in place of the thighs; the times are about the same. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/filipino-chicken-adobo/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "1 hr 40 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "wheat",
+    "soybeans"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

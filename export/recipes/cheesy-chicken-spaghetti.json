@@ -1,0 +1,233 @@
+{
+  "name": "Cheesy Chicken Spaghetti",
+  "slug": "cheesy-chicken-spaghetti",
+  "description": "Poached, shredded chicken and spaghetti folded into a creamy sauce of melted processed cheese, condensed soups and tomatoes with green chiles, made in one pot.",
+  "serves": 6,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 40,
+    "total_time_min": 50,
+    "rest_time_min": 0
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "chicken breasts",
+      "qty": "3",
+      "prep": "about 1½ lb, thawed; makes about 3 cups shredded. A rotisserie chicken works too",
+      "display": "3 chicken breasts, about 1½ lb, thawed; makes about 3 cups shredded. A rotisserie chicken works too",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "spaghetti",
+      "qty": "12 oz",
+      "prep": "broken in half",
+      "display": "12 oz spaghetti, broken in half",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "cream of mushroom soup",
+      "qty": "1 can (10.5 oz)",
+      "prep": "condensed, undiluted",
+      "display": "1 can (10.5 oz) cream of mushroom soup, condensed, undiluted",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "cream of chicken soup",
+      "qty": "1 can (10.5 oz)",
+      "prep": "condensed, undiluted",
+      "display": "1 can (10.5 oz) cream of chicken soup, condensed, undiluted",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "Rotel mild",
+      "qty": "1 can (10 oz)",
+      "prep": "diced tomatoes with mild green chiles, undrained",
+      "display": "1 can (10 oz) Rotel mild, diced tomatoes with mild green chiles, undrained",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "Velveeta",
+      "qty": "12 oz",
+      "prep": "processed cheese, cut into 1-inch cubes",
+      "display": "12 oz Velveeta, processed cheese, cut into 1-inch cubes",
+      "qty_num": 12.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "2 tsp",
+      "prep": "for the cooking water",
+      "display": "2 tsp salt, for the cooking water",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1 tsp",
+      "display": "1 tsp garlic powder",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "onion powder",
+      "qty": "1/2 tsp",
+      "display": "1/2 tsp onion powder",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Put 3 quarts of water and the salt in a Dutch oven, add the chicken, cover and bring to a boil over high heat, about 10 minutes."
+    },
+    {
+      "step": 2,
+      "text": "Lower the heat to medium-low so the water barely bubbles, tilt the lid and poach the chicken until the thickest breast reads 165°F (74°C), 15 to 18 minutes. Meanwhile, cube the cheese and open the cans."
+    },
+    {
+      "step": 3,
+      "text": "Transfer the chicken to a cutting board with tongs, leaving the water in the pot. Return the water to a boil over high heat, break the spaghetti in half and stir it in. Cook, stirring now and then, until tender but still firm, 9 to 10 minutes."
+    },
+    {
+      "step": 4,
+      "text": "While the pasta cooks, shred the chicken into bite-size pieces with two forks."
+    },
+    {
+      "step": 5,
+      "text": "Scoop out 1 cup of the cooking water and reserve it, then drain the spaghetti in a colander."
+    },
+    {
+      "step": 6,
+      "text": "Set the empty Dutch oven over medium-low heat and add both soups, the tomatoes with their juice, the garlic powder, onion powder and pepper. Stir until smooth and steaming, about 3 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Add the cheese and stir until it is completely melted, 3 to 5 minutes, scraping the bottom as you go. Keep the heat at medium-low; processed cheese scorches easily."
+    },
+    {
+      "step": 8,
+      "text": "Fold in the chicken and spaghetti, lifting from the bottom of the pot and turning it over the top so the noodles don't break. Loosen the sauce with the reserved water, ¼ cup at a time, until creamy; it thickens as it stands. Taste and add salt only if needed."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven · Simmer chicken 15–18 min · Boil spaghetti 9–10 min · Melt sauce on medium-low 8 min",
+    "done_when": "Chicken at 165°F (74°C) before shredding; sauce smooth, loose and coating the noodles",
+    "gear": "Dutch oven with lid + colander + tongs + meat thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bring to a boil",
+      "heat": "High, covered",
+      "time": "About 10 min",
+      "done_when": "Water at a full boil"
+    },
+    {
+      "stage": "Simmer chicken",
+      "heat": "Medium-low, lid tilted",
+      "time": "15–18 min",
+      "done_when": "165°F (74°C) in the thickest breast"
+    },
+    {
+      "stage": "Boil spaghetti",
+      "heat": "High",
+      "time": "9–10 min",
+      "done_when": "Tender but not soft"
+    },
+    {
+      "stage": "Warm soups and tomatoes",
+      "heat": "Medium-low",
+      "time": "3 min",
+      "done_when": "Smooth and steaming"
+    },
+    {
+      "stage": "Melt the cheese",
+      "heat": "Medium-low",
+      "time": "3–5 min",
+      "done_when": "No lumps of cheese left"
+    }
+  ],
+  "tips": [
+    "Cooking the pasta in the chicken's poaching water adds flavor, and its starch thins the sauce better than plain water or broth.",
+    "The sauce tightens as it cools, so leave it looser in the pot than you want it on the plate.",
+    "Leftovers keep 3 days in the fridge. Reheat covered in the microwave with a splash of milk or water, stirring halfway.",
+    "Shortcut: with 3 cups of cooked chicken, such as a rotisserie chicken, skip steps 1 and 2. Boil the spaghetti in salted water, or replace 1 quart of the water with a 32 oz carton of chicken broth."
+  ],
+  "variations": [
+    "Richer: stir in 4 oz cubed cream cheese with the processed cheese.",
+    "With vegetables: cook 1 chopped onion, 1 chopped green bell pepper and 2 chopped celery ribs in 2 tbsp butter in the empty pot for 8 minutes before adding the soups.",
+    "Baked: spread it in a 9x13 baking dish, top with 1 cup shredded cheddar and bake at 350°F (175°C) until bubbling at the edges, 20 to 25 minutes.",
+    "One soup: use 2 cans of cream of mushroom or 2 cans of cream of chicken.",
+    "More heat: use the original (hotter) tomatoes with green chiles in place of mild, or pass hot sauce at the table."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "Southern Bite, A Sprinkling of Cayenne, Plain Chicken, The Girl Who Ate Everything and Amira's Pantry",
+    "source_urls": [
+      "https://southernbite.com/",
+      "https://asprinklingofcayenne.com/",
+      "https://www.plainchicken.com/",
+      "https://www.the-girl-who-ate-everything.com/one-pot-chicken-spaghetti/",
+      "https://amiraspantry.com/"
+    ],
+    "created": "2026-11-17",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/cheesy-chicken-spaghetti/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by Southern Bite, A Sprinkling of Cayenne, Plain Chicken, The Girl Who Ate Everything and Amira's Pantry",
+  "total_text": "50 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

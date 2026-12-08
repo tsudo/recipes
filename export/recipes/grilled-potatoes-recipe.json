@@ -1,0 +1,172 @@
+{
+  "name": "Grilled Potatoes",
+  "slug": "grilled-potatoes-recipe",
+  "description": "Thin crosswise potato slices tossed with olive oil and granulated garlic, grilled covered over high heat until browned and tender, and finished with Parmesan and chives.",
+  "serves": 5,
+  "cook_temp_f": 500,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 15,
+    "total_time_min": 30
+  },
+  "equipment": [
+    "grill"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "potatoes"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "summer"
+  },
+  "ingredients": [
+    {
+      "item": "potatoes (Yukon Gold, russet or sweet)",
+      "qty": "4 medium",
+      "prep": "cut crosswise into ¼-inch slices",
+      "display": "4 medium potatoes (Yukon Gold, russet or sweet), cut crosswise into ¼-inch slices",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "extra virgin olive oil",
+      "qty": "2 tablespoons",
+      "display": "2 tablespoons extra virgin olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "granulated garlic",
+      "qty": "1 teaspoon",
+      "display": "1 teaspoon granulated garlic",
+      "qty_num": 1.0,
+      "qty_unit": "teaspoon",
+      "scalable": true
+    },
+    {
+      "item": "salt and freshly ground black pepper",
+      "qty": "to taste",
+      "display": "to taste salt and freshly ground black pepper",
+      "scalable": false
+    },
+    {
+      "item": "neutral vegetable oil",
+      "qty": "for grill",
+      "prep": "for oiling the grates",
+      "display": "for grill neutral vegetable oil, for oiling the grates",
+      "scalable": false
+    },
+    {
+      "item": "parmesan cheese",
+      "qty": "to taste",
+      "group": "To serve",
+      "prep": "freshly grated",
+      "display": "to taste parmesan cheese, freshly grated",
+      "scalable": false
+    },
+    {
+      "item": "chives",
+      "qty": "to taste",
+      "group": "To serve",
+      "prep": "chopped",
+      "display": "to taste chives, chopped",
+      "scalable": false
+    },
+    {
+      "item": "Herbed Aioli",
+      "qty": "for serving",
+      "group": "To serve",
+      "optional": true,
+      "prep": "for dipping",
+      "display": "for serving Herbed Aioli, for dipping (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the grill to 500°F (260°C); on a grill without a temperature dial, use medium heat."
+    },
+    {
+      "step": 2,
+      "text": "Put the potato slices in a large bowl, add the olive oil and granulated garlic, toss to coat and season generously with salt and pepper."
+    },
+    {
+      "step": 3,
+      "text": "Scrape the grates clean and oil them. Lay the slices out in one layer, close the lid and cook until the undersides show grill marks and light browning, 6 to 8 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Turn each slice, shuffling the pieces around the grates, close the lid and cook until the second side is caramelized and a knife slides into the center easily, 5 to 6 minutes more. Move any that darken too fast to a cooler spot or lower the heat."
+    },
+    {
+      "step": 5,
+      "text": "Pile the potatoes on a platter, salt them lightly and top with the Parmesan and chives. Serve with aioli for dipping if you like."
+    }
+  ],
+  "cook_card": {
+    "headline": "Grill 500°F (260°C), or medium heat · 6–8 min covered, turn, then 5–6 min more",
+    "done_when": "Caramelized on both sides and tender in the center",
+    "gear": "grill + large bowl"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat grill",
+      "heat": "Grill 500°F (260°C), or medium heat",
+      "time": "10–15 min",
+      "done_when": "Grill at temperature"
+    },
+    {
+      "stage": "Grill side 1",
+      "heat": "Grill 500°F (260°C), covered",
+      "time": "6–8 min",
+      "done_when": "Grill marks and light browning underneath"
+    },
+    {
+      "stage": "Grill side 2",
+      "heat": "Grill 500°F (260°C), covered",
+      "time": "5–6 min",
+      "done_when": "Second side caramelized; knife slides into the center"
+    }
+  ],
+  "tips": [
+    "Crosswise slices are smaller than lengthwise ones and crisp better.",
+    "A clean, oiled grate keeps the slices from sticking.",
+    "Granulated garlic won't scorch over high heat the way fresh garlic does; garlic-infused oil also works.",
+    "Make ahead: cook the slices up to 2 hours early and hold them uncovered on a parchment-lined tray at room temperature. Rewarm in a 400°F (205°C) oven until hot and crisp, then add the Parmesan and chives.",
+    "If the aioli is made with raw egg yolks, use pasteurized eggs for young children, pregnant people, older adults and anyone with a weakened immune system."
+  ],
+  "variations": [
+    "Yukon Gold slices come out buttery and dense, russets fluffier inside, and sweet potatoes work too.",
+    "Other dips: romesco or sriracha mayonnaise."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "From Scratch Fast",
+    "source_urls": [
+      "https://fromscratchfast.com/bbq-grilled-potatoes-recipe/"
+    ],
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/grilled-potatoes-recipe/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from From Scratch Fast",
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "eggs"
+  ],
+  "safety": []
+}

@@ -1,0 +1,306 @@
+{
+  "name": "Beef Chili con Carne",
+  "slug": "beef-chili-con-carne",
+  "description": "A lean ground beef chili with kidney beans, tomatoes and red peppers, simmered in a Dutch oven and served with brown rice, yogurt and cheddar.",
+  "serves": 8,
+  "timing": {
+    "prep_time_min": 12,
+    "cook_time_min": 48,
+    "total_time_min": 60,
+    "active_time_min": 25
+  },
+  "equipment": [
+    "dutch-oven",
+    "stovetop",
+    "microwave"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "ground-beef"
+  ],
+  "main_veg": [
+    "red-bell-pepper",
+    "onion",
+    "tomatoes"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "low-carb",
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "nonstick spray",
+      "qty": "as needed",
+      "display": "as needed nonstick spray",
+      "scalable": false
+    },
+    {
+      "item": "ground beef",
+      "qty": "2 lb",
+      "group": "Chili",
+      "prep": "93/7 or leaner",
+      "display": "2 lb ground beef, 93/7 or leaner",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "white onion",
+      "qty": "2",
+      "group": "Chili",
+      "prep": "finely chopped",
+      "display": "2 white onion, finely chopped",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "group": "Chili",
+      "prep": "minced",
+      "display": "4 garlic cloves, minced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "red bell peppers",
+      "qty": "2",
+      "group": "Chili",
+      "prep": "seeded and cut into ½-inch pieces",
+      "display": "2 red bell peppers, seeded and cut into ½-inch pieces",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chili powder",
+      "qty": "1 tbsp",
+      "group": "Chili",
+      "prep": "American-style blend",
+      "display": "1 tbsp chili powder, American-style blend",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "2 tsp",
+      "group": "Chili",
+      "prep": "ground",
+      "display": "2 tsp cumin, ground",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "diced tomatoes",
+      "qty": "2 cans (14.5 oz each)",
+      "group": "Chili",
+      "prep": "with their juice",
+      "display": "2 cans (14.5 oz each) diced tomatoes, with their juice",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "dark red kidney beans",
+      "qty": "2 cans (15.5 oz each)",
+      "group": "Chili",
+      "prep": "drained and rinsed",
+      "display": "2 cans (15.5 oz each) dark red kidney beans, drained and rinsed",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "beef broth",
+      "qty": "2 cups",
+      "group": "Chili",
+      "prep": "or vegetable broth",
+      "display": "2 cups beef broth, or vegetable broth",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "group": "Chili",
+      "display": "1 tsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "group": "Chili",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "microwave brown rice",
+      "qty": "2 pouches (8.8 oz each)",
+      "group": "To serve",
+      "display": "2 pouches (8.8 oz each) microwave brown rice",
+      "qty_num": 2.0,
+      "qty_unit": "pouch",
+      "scalable": true
+    },
+    {
+      "item": "plain nonfat Greek yogurt",
+      "qty": "½ cup",
+      "group": "To serve",
+      "prep": "a spoonful per bowl; sour cream works too",
+      "display": "½ cup plain nonfat Greek yogurt, a spoonful per bowl; sour cream works too",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "shredded cheddar cheese",
+      "qty": "1 cup",
+      "group": "To serve",
+      "prep": "for topping",
+      "display": "1 cup shredded cheddar cheese, for topping",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "hot sauce",
+      "qty": "to taste",
+      "group": "To serve",
+      "prep": "at the table; or pickled jalapeños",
+      "display": "to taste hot sauce, at the table; or pickled jalapeños",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Chop the onions finely, about ¼ inch, so they melt into the chili. Mince the garlic, seed the peppers and cut them into ½-inch pieces, and drain and rinse the beans in a colander."
+    },
+    {
+      "step": 2,
+      "text": "Warm the Dutch oven over medium heat for 3 minutes, then coat it with nonstick spray. Add the beef, raise the heat to medium-high and cook, breaking it up with a wooden spoon, until browned with no pink left, 160°F (71°C), 5 to 6 minutes. Very lean beef needs no draining; with fattier beef, spoon the fat into a heatproof cup rather than the sink."
+    },
+    {
+      "step": 3,
+      "text": "Lower the heat to medium, add the onion, garlic and peppers and cook, stirring, until the onion softens and turns translucent at the edges, about 5 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Stir in the chili powder and cumin for 1 minute. Cooking spices briefly in fat, called blooming, draws out their flavor."
+    },
+    {
+      "step": 5,
+      "text": "Add the tomatoes and their juice, the beans, broth, salt and pepper, scraping the bottom of the pot. Raise the heat to medium-high and bring to a gentle simmer, about 5 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Reduce the heat to medium-low, cover and simmer 30 minutes, stirring every 10 minutes so nothing catches, until thick enough to mound on a spoon and the peppers are soft. If it is still thin, uncover it for the last 5 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Near the end, heat the rice pouches in the microwave one at a time following the package, about 90 seconds each."
+    },
+    {
+      "step": 8,
+      "text": "Taste and add salt if needed. Serve in bowls with about ½ cup rice alongside and a spoonful of yogurt on top, with the cheddar and hot sauce on the table."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-high then covered simmer · Brown 5–6 min · Simmer 30 min",
+    "done_when": "Thick enough to mound on a spoon; peppers soft",
+    "gear": "Dutch oven + microwave for rice"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown beef",
+      "heat": "Dutch oven, medium-high",
+      "time": "5–6 min",
+      "done_when": "No large pink chunks; 160°F (71°C)"
+    },
+    {
+      "stage": "Soften vegetables",
+      "heat": "Dutch oven, medium",
+      "time": "5 min",
+      "done_when": "Onion softening, see-through at the edges"
+    },
+    {
+      "stage": "Bloom spices",
+      "heat": "Dutch oven, medium",
+      "time": "1 min",
+      "done_when": "Fragrant"
+    },
+    {
+      "stage": "Bring to a simmer",
+      "heat": "Dutch oven, medium-high",
+      "time": "~5 min",
+      "done_when": "Small, steady bubbles"
+    },
+    {
+      "stage": "Simmer covered",
+      "heat": "Dutch oven, medium-low, lid on",
+      "time": "30 min",
+      "done_when": "Mounds on a spoon; peppers soft"
+    },
+    {
+      "stage": "Heat rice",
+      "heat": "Microwave, high",
+      "time": "~90 sec per pouch",
+      "done_when": "Hot through"
+    }
+  ],
+  "tips": [
+    "Freeze leftovers in 2-cup containers up to 3 months and thaw overnight in the fridge.",
+    "American-style chili powder is a mild blend of ground chile, cumin, oregano and garlic; British chilli powder is often closer to plain ground chile and much hotter.",
+    "Brown rice cooked from dry takes about 45 minutes on the stove; microwave pouches save that time.",
+    "Metric: 450 g is about 1 lb, a 400 g tin about a 14.5 oz can and 250 ml about 1 cup."
+  ],
+  "variations": [
+    "Ground turkey works; add 1 tbsp olive oil before browning, since turkey has little fat.",
+    "Use one can of kidney beans and one can of black or pinto beans.",
+    "Slow cooker: brown the beef, soften the vegetables and bloom the spices on the stove, then move everything to a slow cooker and cook on low 6 hours.",
+    "Lower carb: skip the rice and serve with extra chopped peppers or over riced cauliflower.",
+    "Hotter: stir a seeded, diced jalapeño into a portion, or add ¼ tsp cayenne to the whole pot."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "pacharanero/recipes",
+    "source_urls": [
+      "https://github.com/pacharanero/recipes/blob/main/recipes/savoury/chilli-con-carne.md"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/beef-chili-con-carne/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from pacharanero/recipes",
+  "total_text": "1 hr",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

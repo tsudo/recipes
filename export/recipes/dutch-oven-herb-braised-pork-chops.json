@@ -1,0 +1,261 @@
+{
+  "name": "Dutch Oven Herb-Braised Pork Chops",
+  "slug": "dutch-oven-herb-braised-pork-chops",
+  "description": "Bone-in pork chops coated in a dried-herb rub, browned and then braised low and slow in the oven with onion, garlic, carrots and broth until fork-tender.",
+  "serves": 7,
+  "cook_temp_f": 325,
+  "timing": {
+    "prep_time_min": 25,
+    "cook_time_min": 115,
+    "total_time_min": 140,
+    "active_time_min": 45
+  },
+  "equipment": [
+    "dutch-oven",
+    "oven-standard",
+    "stovetop",
+    "tongs"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "pork-chops"
+  ],
+  "main_veg": [
+    "carrots",
+    "onion"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "fall"
+  },
+  "ingredients": [
+    {
+      "item": "dried parsley flakes",
+      "qty": "¼ cup",
+      "group": "Herb rub",
+      "display": "¼ cup dried parsley flakes",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "2 tsp",
+      "group": "Herb rub",
+      "display": "2 tsp paprika",
+      "qty_num": 2.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "rubbed sage",
+      "qty": "1 tsp",
+      "group": "Herb rub",
+      "display": "1 tsp rubbed sage",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dried thyme",
+      "qty": "1 tsp",
+      "group": "Herb rub",
+      "display": "1 tsp dried thyme",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground mustard",
+      "qty": "1 tsp",
+      "group": "Herb rub",
+      "display": "1 tsp ground mustard",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1 tsp",
+      "group": "Herb rub",
+      "display": "1 tsp black pepper",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "group": "Herb rub",
+      "display": "½ tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "½ tsp",
+      "group": "Herb rub",
+      "display": "½ tsp dried oregano",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "bone-in pork chops",
+      "qty": "7",
+      "prep": "pork loin chops, ½ inch thick",
+      "display": "7 bone-in pork chops, pork loin chops, ½ inch thick",
+      "qty_num": 7.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "2 tbsp",
+      "prep": "canola or vegetable",
+      "display": "2 tbsp vegetable oil, canola or vegetable",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1",
+      "prep": "large, thinly sliced (about 2 cups)",
+      "display": "1 yellow onion, large, thinly sliced (about 2 cups)",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "4",
+      "prep": "large, sliced",
+      "display": "4 garlic cloves, large, sliced",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "5",
+      "prep": "medium, cut into 2-inch pieces",
+      "display": "5 carrots, medium, cut into 2-inch pieces",
+      "qty_num": 5.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "2 cups",
+      "display": "2 cups chicken broth",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set a rack low enough for the covered Dutch oven and heat the oven to 325°F (165°C). Stir the parsley, paprika, sage, thyme, mustard, pepper, salt and oregano together. Dry the chops with paper towels and press the herb mix onto both sides. Thinly slice the onion and garlic and cut the carrots in 2-inch lengths."
+    },
+    {
+      "step": 2,
+      "text": "Heat the oil in the Dutch oven over medium-high until it shimmers, about 2 minutes. Sear the chops in 2 or 3 batches, giving them room so they brown rather than steam, until golden, about 3 minutes a side. Lift each batch out with tongs. Drop the heat to medium if the bottom of the pot starts to scorch."
+    },
+    {
+      "step": 3,
+      "text": "With the heat at medium, stir the onion and garlic for 2 minutes, until they soften and smell sweet. Add the carrots and broth and scrape the browned bits from the bottom; this is deglazing, and those bits flavor the sauce. Bring to a boil, about 3 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Return the chops, overlapping, with the carrots pushed aside so most of the meat sits in the liquid, and add any juices from the plate. Cover and braise in a 325°F (165°C) oven for 90 minutes, until a fork slides in easily and the meat pulls from the bone, well past the 145°F (63°C) safe minimum. If they still resist, give them 15 to 30 minutes more."
+    },
+    {
+      "step": 5,
+      "text": "Using oven mitts (the lid and handles are very hot), take out the pot. Move the chops and carrots to a platter and tent them with foil, laid loosely over the top so they stay warm without steaming. To thicken the sauce, boil it on the stove over medium-high for 5 minutes, then spoon it over the chops."
+    }
+  ],
+  "cook_card": {
+    "headline": "Dutch oven, medium-high to brown · Oven 325°F (165°C) covered 90 min · Reduce sauce 5 min",
+    "done_when": "A fork slides in easily and the meat pulls away from the bone; carrots tender",
+    "gear": "Oven-safe Dutch oven with lid (6 qt or larger)",
+    "total_text": "About 2 hr 20 min (up to 2 hr 50 min if the chops need longer)"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat",
+      "heat": "Oven 325°F (165°C)",
+      "time": "During prep",
+      "done_when": "Oven at temperature"
+    },
+    {
+      "stage": "Brown chops",
+      "heat": "Dutch oven, medium-high",
+      "time": "3 min per side, in batches",
+      "done_when": "Golden crust"
+    },
+    {
+      "stage": "Soften onion and garlic",
+      "heat": "Dutch oven, medium",
+      "time": "2 min",
+      "done_when": "Smells sweet; starting to soften"
+    },
+    {
+      "stage": "Bring to a boil",
+      "heat": "Dutch oven, medium",
+      "time": "~3 min",
+      "done_when": "Broth boiling"
+    },
+    {
+      "stage": "Braise",
+      "heat": "Oven 325°F (165°C), covered",
+      "time": "90 min (up to 2 hr)",
+      "done_when": "Fork-tender; meat pulls from the bone"
+    },
+    {
+      "stage": "Rest and reduce sauce",
+      "heat": "Stovetop, medium-high",
+      "time": "5 min",
+      "done_when": "Sauce slightly thicker"
+    }
+  ],
+  "tips": [
+    "A 6-quart Dutch oven holds 7 half-inch chops if they overlap, which is fine for a braise.",
+    "Thin chops are usually tender at 90 minutes; thicker chops can take up to 2 hours.",
+    "Mashed potatoes and a little fresh thyme suit it.",
+    "Leftovers keep 4 days in their sauce. Reheat covered over low heat."
+  ],
+  "variations": [
+    "Boneless loin chops ¾ inch thick: same method; start checking at 75 minutes.",
+    "One pot: add 1 lb halved baby potatoes with the carrots.",
+    "Slow cooker: after step 3, move the chops, vegetables and broth to a slow cooker and cook on low 6 hours, until fork-tender."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Taste of Home",
+    "source_urls": [
+      "https://www.tasteofhome.com/recipes/braised-herb-pork-chops/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/dutch-oven-herb-braised-pork-chops/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Taste of Home",
+  "total_text": "2 hr 20 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "name": "Classic Beef Stew",
+  "slug": "classic-beef-stew",
+  "description": "Chuck roast, potatoes and carrots cooked uncovered in the oven in a red wine and broth gravy, finished with peas and parsley.",
+  "serves": 8,
+  "cook_temp_f": 325,
+  "timing": {
+    "prep_time_min": 20,
+    "cook_time_min": 160,
+    "total_time_min": 180,
+    "active_time_min": 40
+  },
+  "equipment": [
+    "dutch-oven",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "beef-chuck"
+  ],
+  "main_veg": [
+    "carrots",
+    "potatoes",
+    "peas"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "weekend-project"
+  ],
+  "classification": {
+    "difficulty": "medium",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "boneless chuck roast",
+      "qty": "4 lb",
+      "group": "Stew",
+      "prep": "chuck-eye if available, pulled apart at the seams, trimmed and cut into 1 1/2-inch pieces",
+      "display": "4 lb boneless chuck roast, chuck-eye if available, pulled apart at the seams, trimmed and cut into 1 1/2-inch pieces",
+      "qty_num": 4.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 1/2 tsp",
+      "group": "Stew",
+      "display": "1 1/2 tsp salt",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1 tsp",
+      "group": "Stew",
+      "display": "1 tsp black pepper",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "2 tbsp",
+      "group": "Stew",
+      "display": "2 tbsp vegetable oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "2",
+      "group": "Stew",
+      "prep": "finely chopped",
+      "display": "2 onion, finely chopped",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "tomato paste",
+      "qty": "1 tbsp",
+      "group": "Stew",
+      "display": "1 tbsp tomato paste",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "group": "Stew",
+      "prep": "minced",
+      "display": "2 garlic cloves, minced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "all-purpose flour",
+      "qty": "1/4 cup",
+      "group": "Stew",
+      "display": "1/4 cup all-purpose flour",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "chicken broth",
+      "qty": "3 cups",
+      "group": "Stew",
+      "display": "3 cups chicken broth",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "dry red wine",
+      "qty": "3/4 cup",
+      "group": "Stew",
+      "prep": "medium-bodied, such as Pinot Noir or Côtes du Rhône",
+      "display": "3/4 cup dry red wine, medium-bodied, such as Pinot Noir or Côtes du Rhône",
+      "qty_num": 0.75,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "dried thyme",
+      "qty": "1/4 tsp",
+      "group": "Stew",
+      "prep": "or 1 tsp minced fresh",
+      "display": "1/4 tsp dried thyme, or 1 tsp minced fresh",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "bay leaf",
+      "qty": "2",
+      "group": "Stew",
+      "display": "2 bay leaf",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "Yukon Gold potatoes",
+      "qty": "1 1/2 lb",
+      "group": "Vegetables",
+      "prep": "unpeeled, cut into 1-inch pieces",
+      "display": "1 1/2 lb Yukon Gold potatoes, unpeeled, cut into 1-inch pieces",
+      "qty_num": 1.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "carrots",
+      "qty": "1 lb",
+      "group": "Vegetables",
+      "prep": "peeled and cut into 1-inch pieces",
+      "display": "1 lb carrots, peeled and cut into 1-inch pieces",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "2 tbsp",
+      "group": "Finish",
+      "optional": true,
+      "prep": "minced",
+      "display": "2 tbsp fresh parsley, minced (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "frozen peas",
+      "qty": "1 cup",
+      "group": "Finish",
+      "prep": "thawed",
+      "display": "1 cup frozen peas, thawed",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Set a rack in the lower-middle position and heat the oven to 325°F (165°C). Pull the roast apart along its natural seams, trim off thick fat and the thin silvery membrane (silverskin), and cut the meat into 1 1/2-inch chunks. Pat dry and season with the salt and pepper."
+    },
+    {
+      "step": 2,
+      "text": "Warm the oil in a Dutch oven on medium-high until it shimmers. Add the onions and stir often until deeply browned, about 9 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Add the garlic and tomato paste and stir for about 2 minutes, until the paste darkens and smells sweet. Sprinkle in the flour and stir for 1 minute. Slowly whisk in the broth and wine, scraping up the browned bits and smoothing out lumps, then add the thyme and bay leaves. Stir in the beef and bring to a simmer."
+    },
+    {
+      "step": 4,
+      "text": "Move the pot to the oven uncovered and cook for 1 1/2 hours, stirring once halfway. The beef is not seared first: the pieces above the liquid brown in the oven while the sauce reduces."
+    },
+    {
+      "step": 5,
+      "text": "Stir in the potatoes and carrots and keep cooking uncovered, stirring once halfway, until the beef and vegetables are fork-tender, about 1 hour."
+    },
+    {
+      "step": 6,
+      "text": "Take the pot out of the oven and remove the bay leaves. Skim the fat off the surface with a large spoon. Add the peas and parsley; 2 minutes in the hot stew warms the peas. Taste for salt and pepper."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 325°F (165°C) · 90 min uncovered, then 60 min with vegetables",
+    "done_when": "Beef and vegetables fork-tender",
+    "gear": "Dutch oven (7 qt or larger)"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown onions",
+      "heat": "Dutch oven, medium-high",
+      "time": "~9 min",
+      "done_when": "Deeply browned"
+    },
+    {
+      "stage": "Stew",
+      "heat": "Oven 325°F (165°C), uncovered",
+      "time": "90 min",
+      "done_when": "Beef browning on top"
+    },
+    {
+      "stage": "Stew with vegetables",
+      "heat": "Oven 325°F (165°C), uncovered",
+      "time": "~60 min",
+      "done_when": "Everything fork-tender"
+    }
+  ],
+  "tips": [
+    "Choose a well-marbled chuck roast. Lean meat comes out dry after three hours.",
+    "Keeps 3 days in the fridge; add a little water when reheating. To freeze, freeze up to 2 months; the potatoes soften but hold. (Added.)"
+  ],
+  "variations": [
+    "Stout: leave out the peas. Use 1 1/4 cups Irish stout in place of the wine, adding 3/4 cup with the broth and the last 1/2 cup with the parsley, and add 1 1/2 tbsp dark brown sugar with the broth.",
+    "No wine: use 3/4 cup beef broth plus 1 tbsp red wine vinegar. (Added.)"
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/classic-beef-stew/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "3 hr",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}

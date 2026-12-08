@@ -1,0 +1,219 @@
+{
+  "name": "Turkey Taco Skillet with Black Beans",
+  "slug": "turkey-taco-skillet-with-black-beans",
+  "description": "Ground turkey and onion cooked with taco seasoning, black beans, tomatoes with green chiles and salsa in one skillet, topped with melted cheddar.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 20,
+    "total_time_min": 25
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop"
+  ],
+  "cuisine": "tex-mex",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "ground-turkey"
+  ],
+  "main_veg": [
+    "tomatoes",
+    "onion"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "ground turkey",
+      "qty": "1 lb",
+      "prep": "93/7",
+      "display": "1 lb ground turkey, 93/7",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1 tbsp",
+      "display": "1 tbsp olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "white onion",
+      "qty": "1/2",
+      "prep": "diced",
+      "display": "1/2 white onion, diced",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "taco seasoning",
+      "qty": "2 tbsp (or 1 packet, 1 oz)",
+      "display": "2 tbsp (or 1 packet, 1 oz) taco seasoning",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "1/4 cup",
+      "display": "1/4 cup water",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "black beans",
+      "qty": "1 can (15 oz)",
+      "prep": "drained and rinsed",
+      "display": "1 can (15 oz) black beans, drained and rinsed",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "Rotel",
+      "qty": "1 can (10 oz)",
+      "prep": "diced tomatoes with green chiles, with their juice",
+      "display": "1 can (10 oz) Rotel, diced tomatoes with green chiles, with their juice",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "salsa",
+      "qty": "1/2 cup",
+      "display": "1/2 cup salsa",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "shredded cheddar cheese",
+      "qty": "1 cup",
+      "display": "1 cup shredded cheddar cheese",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "flour tortillas",
+      "qty": "4 (8-inch)",
+      "prep": "for leftover quesadillas (see Tips)",
+      "display": "4 (8-inch) flour tortillas, for leftover quesadillas (see Tips)",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Dice the onion. Drain the beans in a colander and rinse them with cold water."
+    },
+    {
+      "step": 2,
+      "text": "Warm the oil in a 12-inch cast-iron skillet over medium-high for 2 minutes. Cook the turkey and onion, crumbling the meat with a wooden spoon, until no pink remains and it reads 165°F (74°C), 7 to 8 minutes. Lean turkey rarely leaves fat to pour off."
+    },
+    {
+      "step": 3,
+      "text": "Add the taco seasoning and ¼ cup water and stir 1 minute to coat the meat."
+    },
+    {
+      "step": 4,
+      "text": "Add the beans, the tomatoes with green chiles and their juice, and the salsa. Lower the heat to medium-low and simmer, stirring occasionally, until most of the liquid is gone and the mixture mounds on a spoon, 6 to 8 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Take the skillet off the heat, sprinkle the cheese over and cover with a lid or foil until it melts, 2 to 3 minutes. Serve straight from the pan."
+    }
+  ],
+  "cook_card": {
+    "headline": "Cast iron, medium-high · Brown 7–8 min · Simmer 6–8 min",
+    "done_when": "Turkey at 165°F (74°C) with no pink; liquid cooked down and thick; cheese melted",
+    "gear": "12-inch cast-iron skillet + lid or foil"
+  },
+  "cook_stages": [
+    {
+      "stage": "Heat oil",
+      "heat": "Cast iron, medium-high",
+      "time": "2 min",
+      "done_when": "Oil shimmers"
+    },
+    {
+      "stage": "Brown turkey + onion",
+      "heat": "Cast iron, medium-high",
+      "time": "7–8 min",
+      "done_when": "No pink; 165°F (74°C)"
+    },
+    {
+      "stage": "Toast seasoning",
+      "heat": "Cast iron, medium-high",
+      "time": "1 min",
+      "done_when": "Spices coat the meat"
+    },
+    {
+      "stage": "Simmer with beans, tomatoes, salsa",
+      "heat": "Cast iron, medium-low",
+      "time": "6–8 min",
+      "done_when": "Thick; holds shape on a spoon"
+    },
+    {
+      "stage": "Melt cheese",
+      "heat": "Off, covered",
+      "time": "2–3 min",
+      "done_when": "Cheese melted"
+    }
+  ],
+  "tips": [
+    "If you plan to reheat it, save some cheese to add fresh then; reheated cheese turns oily.",
+    "Keeps 4 days in a sealed container in the fridge. Reheat in a skillet over medium with a splash of water, or microwave 2 minutes, stirring halfway.",
+    "Leftovers make quesadillas: fold about ½ cup filling and some cheese into a flour tortilla and cook in a skillet over medium until golden and melted, 2 to 3 minutes per side.",
+    "Original tomatoes with green chiles carry some heat; choose the mild can for a gentler pan."
+  ],
+  "variations": [
+    "Add 1 cup frozen corn with the beans; no need to thaw it.",
+    "Stir in a diced zucchini or a handful of baby spinach for the last 3 minutes of simmering.",
+    "Ground beef: skip the oil, cook to 160°F (71°C) and drain the fat before seasoning.",
+    "Use a 15 oz can of pinto beans in place of the black beans."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "Budget Bytes, Skinnytaste and The Modern Proper",
+    "source_urls": [
+      "https://www.budgetbytes.com/turkey-taco-skillet/",
+      "https://www.skinnytaste.com/turkey-taco-skillet/",
+      "https://themodernproper.com/taco-skillet"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/turkey-taco-skillet-with-black-beans/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by Budget Bytes, Skinnytaste and The Modern Proper",
+  "total_text": "25 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

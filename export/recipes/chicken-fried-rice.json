@@ -1,0 +1,245 @@
+{
+  "name": "Chicken Fried Rice",
+  "slug": "chicken-fried-rice",
+  "description": "Day-old rice stir-fried in a cast-iron skillet with diced cooked chicken, scrambled egg, peas and carrots, and a light soy-sesame sauce.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 12,
+    "total_time_min": 22
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop"
+  ],
+  "cuisine": "chinese",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "chicken"
+  ],
+  "main_veg": [
+    "peas",
+    "carrots",
+    "onion"
+  ],
+  "tags": [
+    "low-carb",
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "white rice",
+      "qty": "4 cups cooked, cold",
+      "prep": "day-old; about 1⅓ cups uncooked",
+      "display": "4 cups cooked, cold white rice, day-old; about 1⅓ cups uncooked",
+      "qty_num": 4.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "cooked chicken",
+      "qty": "2 cups, diced (about 10 oz)",
+      "prep": "leftover or grilled",
+      "display": "2 cups, diced (about 10 oz) cooked chicken, leftover or grilled",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "eggs",
+      "qty": "3 large",
+      "prep": "beaten with a pinch of salt",
+      "display": "3 large eggs, beaten with a pinch of salt",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "frozen peas and carrots",
+      "qty": "1 1/2 cups",
+      "prep": "straight from the freezer, no thawing",
+      "display": "1 1/2 cups frozen peas and carrots, straight from the freezer, no thawing",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "white onion",
+      "qty": "1/2",
+      "prep": "small dice",
+      "display": "1/2 white onion, small dice",
+      "qty_num": 0.5,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "prep": "minced",
+      "display": "2 garlic cloves, minced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "vegetable oil",
+      "qty": "3 tbsp",
+      "prep": "divided; any neutral oil",
+      "display": "3 tbsp vegetable oil, divided; any neutral oil",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "reduced-sodium soy sauce",
+      "qty": "3 tbsp",
+      "display": "3 tbsp reduced-sodium soy sauce",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "toasted sesame oil",
+      "qty": "1 tsp",
+      "display": "1 tsp toasted sesame oil",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/4 tsp",
+      "display": "1/4 tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "green onions",
+      "qty": "3",
+      "optional": true,
+      "prep": "thinly sliced, for the table",
+      "display": "3 green onions, thinly sliced, for the table (optional)",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Have everything ready before the pan goes on, because the cooking goes quickly. Dice the onion and chicken, mince the garlic and slice the green onions. Beat the eggs with a pinch of salt in a small bowl. Mix the soy sauce, sesame oil and pepper in a cup. Crumble the cold rice with your fingers to break up any clumps."
+    },
+    {
+      "step": 2,
+      "text": "Preheat a 12-inch cast-iron skillet over medium-high heat for 3 to 4 minutes. Add 1 tbsp oil and the eggs and stir gently until just set but still glossy, about 1 minute. Slide them onto a plate."
+    },
+    {
+      "step": 3,
+      "text": "Add another 1 tbsp oil. Cook the onion 2 minutes, stir in the garlic for 30 seconds, then add the peas and carrots and stir until hot, 2 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Stir in the chicken and cook until heated through to 165°F (74°C), about 2 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Push everything to the sides, pour the last 1 tbsp oil into the middle and tip in the rice. Flatten it and leave it 1 minute to toast underneath, then stir and flatten again. Keep going for 4 to 5 minutes in all, until the rice is hot and the grains separate."
+    },
+    {
+      "step": 6,
+      "text": "Pour the soy mixture around the edge of the pan, return the eggs and toss for 1 minute, breaking the eggs into pieces. Taste, add a little more soy sauce only if it needs it, and serve with the green onions on the side."
+    }
+  ],
+  "cook_card": {
+    "headline": "Cast iron, medium-high · Stir-fry ~12 min",
+    "done_when": "Rice hot with separate grains and some toasted bits; eggs set; chicken hot through, 165°F (74°C)",
+    "gear": "12-inch cast-iron skillet + plate for the eggs"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat skillet",
+      "heat": "Cast iron, medium-high",
+      "time": "3–4 min",
+      "done_when": "Water drop sizzles away"
+    },
+    {
+      "stage": "Scramble eggs",
+      "heat": "Cast iron, medium-high",
+      "time": "~1 min",
+      "done_when": "Just set, still glossy"
+    },
+    {
+      "stage": "Onion, garlic, peas and carrots",
+      "heat": "Cast iron, medium-high",
+      "time": "~4.5 min",
+      "done_when": "Onion soft; vegetables hot"
+    },
+    {
+      "stage": "Warm chicken",
+      "heat": "Cast iron, medium-high",
+      "time": "2 min",
+      "done_when": "Hot through; 165°F (74°C)"
+    },
+    {
+      "stage": "Fry rice",
+      "heat": "Cast iron, medium-high",
+      "time": "4–5 min",
+      "done_when": "Hot; grains separate; some toasted bits"
+    },
+    {
+      "stage": "Sauce and toss",
+      "heat": "Cast iron, medium-high",
+      "time": "1 min",
+      "done_when": "Evenly coated"
+    }
+  ],
+  "tips": [
+    "Cold, day-old rice fries up in separate grains; freshly cooked rice is too moist and turns gummy. Without leftovers, cook 1⅓ cups rice, spread it on a sheet pan and chill it uncovered for at least 1 hour.",
+    "Go easy on the soy sauce in the pan; too much makes the rice soggy and salty. Pass more at the table.",
+    "Keeps 3 days in the fridge. Reheat in a skillet over medium with a splash of water, or covered in the microwave."
+  ],
+  "variations": [
+    "Raw chicken: cut 1 lb chicken breast into ½-inch pieces and cook in 1 tbsp oil over medium-high until 165°F (74°C), 5 to 6 minutes. Set it aside with the eggs and add it back with them. Adds about 8 minutes.",
+    "Lower carb: use 2 cups rice and 2 cups riced cauliflower (frozen is fine), adding the cauliflower with the peas and carrots.",
+    "Deeper flavor: stir 1 tbsp oyster sauce into the soy sauce mixture.",
+    "Bacon: cook 3 diced slices in the skillet first, use the fat for the first tbsp of oil, and stir the bacon back in at the end."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "RecipeTin Eats, Budget Bytes and The Kitchn",
+    "source_urls": [
+      "https://www.recipetineats.com/chicken-fried-rice/",
+      "https://www.budgetbytes.com/chicken-fried-rice/",
+      "https://www.thekitchn.com/how-to-make-the-best-chicken-fried-rice-249769"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/chicken-fried-rice/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by RecipeTin Eats, Budget Bytes and The Kitchn",
+  "total_text": "22 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "eggs",
+    "wheat",
+    "soybeans",
+    "sesame"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C).",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

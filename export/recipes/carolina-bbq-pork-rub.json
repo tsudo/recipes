@@ -1,0 +1,124 @@
+{
+  "name": "Carolina BBQ Pork Rub",
+  "slug": "carolina-bbq-pork-rub",
+  "description": "A sweet and spicy dry rub of paprika, brown sugar, chili powder, cumin, black pepper and cayenne for pork.",
+  "yield": "~1 cup rub",
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 0,
+    "total_time_min": 5,
+    "active_time_min": 5
+  },
+  "cuisine": "bbq",
+  "meal_type": [
+    "condiment"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "salt",
+      "qty": "2 tablespoons",
+      "display": "2 tablespoons salt",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "2 tablespoons",
+      "display": "2 tablespoons sugar",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "brown sugar",
+      "qty": "2 tablespoons",
+      "display": "2 tablespoons brown sugar",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "ground cumin",
+      "qty": "2 tablespoons",
+      "display": "2 tablespoons ground cumin",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "chili powder",
+      "qty": "2 tablespoons",
+      "display": "2 tablespoons chili powder",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "2 tablespoons",
+      "prep": "freshly ground",
+      "display": "2 tablespoons black pepper, freshly ground",
+      "qty_num": 2.0,
+      "qty_unit": "tablespoons",
+      "scalable": true
+    },
+    {
+      "item": "cayenne pepper",
+      "qty": "1 tablespoon",
+      "display": "1 tablespoon cayenne pepper",
+      "qty_num": 1.0,
+      "qty_unit": "tablespoon",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "1/4 cup",
+      "display": "1/4 cup paprika",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Stir everything together in a small bowl until the color is even and no lumps of brown sugar remain."
+    },
+    {
+      "step": 2,
+      "text": "Rub it generously over pork before cooking, or keep it in an airtight jar until needed."
+    }
+  ],
+  "cook_card": {
+    "headline": "No-cook",
+    "done_when": "Evenly blended",
+    "gear": "small bowl or jar"
+  },
+  "tips": [
+    "Stored airtight in a cool, dark cupboard, the rub keeps for months. Break up any brown sugar clumps before using."
+  ],
+  "variations": [
+    "For a milder rub, halve the cayenne."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/carolina-bbq-pork-rub/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "5 min",
+  "time_bucket": "30 min or less",
+  "contains": [],
+  "safety": []
+}

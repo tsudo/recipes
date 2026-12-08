@@ -1,0 +1,224 @@
+{
+  "name": "Skillet Chicken and Orzo with Tomatoes and Parmesan",
+  "slug": "skillet-chicken-and-orzo-with-tomatoes-and-parmesan",
+  "description": "Chicken breasts simmered on toasted orzo in tomatoes and broth in one skillet, finished with Parmesan and basil.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 35,
+    "total_time_min": 45,
+    "active_time_min": 30
+  },
+  "equipment": [
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "italian",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "chicken-breast"
+  ],
+  "main_veg": [
+    "tomatoes"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "orzo",
+      "qty": "1 1/2 cups",
+      "prep": "about 9 oz",
+      "display": "1 1/2 cups orzo, about 9 oz",
+      "qty_num": 1.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "chicken breast",
+      "qty": "4",
+      "prep": "boneless, skinless, 6 to 8 oz each, trimmed",
+      "display": "4 chicken breast, boneless, skinless, 6 to 8 oz each, trimmed",
+      "qty_num": 4.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 tsp",
+      "display": "1 tsp salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/2 tsp",
+      "display": "1/2 tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "prep": "divided",
+      "display": "2 tbsp olive oil, divided",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "3",
+      "prep": "minced",
+      "display": "3 garlic cloves, minced",
+      "qty_num": 3.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "1/2 tsp",
+      "prep": "or 2 tsp minced fresh",
+      "display": "1/2 tsp dried oregano, or 2 tsp minced fresh",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "red pepper flakes",
+      "qty": "1 pinch",
+      "optional": true,
+      "display": "1 pinch red pepper flakes (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "pinch",
+      "scalable": true
+    },
+    {
+      "item": "diced tomatoes",
+      "qty": "1 can (14.5 oz)",
+      "prep": "with their juice",
+      "display": "1 can (14.5 oz) diced tomatoes, with their juice",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "chicken broth",
+      "qty": "2 cups",
+      "display": "2 cups chicken broth",
+      "qty_num": 2.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "Parmesan cheese",
+      "qty": "1/4 cup",
+      "prep": "grated",
+      "display": "1/4 cup Parmesan cheese, grated",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "fresh basil",
+      "qty": "3 tbsp",
+      "optional": true,
+      "prep": "chopped",
+      "display": "3 tbsp fresh basil, chopped (optional)",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Put the dry orzo in a 12-inch nonstick skillet on medium-high and stir it until golden, about 4 minutes. Tip it into a bowl."
+    },
+    {
+      "step": 2,
+      "text": "If the breasts have thick ends, set them between sheets of plastic wrap and pound the thick part with a meat mallet or small heavy pan until the breast is an even 3/4 inch, so it cooks through evenly. Pat dry and season with the salt and pepper."
+    },
+    {
+      "step": 3,
+      "text": "Heat 1 tbsp oil in the same skillet over medium-high heat until it just starts to smoke. Brown the breasts lightly, about 2 1/2 minutes per side; they finish cooking later. Move them to a plate."
+    },
+    {
+      "step": 4,
+      "text": "Add the remaining 1 tbsp oil, the garlic, oregano and pepper flakes to the skillet and stir until fragrant, about 30 seconds. Stir in the tomatoes with their juice, the broth and the toasted orzo."
+    },
+    {
+      "step": 5,
+      "text": "Nestle the chicken and any juices into the orzo. Cover and simmer gently over medium-low heat until the thickest part of the chicken reads 165°F (74°C), about 12 minutes. Move the chicken to a plate, scraping any orzo back into the pan, and tent it with foil."
+    },
+    {
+      "step": 6,
+      "text": "Keep cooking the orzo uncovered, stirring, until tender and creamy, about 5 minutes. Off the heat, fold in the Parmesan and basil; taste for salt and pepper. Slice the chicken and serve it over the orzo."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium-low · Simmer covered 12 min · Finish orzo 5 min",
+    "done_when": "Chicken 165°F (74°C); orzo creamy and tender",
+    "gear": "12-inch nonstick skillet with lid + instant-read thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Toast orzo",
+      "heat": "Skillet, medium-high",
+      "time": "~4 min",
+      "done_when": "Golden"
+    },
+    {
+      "stage": "Brown chicken",
+      "heat": "Skillet, medium-high",
+      "time": "~5 min",
+      "done_when": "Lightly browned both sides"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Skillet, medium-low, covered",
+      "time": "~12 min",
+      "done_when": "Chicken 165°F (74°C)"
+    },
+    {
+      "stage": "Finish orzo",
+      "heat": "Skillet, medium",
+      "time": "~5 min",
+      "done_when": "Creamy, tender"
+    }
+  ],
+  "tips": [
+    "Do not skip toasting the orzo; it gives the dish a nutty flavor and helps the grains stay separate.",
+    "Pull the chicken at temperature. It goes dry quickly once it passes 165°F (74°C)."
+  ],
+  "variations": [
+    "Spinach and feta: leave out the tomatoes, Parmesan and basil and use 2 1/2 cups broth. When the orzo is creamy, stir in 10 cups baby spinach a handful at a time until wilted, then 1 cup crumbled feta and 1 tbsp lemon juice off the heat."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "America's Test Kitchen, The New Family Cookbook (2014)",
+    "created": "2026-12-06",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/skillet-chicken-and-orzo-with-tomatoes-and-parmesan/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from America's Test Kitchen, The New Family Cookbook (2014)",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

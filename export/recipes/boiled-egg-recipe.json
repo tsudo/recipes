@@ -1,0 +1,113 @@
+{
+  "name": "Boiled Eggs",
+  "slug": "boiled-egg-recipe",
+  "description": "Hard-cooked eggs brought to a boil, left to stand covered off the heat, then chilled in ice water so they peel easily.",
+  "yield": "Any quantity — scales to the number of eggs",
+  "timing": {
+    "prep_time_min": 2,
+    "cook_time_min": 10,
+    "total_time_min": 36,
+    "rest_time_min": 14
+  },
+  "equipment": [
+    "saucepan",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "breakfast"
+  ],
+  "proteins": [
+    "eggs"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "eggs",
+      "qty": "as many as needed",
+      "display": "as many as needed eggs",
+      "scalable": false
+    },
+    {
+      "item": "cold water",
+      "qty": "to cover by 1 inch",
+      "display": "to cover by 1 inch cold water",
+      "scalable": false
+    },
+    {
+      "item": "ice and water",
+      "qty": "for the ice bath",
+      "display": "for the ice bath ice and water",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Put the eggs in a saucepan in a single layer and add cold water to cover them by 1 inch."
+    },
+    {
+      "step": 2,
+      "text": "Bring to a boil over high heat, then cover the pan and turn off the heat."
+    },
+    {
+      "step": 3,
+      "text": "Leave the eggs in the covered pan for 10 minutes, until the whites and yolks are firm."
+    },
+    {
+      "step": 4,
+      "text": "Move the eggs to a bowl of ice water and chill 14 minutes before peeling."
+    }
+  ],
+  "cook_card": {
+    "headline": "Boil, cover, heat off · Stand 10 min · Ice bath 14 min",
+    "done_when": "Whites and yolks firm; chilled for easy peeling",
+    "gear": "pot with lid + bowl of ice water"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bring to a boil",
+      "heat": "Saucepan, high",
+      "time": "~10 min",
+      "done_when": "Boiling; cover and turn off heat"
+    },
+    {
+      "stage": "Stand covered",
+      "heat": "Saucepan, heat off, covered",
+      "time": "10 min",
+      "done_when": "Whites and yolks firm"
+    },
+    {
+      "stage": "Ice bath",
+      "heat": "—",
+      "time": "14 min",
+      "done_when": "Cold through; ready to peel"
+    }
+  ],
+  "tips": [
+    "Refrigerate within 2 hours of cooking. Hard-cooked eggs keep up to 1 week in the fridge."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/boiled-egg-recipe/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "36 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "eggs"
+  ],
+  "safety": [
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

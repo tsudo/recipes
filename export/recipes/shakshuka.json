@@ -1,0 +1,241 @@
+{
+  "name": "Shakshuka (Eggs in Purgatory)",
+  "slug": "shakshuka",
+  "description": "Eggs baked in a cumin-spiced sauce of crushed tomatoes, green chiles, onion and red pepper, cooked and served in one cast-iron skillet.",
+  "serves": 3,
+  "cook_temp_f": 400,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 35,
+    "total_time_min": 45,
+    "active_time_min": 20
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "breakfast",
+    "dinner"
+  ],
+  "proteins": [
+    "eggs"
+  ],
+  "main_veg": [
+    "tomatoes",
+    "red-bell-pepper",
+    "onion"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "olive oil",
+      "qty": "3 tbsp",
+      "display": "3 tbsp olive oil",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "onion",
+      "qty": "1 medium",
+      "prep": "diced",
+      "display": "1 medium onion, diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "red bell pepper",
+      "qty": "1",
+      "prep": "cored, seeded and diced",
+      "display": "1 red bell pepper, cored, seeded and diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "prep": "minced",
+      "display": "2 garlic cloves, minced",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cumin",
+      "qty": "1 tsp",
+      "prep": "ground",
+      "display": "1 tsp cumin, ground",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "hot sauce",
+      "qty": "⅛ tsp",
+      "prep": "for serving",
+      "display": "⅛ tsp hot sauce, for serving",
+      "qty_num": 0.125,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "crushed tomatoes",
+      "qty": "1 can (28 oz)",
+      "display": "1 can (28 oz) crushed tomatoes",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "chopped green chiles",
+      "qty": "1 can (4.5 oz)",
+      "prep": "mild, drained",
+      "display": "1 can (4.5 oz) chopped green chiles, mild, drained",
+      "qty_num": 1.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "salt",
+      "qty": "½ tsp",
+      "display": "½ tsp salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "¼ tsp",
+      "display": "¼ tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "eggs",
+      "qty": "6 large",
+      "display": "6 large eggs",
+      "qty_num": 6.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "flat-leaf parsley",
+      "qty": "1 tbsp",
+      "prep": "chopped; or 1 tsp dried parsley flakes",
+      "display": "1 tbsp flat-leaf parsley, chopped; or 1 tsp dried parsley flakes",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 400°F (205°C) with a rack in the middle. Dice the onion and red pepper, mince the garlic, drain the chiles and open the tomatoes."
+    },
+    {
+      "step": 2,
+      "text": "Warm the oil in a 12-inch cast-iron skillet over medium heat for 1 minute. Add the onion, pepper and garlic and cook, stirring now and then, until softened but still slightly crisp, about 5 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Stir in the cumin and cook until it smells toasty, about 1 minute. Keep the hot sauce for serving."
+    },
+    {
+      "step": 4,
+      "text": "Add the tomatoes, chiles, salt and pepper and bring to a boil over high heat, about 3 minutes. Lower to medium-low and let it bubble gently, stirring a few times, until thick enough that a spoon drawn through it leaves a path, about 8 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Turn off the burner and press 6 hollows into the sauce with the back of a spoon. Break each egg into a small cup first, then slide it into a hollow, so a bad egg or a bit of shell stays out of the pan."
+    },
+    {
+      "step": 6,
+      "text": "Bake until the whites are set and opaque, about 8 minutes, checking at 5; the yolks will still be soft. For fully cooked eggs, bake 10 to 12 minutes, until the yolks are firm and 160°F (71°C). Use an oven mitt: the handle is very hot."
+    },
+    {
+      "step": 7,
+      "text": "Scatter the parsley over and serve from the skillet, two eggs with sauce per plate, with the hot sauce alongside."
+    }
+  ],
+  "cook_card": {
+    "headline": "Simmer sauce 8 min · Oven 400°F (205°C) ~8 min with eggs",
+    "done_when": "Whites set and opaque; yolks soft, or firm and 160°F (71°C) for fully cooked eggs",
+    "gear": "12-inch cast-iron skillet"
+  },
+  "cook_stages": [
+    {
+      "stage": "Soften vegetables",
+      "heat": "Skillet, medium",
+      "time": "~5 min",
+      "done_when": "Softened, still a little bite"
+    },
+    {
+      "stage": "Toast cumin",
+      "heat": "Skillet, medium",
+      "time": "1 min",
+      "done_when": "Smells toasty"
+    },
+    {
+      "stage": "Boil sauce",
+      "heat": "Skillet, high",
+      "time": "~3 min",
+      "done_when": "Boiling"
+    },
+    {
+      "stage": "Simmer sauce",
+      "heat": "Skillet, medium-low",
+      "time": "8 min",
+      "done_when": "Thick; a spoon leaves a trail"
+    },
+    {
+      "stage": "Bake eggs",
+      "heat": "Oven 400°F (205°C)",
+      "time": "~8 min (check from 5)",
+      "done_when": "Whites set; yolks soft, or firm for fully cooked"
+    }
+  ],
+  "tips": [
+    "Soft yolks are only lightly cooked. For young children, pregnant people, older adults and anyone with a weakened immune system, use pasteurized eggs or bake until the yolks are firm.",
+    "Take the skillet out as soon as the whites set; the yolks go on cooking in the hot pan.",
+    "Cast iron copes with the tomatoes for a cook this short. Wash and dry the pan straight away and rub it with a little oil."
+  ],
+  "variations": [
+    "More protein: brown ½ lb ground turkey to 165°F (74°C) or breakfast sausage to 160°F (71°C) in the skillet first, then cook the vegetables in the same pan.",
+    "Crumble 2 oz feta over the top just before serving.",
+    "Stovetop only: once the eggs are in, cover the skillet and cook on low until the whites set, 6 to 8 minutes."
+  ],
+  "provenance": {
+    "credit": "adapted",
+    "source_name": "Allrecipes",
+    "source_urls": [
+      "https://www.allrecipes.com/recipe/245881/eggs-in-purgatory-shakshuka/"
+    ],
+    "created": "2026-10-13",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/shakshuka/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Adapted from Allrecipes",
+  "total_text": "45 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "eggs"
+  ],
+  "safety": [
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}
