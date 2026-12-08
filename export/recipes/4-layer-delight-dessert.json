@@ -152,14 +152,14 @@
     "Chocolate or fudge pudding both work."
   ],
   "provenance": {
-    "credit": "none",
+    "credit": "family",
     "created": "2026-09-25",
     "updated": "2026-12-06"
   },
   "export_version": 1,
   "url": "https://recipes.keithcrawford.me/recipes/4-layer-delight-dessert/",
   "license": "CC BY-SA 4.0",
-  "credit_line": null,
+  "credit_line": "Family recipe",
   "total_text": "2 hr 50 min",
   "time_bucket": "over 60 min",
   "contains": [
