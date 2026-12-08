@@ -12,8 +12,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Installs dependencies and runs their code, so it never sees the key.
   build:
-    # The key is injected only into main's own tree, even when the workflow is started by hand.
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     permissions:
@@ -33,12 +33,6 @@ jobs:
       - name: Approved export
         run: node tools/publish.mjs --verify
 
-      # Before anything is installed or built: a deny-listed phrase in the export stops the deploy.
-      - name: Household check
-        run: node tools/household-check.mjs
-        env:
-          RECIPES_HMAC_KEY: ${{ secrets.RECIPES_HMAC_KEY }}
-
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
       - name: Install
@@ -50,20 +44,46 @@ jobs:
       - name: Build
         run: pnpm build
 
-      # After the build: the same check over every text file the site will serve.
-      - name: Household check (built site)
-        run: node tools/household-check.mjs --text dist
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: dist
+          retention-days: 1
+          if-no-files-found: error
+
+  # The key lives only here: a fresh checkout with nothing installed, so no dependency code runs
+  # beside it. The checked folder is the one uploaded to Pages.
+  household:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: dist
+
+      # A deny-listed phrase in the export, or in any text file the site will serve, stops the deploy.
+      - name: Household check (export and built site)
+        run: env -u NODE_OPTIONS node tools/household-check.mjs --text dist
         env:
           RECIPES_HMAC_KEY: ${{ secrets.RECIPES_HMAC_KEY }}
-
-      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist
 
   deploy:
-    needs: build
+    needs: household
     runs-on: ubuntu-24.04
     permissions:
       pages: write
