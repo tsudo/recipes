@@ -1,0 +1,39 @@
+---
+import Base from "../../layouts/Base.astro";
+import { loadRecipes } from "../../lib/catalog.mjs";
+import { fractions } from "../../lib/recipe-view.mjs";
+
+// Every recipe, A to Z, grouped by first letter (digits under "#").
+const recipes = loadRecipes().sort((a, b) => a.name.localeCompare(b.name));
+const groups = new Map();
+for (const r of recipes) {
+  const c = r.name.trim()[0]?.toUpperCase() ?? "#";
+  const k = /[A-Z]/.test(c) ? c : "#";
+  if (!groups.has(k)) groups.set(k, []);
+  groups.get(k).push(r);
+}
+const description = `All ${recipes.length} recipes from Keith Crawford's kitchen, A to Z.`;
+---
+<Base title="All recipes" description={description} path="/recipes/">
+  <main class="home wrap" data-pagefind-ignore="all">
+    <h1>All recipes</h1>
+    <p class="lede">{recipes.length} recipes, A to Z. <a href="/">Search and filter</a> from the home page.</p>
+    <nav class="letters" aria-label="Jump to letter">
+      {[...groups.keys()].map((k) => <a href={`#l-${k === "#" ? "num" : k}`}>{k}</a>)}
+    </nav>
+    {[...groups].map(([k, rs]) => (
+      <section aria-labelledby={`l-${k === "#" ? "num" : k}`}>
+        <h2 id={`l-${k === "#" ? "num" : k}`}>{k}</h2>
+        <ol class="results">
+          {rs.map((r) => (
+            <li>
+              <a href={`/recipes/${r.slug}/`}>{r.name}</a>
+              {r.description && <p>{fractions(r.description)}</p>}
+              <span class="meta">{[r.total_text, r.serves ? `serves ${r.serves}` : r.yield].filter(Boolean).join(" · ")}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </main>
+</Base>

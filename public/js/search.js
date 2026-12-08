@@ -1,5 +1,5 @@
 // search.js — Pagefind search with filters on the home page. Loads the index from this origin
-// only. Without JavaScript the page still lists every recipe.
+// only. Without JavaScript the page lists the newest recipes and links to All recipes.
 const form = document.getElementById("search");
 const input = document.getElementById("q");
 const results = document.getElementById("results");
@@ -37,10 +37,34 @@ function chosen() {
   return f;
 }
 
+const cats = [...document.querySelectorAll(".cats button[data-facet]")];
+const selectFor = (facet) => form.querySelector(`select[data-filter="${CSS.escape(facet)}"]`);
+
+/** Category buttons mirror the filter selects; the URL carries both, so a filtered view can be shared. */
+function sync(q, filters) {
+  for (const b of cats) b.setAttribute("aria-pressed", String(filters[b.dataset.facet] === b.dataset.value));
+  const p = new URLSearchParams();
+  if (q) p.set("q", q);
+  for (const [k, v] of Object.entries(filters)) p.set(k, v);
+  const s = p.toString();
+  history.replaceState(null, "", s ? `?${s}` : location.pathname);
+}
+
+for (const b of cats) {
+  b.addEventListener("click", () => {
+    const on = b.getAttribute("aria-pressed") === "true";
+    for (const s of form.querySelectorAll("select[data-filter]")) s.value = "";
+    const s = selectFor(b.dataset.facet);
+    if (s && !on) s.value = b.dataset.value;
+    run();
+  });
+}
+
 async function run() {
   const my = ++seq;
   const q = input.value.trim();
   const filters = chosen();
+  sync(q, filters);
   if (!q && !Object.keys(filters).length) {
     results.hidden = true;
     newest.hidden = false;
@@ -77,7 +101,7 @@ async function run() {
     newest.hidden = true;
   } catch (e) {
     if (my !== seq) return;
-    count.textContent = "Search is unavailable right now; the full list is below.";
+    count.textContent = "Search is unavailable right now; All recipes lists every one.";
     results.hidden = true;
     newest.hidden = false;
     console.error("search: failed", e);
@@ -94,8 +118,18 @@ form.addEventListener("submit", (e) => {
   e.preventDefault();
   run();
 });
-const initial = new URLSearchParams(location.search).get("q");
-if (initial) {
-  input.value = initial;
-  run();
+// A shared link restores its search and filters; values not offered by a select are ignored.
+const params = new URLSearchParams(location.search);
+let restored = false;
+if (params.get("q")) {
+  input.value = params.get("q");
+  restored = true;
 }
+for (const s of form.querySelectorAll("select[data-filter]")) {
+  const v = params.get(s.dataset.filter);
+  if (v && [...s.options].some((o) => o.value === v)) {
+    s.value = v;
+    restored = true;
+  }
+}
+if (restored) run();

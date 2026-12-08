@@ -14,6 +14,23 @@ const filters = Object.entries(options).map(([k, set]) => {
   return [k, vs];
 });
 const description = "Recipes from Keith Crawford's kitchen, written as standard recipe text: search, cook, print and share. Free to use under CC BY-SA 4.0.";
+// Shortcuts into the filters: the most-used values, each a button that sets one filter.
+const CATEGORIES = [
+  ["Time", "30 min or less", "Quick"],
+  ["Method", "One pot", "One pot"],
+  ["Method", "Sheet pan", "Sheet pan"],
+  ["Method", "Make ahead", "Make ahead"],
+  ["Meal", "Breakfast", "Breakfast"],
+  ["Meal", "Side", "Sides"],
+  ["Meal", "Dessert", "Desserts"],
+  ["Meal", "Snack", "Snacks"],
+  ["Protein", "Chicken breast", "Chicken"],
+  ["Protein", "Ground beef", "Ground beef"],
+  ["Cuisine", "Southern", "Southern"],
+  ["Cuisine", "Tex mex", "Tex-Mex"],
+  ["Cuisine", "Italian", "Italian"],
+].filter(([k, v]) => options[k]?.has(v));
+const NEWEST = 12;
 ---
 <Base title="Recipes" description={description} path="/">
   <script slot="head" is:inline type="module" src="/js/search.js"></script>
@@ -23,6 +40,9 @@ const description = "Recipes from Keith Crawford's kitchen, written as standard 
     <form class="search" role="search" id="search">
       <label for="q" class="sr">Search recipes</label>
       <input id="q" name="q" type="search" placeholder="Search recipes, ingredients, methods" autocomplete="off" spellcheck="false">
+      <div class="cats" role="group" aria-label="Browse by category">
+        {CATEGORIES.map(([k, v, text]) => <button type="button" data-facet={k} data-value={v} aria-pressed="false">{text}</button>)}
+      </div>
       <details class="filters">
         <summary>Filters</summary>
         <div class="filter-grid">
@@ -43,7 +63,7 @@ const description = "Recipes from Keith Crawford's kitchen, written as standard 
     <section id="newest" aria-labelledby="newest-h">
       <h2 id="newest-h">Newest</h2>
       <ol class="results">
-        {recipes.map((r) => (
+        {recipes.slice(0, NEWEST).map((r) => (
           <li>
             <a href={`/recipes/${r.slug}/`}>{r.name}</a>
             {r.description && <p>{fractions(r.description)}</p>}
@@ -51,6 +71,7 @@ const description = "Recipes from Keith Crawford's kitchen, written as standard 
           </li>
         ))}
       </ol>
+      <p class="all-link"><a href="/recipes/">All {recipes.length} recipes, A to Z →</a></p>
     </section>
   </main>
 </Base>

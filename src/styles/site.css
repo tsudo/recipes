@@ -9,12 +9,26 @@
 .site-header { max-width: 760px; margin: 0 auto; padding: 18px 20px 0; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 .site-header .brand { font-family: var(--serif); font-weight: 600; font-size: 1.35rem; color: var(--accent); text-decoration: none; }
 .site-header .byline { color: var(--mute); font-size: .85rem; }
+.site-nav { margin-left: auto; display: flex; gap: 14px; font-size: .85rem; }
+.site-nav a { color: var(--soft); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
+.site-nav a:hover { color: var(--accent); }
+.site-nav .ic { width: 1em; height: 1em; }
 
 /* ---------------------------------------------------------------- home and search */
 .home h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(2rem, 7vw, 2.8rem); color: var(--accent); margin: 0 0 8px; }
 .home h2 { font-size: .9rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 28px 0 8px; }
 .search input[type="search"] { width: 100%; font: inherit; font-size: 1.05rem; padding: 12px 14px; border: 1.5px solid var(--rule); border-radius: 8px; background: var(--paper); color: var(--ink); }
 .search input[type="search"]:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.cats { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.cats button { font: inherit; font-size: .88rem; padding: 7px 14px; border: 1px solid var(--rule); border-radius: 999px; background: var(--paper); color: var(--ink); cursor: pointer; }
+.cats button:hover { border-color: var(--accent); color: var(--accent); }
+.cats button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.cats button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+.all-link { margin: 16px 0 0; }
+.all-link a { font-weight: 600; text-decoration: none; }
+.all-link a:hover { text-decoration: underline; }
+.letters { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 12px 0 0; font-weight: 600; }
+.letters a { text-decoration: none; }
 .filters { margin: 10px 0 0; }
 .filters summary { cursor: pointer; color: var(--soft); font-size: .9rem; }
 .filter-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5em, 1fr)); gap: 10px 14px; margin-top: 10px; }
@@ -27,7 +41,7 @@
 .results a:hover { text-decoration: underline; }
 .results p { margin: 3px 0 2px; color: var(--soft); font-size: .95rem; }
 .results mark { background: color-mix(in srgb, var(--gold) 30%, transparent); color: inherit; }
-.results .meta { color: var(--mute); font-size: .8rem; }
+.results .meta { display: block; color: var(--mute); font-size: .8rem; }
 
 /* ---------------------------------------------------------------- recipe tools */
 .tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 14px; }
