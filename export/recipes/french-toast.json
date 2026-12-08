@@ -1,0 +1,187 @@
+{
+  "name": "French Toast",
+  "slug": "french-toast",
+  "description": "Thick slices of bread dipped in a vanilla-cinnamon egg custard and cooked in butter until golden.",
+  "serves": 2,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 8,
+    "total_time_min": 15,
+    "active_time_min": 15
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop"
+  ],
+  "cuisine": "breakfast",
+  "meal_type": [
+    "breakfast",
+    "dinner"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "thick bread (Texas toast, brioche, or challah)",
+      "qty": "4 slices",
+      "prep": "slightly stale works best",
+      "display": "4 slices thick bread (Texas toast, brioche, or challah), slightly stale works best",
+      "qty_num": 4.0,
+      "qty_unit": "slices",
+      "scalable": true
+    },
+    {
+      "item": "eggs",
+      "qty": "2 large",
+      "display": "2 large eggs",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "1/2 cup",
+      "display": "1/2 cup milk",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "vanilla extract",
+      "qty": "1 tsp",
+      "display": "1 tsp vanilla extract",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "ground cinnamon",
+      "qty": "1/2 tsp",
+      "display": "1/2 tsp ground cinnamon",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "pinch",
+      "display": "pinch salt",
+      "scalable": false
+    },
+    {
+      "item": "sugar",
+      "qty": "1 tbsp",
+      "optional": true,
+      "display": "1 tbsp sugar (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1-2 tbsp",
+      "prep": "for the pan, plus more to serve",
+      "display": "1-2 tbsp butter, for the pan, plus more to serve",
+      "scalable": false
+    },
+    {
+      "item": "maple syrup",
+      "qty": "to serve",
+      "display": "to serve maple syrup",
+      "scalable": false
+    },
+    {
+      "item": "powdered sugar",
+      "qty": "to serve",
+      "optional": true,
+      "display": "to serve powdered sugar (optional)",
+      "scalable": false
+    },
+    {
+      "item": "fresh fruit",
+      "qty": "to serve",
+      "optional": true,
+      "display": "to serve fresh fruit (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "For the custard, whisk the eggs, milk, vanilla, cinnamon, salt and sugar in a shallow bowl until evenly blended."
+    },
+    {
+      "step": 2,
+      "text": "Melt the butter in a skillet over medium heat until it foams, about 1 minute."
+    },
+    {
+      "step": 3,
+      "text": "Dip each slice in the custard for a few seconds per side; soaking longer makes it fall apart."
+    },
+    {
+      "step": 4,
+      "text": "Cook until golden brown on both sides and set in the center with no wet custard, 160°F (71°C), 3 to 4 minutes per side."
+    },
+    {
+      "step": 5,
+      "text": "Serve hot with butter, syrup and any toppings."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium heat · 3–4 min per side",
+    "done_when": "Golden brown and cooked through, no wet custard in the center",
+    "gear": "skillet or cast iron, shallow bowl"
+  },
+  "cook_stages": [
+    {
+      "stage": "Melt butter",
+      "heat": "Skillet, medium",
+      "time": "~1 min",
+      "done_when": "Foaming, not browned"
+    },
+    {
+      "stage": "Cook side 1",
+      "heat": "Skillet, medium",
+      "time": "3–4 min",
+      "done_when": "Golden brown"
+    },
+    {
+      "stage": "Cook side 2",
+      "heat": "Skillet, medium",
+      "time": "3–4 min",
+      "done_when": "Golden, center set"
+    }
+  ],
+  "tips": [
+    "Slightly stale bread absorbs the custard without turning soggy.",
+    "A few seconds per side is enough; oversoaked bread breaks apart in the pan."
+  ],
+  "variations": [
+    "Use half milk and half heavy cream for a richer custard.",
+    "Add a pinch of nutmeg with the cinnamon."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/french-toast/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "15 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "eggs",
+    "wheat"
+  ],
+  "safety": [
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

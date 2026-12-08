@@ -1,0 +1,213 @@
+{
+  "name": "Tomato Cucumber Salad",
+  "slug": "tomato-cucumber-salad",
+  "description": "A quick no-cook salad of tomatoes, cucumber and red onion in a simple oil-and-vinegar dressing, with optional herbs, feta or avocado.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 0,
+    "total_time_min": 10,
+    "rest_time_min": 15
+  },
+  "cuisine": "american",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "tomatoes",
+    "cucumber",
+    "red-onion"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "summer"
+  },
+  "ingredients": [
+    {
+      "item": "tomatoes",
+      "qty": "2-3 medium",
+      "group": "Salad",
+      "prep": "diced or cut into wedges",
+      "display": "2-3 medium tomatoes, diced or cut into wedges",
+      "scalable": false
+    },
+    {
+      "item": "cucumber",
+      "qty": "1 large",
+      "group": "Salad",
+      "prep": "sliced or diced; English cucumbers work best",
+      "display": "1 large cucumber, sliced or diced; English cucumbers work best",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "red onion",
+      "qty": "1/4",
+      "group": "Salad",
+      "prep": "thinly sliced",
+      "display": "1/4 red onion, thinly sliced",
+      "qty_num": 0.25,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "group": "Dressing",
+      "display": "2 tbsp olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "red wine vinegar",
+      "qty": "1 tbsp",
+      "group": "Dressing",
+      "prep": "or apple cider vinegar",
+      "display": "1 tbsp red wine vinegar, or apple cider vinegar",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "1/2 tsp",
+      "group": "Dressing",
+      "display": "1/2 tsp kosher salt",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/4 tsp",
+      "group": "Dressing",
+      "display": "1/4 tsp black pepper",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "sugar",
+      "qty": "1/2 tsp",
+      "group": "Dressing",
+      "optional": true,
+      "prep": "balances the acidity",
+      "display": "1/2 tsp sugar, balances the acidity (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh parsley",
+      "qty": "1 tbsp",
+      "group": "Optional add-ins",
+      "optional": true,
+      "prep": "chopped",
+      "display": "1 tbsp fresh parsley, chopped (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "fresh dill",
+      "qty": "1 tbsp",
+      "group": "Optional add-ins",
+      "optional": true,
+      "prep": "chopped",
+      "display": "1 tbsp fresh dill, chopped (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "feta cheese",
+      "qty": "1/2 cup",
+      "group": "Optional add-ins",
+      "optional": true,
+      "prep": "crumbled",
+      "display": "1/2 cup feta cheese, crumbled (optional)",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "avocado",
+      "qty": "1",
+      "group": "Optional add-ins",
+      "optional": true,
+      "display": "1 avocado (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Rinse the tomatoes and cucumber, then cut them and the onion as listed."
+    },
+    {
+      "step": 2,
+      "text": "Put the vegetables in a large bowl."
+    },
+    {
+      "step": 3,
+      "text": "Whisk the oil, vinegar, salt, pepper and sugar together in a small bowl."
+    },
+    {
+      "step": 4,
+      "text": "Pour the dressing over the vegetables and toss gently."
+    },
+    {
+      "step": 5,
+      "text": "Taste and adjust the seasoning."
+    },
+    {
+      "step": 6,
+      "text": "Serve right away, or refrigerate 15 to 30 minutes first."
+    }
+  ],
+  "cook_card": {
+    "headline": "No-cook · Optional chill 15–30 min",
+    "done_when": "Vegetables evenly dressed; seasoning tastes right",
+    "gear": "cutting board + knife, bowl"
+  },
+  "cook_stages": [
+    {
+      "stage": "Chill (optional)",
+      "heat": "—",
+      "time": "15–30 min",
+      "done_when": "Cold; dressing soaked in"
+    }
+  ],
+  "tips": [
+    "English cucumbers have fewer seeds and less water, so the salad stays crisper.",
+    "The salad gives off liquid as it stands; drain leftovers before serving them again.",
+    "A little crumbled feta gives it a Mediterranean feel."
+  ],
+  "variations": [
+    "Mediterranean: add crumbled feta and kalamata olives.",
+    "Main-dish salad: use a lemon-oregano dressing in place of the vinegar dressing and add chopped romaine and grilled chicken.",
+    "Add diced avocado for a richer, heartier side."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/tomato-cucumber-salad/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "10 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

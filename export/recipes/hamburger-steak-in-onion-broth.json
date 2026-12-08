@@ -1,0 +1,258 @@
+{
+  "name": "Hamburger Steak in Onion Broth",
+  "slug": "hamburger-steak-in-onion-broth",
+  "description": "Seasoned ground beef patties seared to a dark crust in cast iron, then simmered covered in a thin onion and beef broth until tender.",
+  "serves": 5,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 30,
+    "total_time_min": 50,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "ground-beef"
+  ],
+  "main_veg": [
+    "onion"
+  ],
+  "tags": [
+    "freezer-friendly",
+    "lunch",
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "ground beef",
+      "qty": "2 lb",
+      "prep": "thawed; 88/12 stays tender thanks to the bread crumb paste",
+      "display": "2 lb ground beef, thawed; 88/12 stays tender thanks to the bread crumb paste",
+      "qty_num": 2.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "bread crumbs",
+      "qty": "1/3 cup",
+      "prep": "plain or Italian",
+      "display": "1/3 cup bread crumbs, plain or Italian",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "milk",
+      "qty": "3 tbsp",
+      "prep": "to soak the bread crumbs",
+      "display": "3 tbsp milk, to soak the bread crumbs",
+      "qty_num": 3.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "eggs",
+      "qty": "1",
+      "display": "1 eggs",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "worcestershire sauce",
+      "qty": "2 tbsp",
+      "prep": "divided: 1 tbsp in the patties, 1 tbsp in the broth",
+      "display": "2 tbsp worcestershire sauce, divided: 1 tbsp in the patties, 1 tbsp in the broth",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1 1/2 tsp",
+      "display": "1 1/2 tsp salt",
+      "qty_num": 1.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1 tsp",
+      "display": "1 tsp garlic powder",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "onion powder",
+      "qty": "1 tsp",
+      "display": "1 tsp onion powder",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "3/4 tsp",
+      "display": "3/4 tsp black pepper",
+      "qty_num": 0.75,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "avocado oil",
+      "qty": "1 tbsp",
+      "prep": "or another oil for high heat; not olive oil",
+      "display": "1 tbsp avocado oil, or another oil for high heat; not olive oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "yellow onion",
+      "qty": "1 large",
+      "prep": "white works too; halved and sliced into thin half-moons",
+      "display": "1 large yellow onion, white works too; halved and sliced into thin half-moons",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "garlic",
+      "qty": "2 cloves",
+      "prep": "minced",
+      "display": "2 cloves garlic, minced",
+      "qty_num": 2.0,
+      "qty_unit": "cloves",
+      "scalable": true
+    },
+    {
+      "item": "beef broth",
+      "qty": "2 1/2 cups",
+      "display": "2 1/2 cups beef broth",
+      "qty_num": 2.5,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "soy sauce",
+      "qty": "1 tsp",
+      "display": "1 tsp soy sauce",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Stir the bread crumbs and milk together in a large bowl and let them stand 2 minutes, until they form a paste. Stir in the egg, 1 tbsp Worcestershire, the salt, garlic powder, onion powder and pepper."
+    },
+    {
+      "step": 2,
+      "text": "Add the beef and mix by hand only until it holds together; overmixing makes tough patties. Form 5 oval patties about ¾ inch thick and press a shallow dimple into the center of each with your thumb so they stay flat as they cook."
+    },
+    {
+      "step": 3,
+      "text": "Slice the onion into thin half-moons and mince the garlic. Heat the oil in a cast-iron skillet over medium-high until it shimmers and just begins to smoke, about 4 minutes. Turn on the vent fan."
+    },
+    {
+      "step": 4,
+      "text": "Sear the patties in two batches, 3 then 2, so the pan stays hot. Leave each side undisturbed for 3 minutes, until a dark brown crust forms with some black at the edges. The centers will still be raw. Set them on a plate."
+    },
+    {
+      "step": 5,
+      "text": "Lower the heat to medium. Cook the onion in the fat left in the pan, stirring now and then, until soft and golden at the edges, 5 to 6 minutes. Add the garlic and stir 30 seconds."
+    },
+    {
+      "step": 6,
+      "text": "Add the broth, the remaining 1 tbsp Worcestershire and the soy sauce. Deglaze: scrape the browned bits from the bottom of the pan into the liquid with a wooden spoon, since that is where the flavor is. Leave out flour; this stays a thin broth, not a gravy."
+    },
+    {
+      "step": 7,
+      "text": "Return the patties and any juices from the plate; the broth should reach about halfway up their sides. Bring to a simmer, cover, turn the heat to low and cook 10 to 12 minutes, turning the patties once halfway."
+    },
+    {
+      "step": 8,
+      "text": "From 10 minutes on, check the center of a patty: it is done at 160°F (71°C). Take the pan off the heat and let the patties stand in the broth, covered, 5 minutes. Serve with the onions and a ladle of broth over each."
+    }
+  ],
+  "cook_card": {
+    "headline": "Cast iron, medium-high · Sear 3 min a side · Simmer covered on low 10–12 min · Rest 5 min",
+    "done_when": "160°F (71°C) in the middle of a patty; dark crust, tender enough to cut with a fork",
+    "gear": "12-inch cast iron skillet with a lid (or a sheet pan as a lid) + meat thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Sear patties",
+      "heat": "Cast iron, medium-high",
+      "time": "3 min a side, two batches",
+      "done_when": "Dark brown crust; still raw in the middle"
+    },
+    {
+      "stage": "Cook onion",
+      "heat": "Cast iron, medium",
+      "time": "5–6 min",
+      "done_when": "Soft, golden at the edges"
+    },
+    {
+      "stage": "Simmer in broth",
+      "heat": "Cast iron, low, covered",
+      "time": "10–12 min",
+      "done_when": "160°F (71°C) in the middle"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min, covered",
+      "done_when": "Juices settled; serve with broth"
+    }
+  ],
+  "tips": [
+    "The crust needs a hot, uncrowded pan and patties left alone. If they steam instead of sizzle, the pan is too full or not hot enough.",
+    "The covered simmer is what makes them tender, so give it the full time.",
+    "To pack ahead, put one patty in each container with onions and ¼ cup broth over it so it reheats moist. Keeps 4 days in the fridge; microwave covered about 2 minutes.",
+    "If the skillet has no lid, lay a sheet pan over the top."
+  ],
+  "variations": [
+    "For a thicker gravy, stir 2 tsp cornstarch into 2 tbsp cold water and add it for the last 2 minutes of the simmer.",
+    "Add 8 oz sliced mushrooms with the onion.",
+    "80/20 ground beef gives a richer broth; spoon off some of the fat before adding the broth."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-11-15",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/hamburger-steak-in-onion-broth/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "50 min",
+  "time_bucket": "30 to 60 min",
+  "contains": [
+    "milk",
+    "eggs",
+    "fish",
+    "wheat",
+    "soybeans"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C).",
+    "Cook egg dishes to 160°F (71°C)."
+  ]
+}

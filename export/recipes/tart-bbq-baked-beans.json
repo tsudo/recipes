@@ -1,0 +1,196 @@
+{
+  "name": "Tart BBQ Baked Beans with Ground Beef",
+  "slug": "tart-bbq-baked-beans",
+  "description": "Canned baked beans baked with browned ground beef, a vinegar-forward barbecue sauce, mustard and Worcestershire for a tart, savory side rather than a sweet one.",
+  "serves": 12,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 50,
+    "total_time_min": 65,
+    "rest_time_min": 0
+  },
+  "equipment": [
+    "oven-standard",
+    "baking-dish",
+    "sheet-pan",
+    "cast-iron-skillet",
+    "stovetop"
+  ],
+  "cuisine": "bbq",
+  "meal_type": [
+    "side"
+  ],
+  "proteins": [
+    "ground-beef"
+  ],
+  "tags": [
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "ground beef",
+      "qty": "1/2 lb",
+      "prep": "thawed; or ½ lb already browned",
+      "display": "1/2 lb ground beef, thawed; or ½ lb already browned",
+      "qty_num": 0.5,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "baked beans",
+      "qty": "3 cans (28 oz)",
+      "prep": "original style, undrained",
+      "display": "3 cans (28 oz) baked beans, original style, undrained",
+      "qty_num": 3.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "BBQ sauce",
+      "qty": "1/2 cup",
+      "prep": "tart and vinegar-forward, not a sweet one",
+      "display": "1/2 cup BBQ sauce, tart and vinegar-forward, not a sweet one",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "yellow mustard",
+      "qty": "2 tbsp",
+      "display": "2 tbsp yellow mustard",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "worcestershire sauce",
+      "qty": "1 tbsp",
+      "display": "1 tbsp worcestershire sauce",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "cider vinegar",
+      "qty": "1 tbsp",
+      "prep": "stirred in at the end so the tang doesn't bake off",
+      "display": "1 tbsp cider vinegar, stirred in at the end so the tang doesn't bake off",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "salt",
+      "qty": "1/4 tsp",
+      "prep": "for the beef",
+      "display": "1/4 tsp salt, for the beef",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "1/4 tsp",
+      "prep": "for the beef",
+      "display": "1/4 tsp black pepper, for the beef",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "brown sugar",
+      "qty": "1 tbsp",
+      "optional": true,
+      "prep": "only if the beans taste too sharp near the end",
+      "display": "1 tbsp brown sugar, only if the beans taste too sharp near the end (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C) with a rack in the middle. Set a disposable 9x13 foil pan on a sheet pan so it doesn't buckle when lifted."
+    },
+    {
+      "step": 2,
+      "text": "Brown the beef with the salt and pepper in a skillet over medium-high, breaking it into small crumbles, until no pink remains, 160°F (71°C), 5 to 6 minutes. Tilt the pan and spoon off the fat. Skip this step if the beef is already cooked."
+    },
+    {
+      "step": 3,
+      "text": "Empty the beans and their sauce into the 9x13 pan. Stir in the barbecue sauce, mustard, Worcestershire and beef until evenly colored. Hold back the vinegar and brown sugar for now."
+    },
+    {
+      "step": 4,
+      "text": "Bake uncovered 40 minutes while the sauce reduces. Check at 30 minutes: if it is already as thick as you like, lay foil loosely over the top for the remaining time to stop the reduction."
+    },
+    {
+      "step": 5,
+      "text": "Stir in the vinegar and taste; add the brown sugar only if it is too sharp. Bake 10 minutes more, until bubbling across the top with a thick, darker sauce at the edges. Rest 5 to 10 minutes before serving; it thickens as it stands."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 350°F (175°C) · Bake uncovered 40 min · Stir in vinegar and taste · Bake 10 min more",
+    "done_when": "Bubbling across the top; sauce thick and darker at the edges",
+    "gear": "9x13 baking dish or foil pan on a sheet pan + skillet for the beef"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown beef",
+      "heat": "Skillet, medium-high",
+      "time": "5–6 min",
+      "done_when": "No pink left; fat spooned off"
+    },
+    {
+      "stage": "Bake",
+      "heat": "Oven 350°F (175°C), uncovered",
+      "time": "40 min; check at 30",
+      "done_when": "Sauce starting to thicken; foil over the top if it is already thick"
+    },
+    {
+      "stage": "Finish",
+      "heat": "Oven 350°F (175°C), uncovered",
+      "time": "10 min",
+      "done_when": "Bubbling across the top; thick at the edges"
+    }
+  ],
+  "tips": [
+    "Canned baked beans already carry plenty of sugar, so the mustard and vinegar balance them and the brown sugar stays out unless the taste test calls for it.",
+    "Added sugar and too long uncovered are what turn baked beans syrupy. The foil at 30 minutes stops the reduction once the sauce is thick enough.",
+    "Three 28 oz cans fill a 9x13 pan about 1½ inches deep, enough for a cookout. For a small batch, use 1 can with 3 tbsp barbecue sauce, 2 tsp mustard and 1 tsp vinegar in a small baking dish and bake 30 minutes.",
+    "To carry it somewhere, bake in a foil pan, let it stand 10 minutes, then add the lid. A cardboard lid goes on after baking, never in the oven.",
+    "Keeps 4 days in the fridge and reheats well in the microwave."
+  ],
+  "variations": [
+    "Bacon: stir in ½ cup bacon pieces with the beef, or in place of it.",
+    "Slow cooker: stir everything together and cook on low 3 to 4 hours, with the lid tilted for the last hour so it thickens.",
+    "Sweeter: add ¼ cup brown sugar at the start and use any barbecue sauce.",
+    "Smokier: add 1 tsp smoked paprika or a Memphis-style dry rub."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-11-17",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/tart-bbq-baked-beans/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "1 hr 5 min",
+  "time_bucket": "over 60 min",
+  "contains": [
+    "fish"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

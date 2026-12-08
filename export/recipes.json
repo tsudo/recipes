@@ -1,7 +1,7 @@
 {
   "export_version": 1,
   "site": "https://recipes.keithcrawford.me",
-  "count": 149,
+  "count": 160,
   "recipes": [
     {
       "name": "4-Layer Delight Dessert",
@@ -4541,6 +4541,175 @@
       ]
     },
     {
+      "name": "Biscuits and Sausage Gravy",
+      "slug": "biscuits-and-sausage-gravy",
+      "description": "Crumbled breakfast sausage simmered into a country gravy made from a packaged mix, ladled over split baked buttermilk biscuits.",
+      "serves": 6,
+      "cook_temp_f": 350,
+      "timing": {
+        "prep_time_min": 3,
+        "cook_time_min": 22,
+        "total_time_min": 25,
+        "active_time_min": 20
+      },
+      "equipment": [
+        "cast-iron-skillet",
+        "sheet-pan",
+        "oven-standard",
+        "stovetop"
+      ],
+      "cuisine": "southern",
+      "meal_type": [
+        "breakfast",
+        "dinner"
+      ],
+      "proteins": [
+        "pork-sausage"
+      ],
+      "classification": {
+        "difficulty": "easy",
+        "one_pot": false,
+        "sheet_pan": false,
+        "prep_ahead": false,
+        "season": "all"
+      },
+      "ingredients": [
+        {
+          "item": "breakfast sausage roll",
+          "qty": "1 roll (16 oz)",
+          "prep": "16 oz roll",
+          "display": "1 roll (16 oz) breakfast sausage roll, 16 oz roll",
+          "qty_num": 1.0,
+          "qty_unit": "roll",
+          "scalable": true
+        },
+        {
+          "item": "country sausage gravy mix",
+          "qty": "2 pouches (2.75 oz each)",
+          "prep": "2.75 oz pouches",
+          "display": "2 pouches (2.75 oz each) country sausage gravy mix, 2.75 oz pouches",
+          "qty_num": 2.0,
+          "qty_unit": "pouch",
+          "scalable": true
+        },
+        {
+          "item": "cold water",
+          "qty": "4 cups",
+          "prep": "2 cups per pouch",
+          "display": "4 cups cold water, 2 cups per pouch",
+          "qty_num": 4.0,
+          "qty_unit": "cups",
+          "scalable": true
+        },
+        {
+          "item": "refrigerated biscuits",
+          "qty": "2 cans (8 ct, 16.3 oz each)",
+          "prep": "8-count cans, Southern-style buttermilk",
+          "display": "2 cans (8 ct, 16.3 oz each) refrigerated biscuits, 8-count cans, Southern-style buttermilk",
+          "qty_num": 2.0,
+          "qty_unit": "can",
+          "scalable": false
+        },
+        {
+          "item": "black pepper",
+          "qty": "to taste",
+          "optional": true,
+          "display": "to taste black pepper (optional)",
+          "scalable": false
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "text": "Heat the oven to 350°F (175°C). Set a cast-iron skillet over medium heat."
+        },
+        {
+          "step": 2,
+          "text": "Crumble the sausage into the skillet and cook, breaking it up, until browned with no pink left, 160°F (71°C), 8 to 10 minutes. Leave the fat in the pan; it flavors the gravy."
+        },
+        {
+          "step": 3,
+          "text": "Arrange the 16 biscuits on a sheet pan and bake until golden brown, 13 to 17 minutes."
+        },
+        {
+          "step": 4,
+          "text": "While they bake, whisk both pouches of gravy mix into 4 cups cold water until no lumps remain. Starting with cold water is what keeps it smooth."
+        },
+        {
+          "step": 5,
+          "text": "Pour the mixture over the sausage and bring it to a boil over medium-high, stirring often, about 5 minutes."
+        },
+        {
+          "step": 6,
+          "text": "Lower the heat and simmer 1 minute, until the gravy coats a spoon; it keeps thickening as it stands. Season with pepper."
+        },
+        {
+          "step": 7,
+          "text": "Split the biscuits, ladle the gravy over them and serve with hash browns."
+        }
+      ],
+      "cook_card": {
+        "headline": "Skillet, medium · Brown sausage 8–10 min · Gravy boil, then simmer 1 min",
+        "done_when": "Gravy coats a spoon; biscuits golden",
+        "gear": "Cast-iron skillet + sheet pan"
+      },
+      "cook_stages": [
+        {
+          "stage": "Brown sausage",
+          "heat": "Skillet, medium",
+          "time": "8–10 min",
+          "done_when": "No pink; 160°F (71°C)"
+        },
+        {
+          "stage": "Bake biscuits",
+          "heat": "Oven 350°F (175°C)",
+          "time": "13–17 min",
+          "done_when": "Golden brown"
+        },
+        {
+          "stage": "Boil gravy",
+          "heat": "Skillet, medium-high",
+          "time": "~5 min",
+          "done_when": "Boiling and thickening"
+        },
+        {
+          "stage": "Simmer",
+          "heat": "Skillet, low",
+          "time": "1 min",
+          "done_when": "Coats a spoon"
+        }
+      ],
+      "tips": [
+        "Put hash brown patties in the oven or air fryer alongside the biscuits so everything finishes together.",
+        "If the gravy turns too thick as it stands, loosen it with a splash of water."
+      ],
+      "variations": [
+        "Use a peppered country gravy mix for a peppery gravy.",
+        "Add a pinch of red pepper flakes to the sausage for heat."
+      ],
+      "provenance": {
+        "credit": "inspired",
+        "source_name": "Pioneer Brand",
+        "source_urls": [
+          "https://pioneerbrand.com/portfolio-posts/country-sausage-gravy-mix/"
+        ],
+        "created": "2026-10-05",
+        "updated": "2026-12-06"
+      },
+      "export_version": 1,
+      "url": "https://recipes.keithcrawford.me/recipes/biscuits-and-sausage-gravy/",
+      "license": "CC BY-SA 4.0",
+      "credit_line": "Inspired by Pioneer Brand",
+      "total_text": "25 min",
+      "time_bucket": "30 min or less",
+      "contains": [
+        "wheat"
+      ],
+      "safety": [
+        "Cook ground meat to 160°F (71°C)."
+      ]
+    },
+    {
       "name": "Black Bean and Butternut Squash Enchilada Casserole",
       "slug": "black-bean-butternut-squash-enchilada-casserole",
       "description": "Flour tortillas rolled around roasted butternut squash, black beans and cheddar, baked under enchilada sauce and more cheese.",
@@ -6745,6 +6914,150 @@
       "safety": [
         "Cook poultry to 165°F (74°C)."
       ]
+    },
+    {
+      "name": "Buttermilk Pancakes",
+      "slug": "buttermilk-pancakes",
+      "description": "Buttermilk pancakes from a complete just-add-water mix, cooked in a buttered skillet and held warm in a low oven.",
+      "serves": 3,
+      "timing": {
+        "prep_time_min": 5,
+        "cook_time_min": 25,
+        "total_time_min": 30,
+        "active_time_min": 30
+      },
+      "equipment": [
+        "cast-iron-skillet",
+        "stovetop",
+        "oven-standard"
+      ],
+      "cuisine": "breakfast",
+      "meal_type": [
+        "breakfast",
+        "dinner"
+      ],
+      "classification": {
+        "difficulty": "easy",
+        "one_pot": true,
+        "sheet_pan": false,
+        "prep_ahead": false,
+        "season": "all"
+      },
+      "ingredients": [
+        {
+          "item": "buttermilk pancake mix",
+          "qty": "3 cups",
+          "prep": "complete mix (add water only)",
+          "display": "3 cups buttermilk pancake mix, complete mix (add water only)",
+          "qty_num": 3.0,
+          "qty_unit": "cups",
+          "scalable": true
+        },
+        {
+          "item": "water",
+          "qty": "2¼ cups",
+          "prep": "¾ cup per cup of mix",
+          "display": "2¼ cups water, ¾ cup per cup of mix",
+          "qty_num": 2.25,
+          "qty_unit": "cups",
+          "scalable": true
+        },
+        {
+          "item": "butter",
+          "qty": "1–2 tbsp",
+          "prep": "for the skillet",
+          "display": "1–2 tbsp butter, for the skillet",
+          "scalable": false
+        },
+        {
+          "item": "maple syrup",
+          "qty": "to serve",
+          "display": "to serve maple syrup",
+          "scalable": false
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "text": "Heat a cast-iron skillet over medium for 5 minutes, until a drop of water skitters across it. Set the oven to 200°F (95°C) to hold the finished pancakes."
+        },
+        {
+          "step": 2,
+          "text": "Whisk 3 cups mix with 2¼ cups water just until combined; a few small lumps are fine, and overmixing makes tough pancakes. Let the batter rest 2 minutes."
+        },
+        {
+          "step": 3,
+          "text": "Lightly butter the skillet and pour in ¼ cup batter per pancake, about 3 at a time."
+        },
+        {
+          "step": 4,
+          "text": "Cook until bubbles cover the top and the edges look dry, about 2 minutes. Flip and cook until golden underneath, 1 to 2 minutes more."
+        },
+        {
+          "step": 5,
+          "text": "Move the cooked pancakes to an ovenproof plate in the 200°F (95°C) oven. Cook the rest of the batter the same way, buttering the skillet before each batch."
+        },
+        {
+          "step": 6,
+          "text": "Serve warm with butter and maple syrup."
+        }
+      ],
+      "cook_card": {
+        "headline": "Skillet, medium · ~2 min, flip, 1–2 min",
+        "done_when": "Bubbles cover the top and edges look dry before the flip; golden both sides",
+        "gear": "Cast-iron skillet + oven at 200°F (95°C) to hold"
+      },
+      "cook_stages": [
+        {
+          "stage": "Preheat skillet",
+          "heat": "Skillet, medium",
+          "time": "5 min",
+          "done_when": "A drop of water skitters"
+        },
+        {
+          "stage": "Cook side 1",
+          "heat": "Skillet, medium",
+          "time": "~2 min",
+          "done_when": "Bubbles on top, edges dry"
+        },
+        {
+          "stage": "Cook side 2",
+          "heat": "Skillet, medium",
+          "time": "1–2 min",
+          "done_when": "Golden"
+        },
+        {
+          "stage": "Hold",
+          "heat": "Oven 200°F (95°C)",
+          "time": "until served",
+          "done_when": "All batches done"
+        }
+      ],
+      "tips": [
+        "Makes about 21 four-inch pancakes, 7 per person.",
+        "Treat the first batch as a test: if it browns before bubbles appear, lower the heat a little.",
+        "For waffles, most complete mixes call for 1 cup water per cup of mix; check the package."
+      ],
+      "variations": [
+        "Scatter blueberries or chocolate chips over each pancake right after pouring."
+      ],
+      "provenance": {
+        "credit": "inspired",
+        "source_name": "the pancake mix package directions",
+        "created": "2026-10-05",
+        "updated": "2026-12-06"
+      },
+      "export_version": 1,
+      "url": "https://recipes.keithcrawford.me/recipes/buttermilk-pancakes/",
+      "license": "CC BY-SA 4.0",
+      "credit_line": "Inspired by the pancake mix package directions",
+      "total_text": "30 min",
+      "time_bucket": "30 min or less",
+      "contains": [
+        "milk",
+        "wheat"
+      ],
+      "safety": []
     },
     {
       "name": "Carolina BBQ Pork Rub",
@@ -15042,6 +15355,193 @@
       ]
     },
     {
+      "name": "French Toast",
+      "slug": "french-toast",
+      "description": "Thick slices of bread dipped in a vanilla-cinnamon egg custard and cooked in butter until golden.",
+      "serves": 2,
+      "timing": {
+        "prep_time_min": 5,
+        "cook_time_min": 8,
+        "total_time_min": 15,
+        "active_time_min": 15
+      },
+      "equipment": [
+        "cast-iron-skillet",
+        "stovetop"
+      ],
+      "cuisine": "breakfast",
+      "meal_type": [
+        "breakfast",
+        "dinner"
+      ],
+      "classification": {
+        "difficulty": "easy",
+        "one_pot": true,
+        "sheet_pan": false,
+        "prep_ahead": false,
+        "season": "all"
+      },
+      "ingredients": [
+        {
+          "item": "thick bread (Texas toast, brioche, or challah)",
+          "qty": "4 slices",
+          "prep": "slightly stale works best",
+          "display": "4 slices thick bread (Texas toast, brioche, or challah), slightly stale works best",
+          "qty_num": 4.0,
+          "qty_unit": "slices",
+          "scalable": true
+        },
+        {
+          "item": "eggs",
+          "qty": "2 large",
+          "display": "2 large eggs",
+          "qty_num": 2.0,
+          "qty_unit": "count",
+          "scalable": true
+        },
+        {
+          "item": "milk",
+          "qty": "1/2 cup",
+          "display": "1/2 cup milk",
+          "qty_num": 0.5,
+          "qty_unit": "cup",
+          "scalable": true
+        },
+        {
+          "item": "vanilla extract",
+          "qty": "1 tsp",
+          "display": "1 tsp vanilla extract",
+          "qty_num": 1.0,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "ground cinnamon",
+          "qty": "1/2 tsp",
+          "display": "1/2 tsp ground cinnamon",
+          "qty_num": 0.5,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "salt",
+          "qty": "pinch",
+          "display": "pinch salt",
+          "scalable": false
+        },
+        {
+          "item": "sugar",
+          "qty": "1 tbsp",
+          "optional": true,
+          "display": "1 tbsp sugar (optional)",
+          "qty_num": 1.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "butter",
+          "qty": "1-2 tbsp",
+          "prep": "for the pan, plus more to serve",
+          "display": "1-2 tbsp butter, for the pan, plus more to serve",
+          "scalable": false
+        },
+        {
+          "item": "maple syrup",
+          "qty": "to serve",
+          "display": "to serve maple syrup",
+          "scalable": false
+        },
+        {
+          "item": "powdered sugar",
+          "qty": "to serve",
+          "optional": true,
+          "display": "to serve powdered sugar (optional)",
+          "scalable": false
+        },
+        {
+          "item": "fresh fruit",
+          "qty": "to serve",
+          "optional": true,
+          "display": "to serve fresh fruit (optional)",
+          "scalable": false
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "text": "For the custard, whisk the eggs, milk, vanilla, cinnamon, salt and sugar in a shallow bowl until evenly blended."
+        },
+        {
+          "step": 2,
+          "text": "Melt the butter in a skillet over medium heat until it foams, about 1 minute."
+        },
+        {
+          "step": 3,
+          "text": "Dip each slice in the custard for a few seconds per side; soaking longer makes it fall apart."
+        },
+        {
+          "step": 4,
+          "text": "Cook until golden brown on both sides and set in the center with no wet custard, 160°F (71°C), 3 to 4 minutes per side."
+        },
+        {
+          "step": 5,
+          "text": "Serve hot with butter, syrup and any toppings."
+        }
+      ],
+      "cook_card": {
+        "headline": "Skillet, medium heat · 3–4 min per side",
+        "done_when": "Golden brown and cooked through, no wet custard in the center",
+        "gear": "skillet or cast iron, shallow bowl"
+      },
+      "cook_stages": [
+        {
+          "stage": "Melt butter",
+          "heat": "Skillet, medium",
+          "time": "~1 min",
+          "done_when": "Foaming, not browned"
+        },
+        {
+          "stage": "Cook side 1",
+          "heat": "Skillet, medium",
+          "time": "3–4 min",
+          "done_when": "Golden brown"
+        },
+        {
+          "stage": "Cook side 2",
+          "heat": "Skillet, medium",
+          "time": "3–4 min",
+          "done_when": "Golden, center set"
+        }
+      ],
+      "tips": [
+        "Slightly stale bread absorbs the custard without turning soggy.",
+        "A few seconds per side is enough; oversoaked bread breaks apart in the pan."
+      ],
+      "variations": [
+        "Use half milk and half heavy cream for a richer custard.",
+        "Add a pinch of nutmeg with the cinnamon."
+      ],
+      "provenance": {
+        "credit": "none",
+        "created": "2026-09-25",
+        "updated": "2026-12-06"
+      },
+      "export_version": 1,
+      "url": "https://recipes.keithcrawford.me/recipes/french-toast/",
+      "license": "CC BY-SA 4.0",
+      "credit_line": null,
+      "total_text": "15 min",
+      "time_bucket": "30 min or less",
+      "contains": [
+        "milk",
+        "eggs",
+        "wheat"
+      ],
+      "safety": [
+        "Cook egg dishes to 160°F (71°C)."
+      ]
+    },
+    {
       "name": "Garlic Bread",
       "slug": "garlic-bread",
       "description": "A split Italian or French loaf spread with garlic-parsley butter and baked until the edges crisp, with an optional cheese topping.",
@@ -15936,6 +16436,229 @@
         "milk"
       ],
       "safety": []
+    },
+    {
+      "name": "Greek Chicken Salad",
+      "slug": "greek-chicken-salad",
+      "description": "A chopped romaine salad with tomatoes, cucumber, red onion, kalamata olives, feta and sliced grilled chicken, tossed in a lemon-oregano dressing.",
+      "serves": 4,
+      "timing": {
+        "prep_time_min": 15,
+        "cook_time_min": 0,
+        "total_time_min": 15
+      },
+      "equipment": [
+        "air-fryer"
+      ],
+      "cuisine": "mediterranean",
+      "meal_type": [
+        "dinner",
+        "lunch"
+      ],
+      "proteins": [
+        "chicken"
+      ],
+      "main_veg": [
+        "romaine",
+        "cucumber",
+        "tomatoes"
+      ],
+      "tags": [
+        "lunch"
+      ],
+      "classification": {
+        "difficulty": "easy",
+        "one_pot": false,
+        "sheet_pan": false,
+        "prep_ahead": true,
+        "season": "summer"
+      },
+      "ingredients": [
+        {
+          "item": "romaine",
+          "qty": "1 head",
+          "group": "Salad",
+          "prep": "chopped",
+          "display": "1 head romaine, chopped",
+          "qty_num": 1.0,
+          "qty_unit": "head",
+          "scalable": false
+        },
+        {
+          "item": "grape tomatoes",
+          "qty": "~1 cup",
+          "group": "Salad",
+          "prep": "halved",
+          "display": "~1 cup grape tomatoes, halved",
+          "scalable": false
+        },
+        {
+          "item": "red (purple) onion",
+          "qty": "1/3",
+          "group": "Salad",
+          "prep": "thinly sliced",
+          "display": "1/3 red (purple) onion, thinly sliced",
+          "qty_num": 0.3333,
+          "qty_unit": "count",
+          "scalable": true
+        },
+        {
+          "item": "cucumber",
+          "qty": "1",
+          "group": "Salad",
+          "prep": "sliced or diced",
+          "display": "1 cucumber, sliced or diced",
+          "qty_num": 1.0,
+          "qty_unit": "count",
+          "scalable": true
+        },
+        {
+          "item": "kalamata olives",
+          "qty": "1/2 cup",
+          "group": "Salad",
+          "prep": "the salad depends on them; don't skip",
+          "display": "1/2 cup kalamata olives, the salad depends on them; don't skip",
+          "qty_num": 0.5,
+          "qty_unit": "cup",
+          "scalable": true
+        },
+        {
+          "item": "feta",
+          "qty": "4 oz",
+          "group": "Salad",
+          "prep": "crumbled",
+          "display": "4 oz feta, crumbled",
+          "qty_num": 4.0,
+          "qty_unit": "oz",
+          "scalable": true
+        },
+        {
+          "item": "pre-cooked grilled chicken",
+          "qty": "1 lb (about ⅓ of a 3 lb frozen bag, or one 16 oz package of refrigerated strips)",
+          "group": "Salad",
+          "prep": "fully cooked, sliced or pulled",
+          "display": "1 lb (about ⅓ of a 3 lb frozen bag, or one 16 oz package of refrigerated strips) pre-cooked grilled chicken, fully cooked, sliced or pulled",
+          "qty_num": 1.0,
+          "qty_unit": "lb",
+          "scalable": true
+        },
+        {
+          "item": "olive oil",
+          "qty": "1/3 cup",
+          "group": "Dressing",
+          "display": "1/3 cup olive oil",
+          "qty_num": 0.3333,
+          "qty_unit": "cup",
+          "scalable": true
+        },
+        {
+          "item": "lemon juice",
+          "qty": "2 tbsp",
+          "group": "Dressing",
+          "prep": "about ½ lemon",
+          "display": "2 tbsp lemon juice, about ½ lemon",
+          "qty_num": 2.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "dried oregano",
+          "qty": "1 tsp",
+          "group": "Dressing",
+          "display": "1 tsp dried oregano",
+          "qty_num": 1.0,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "garlic clove",
+          "qty": "1 small",
+          "group": "Dressing",
+          "prep": "grated, or ¼ tsp garlic powder",
+          "display": "1 small garlic clove, grated, or ¼ tsp garlic powder",
+          "qty_num": 1.0,
+          "qty_unit": "count",
+          "scalable": true
+        },
+        {
+          "item": "salt and black pepper",
+          "qty": "1/2 tsp salt, several grinds pepper",
+          "group": "Dressing",
+          "display": "1/2 tsp salt, several grinds pepper salt and black pepper",
+          "qty_num": 0.5,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "banana peppers",
+          "qty": "to serve",
+          "group": "To serve",
+          "optional": true,
+          "prep": "on the side",
+          "display": "to serve banana peppers, on the side (optional)",
+          "scalable": false
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "text": "Heat or thaw the cooked chicken as the package directs; if serving it warm, heat until it reaches 165°F (74°C). Slice or pull it into bite-size pieces."
+        },
+        {
+          "step": 2,
+          "text": "Layer the romaine, tomatoes, onion, cucumber and olives in a large bowl."
+        },
+        {
+          "step": 3,
+          "text": "Shake or whisk the dressing ingredients in a jar until the oil and lemon come together and look cloudy."
+        },
+        {
+          "step": 4,
+          "text": "Scatter the chicken and feta over the greens."
+        },
+        {
+          "step": 5,
+          "text": "Pour on the dressing just before serving, or pass it at the table, and toss gently until the leaves are coated."
+        }
+      ],
+      "cook_card": {
+        "headline": "No cook · Assemble ~15 min · Dress just before serving",
+        "done_when": "Dressing emulsified; salad dressed and tossed gently just before serving",
+        "gear": "large bowl, jar, cutting board + knife; air fryer for the pita side"
+      },
+      "cook_stages": [
+        {
+          "stage": "Warm or thaw chicken",
+          "heat": "Per package",
+          "time": "Per package",
+          "done_when": "Warmed or thawed; slice or pull into bite-size pieces"
+        }
+      ],
+      "tips": [
+        "One batch of dressing looks small but coats the whole salad; there is no need to double it.",
+        "Warm pita goes well alongside: brush one side with olive oil, air-fry at 375°F (190°C) for 3 to 4 minutes and cut into triangles."
+      ],
+      "variations": [
+        "Add cooked orzo, couscous or quinoa for a heartier bowl that holds up as a next-day lunch.",
+        "Use a mixed olive medley in place of the kalamatas."
+      ],
+      "provenance": {
+        "credit": "none",
+        "created": "2026-09-25",
+        "updated": "2026-12-06"
+      },
+      "export_version": 1,
+      "url": "https://recipes.keithcrawford.me/recipes/greek-chicken-salad/",
+      "license": "CC BY-SA 4.0",
+      "credit_line": null,
+      "total_text": "15 min",
+      "time_bucket": "30 min or less",
+      "contains": [
+        "milk"
+      ],
+      "safety": [
+        "Cook poultry to 165°F (74°C)."
+      ]
     },
     {
       "name": "Greek-Style Shrimp with Orzo and Feta",
@@ -16899,6 +17622,264 @@
       ],
       "safety": [
         "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes.",
+        "Cook egg dishes to 160°F (71°C)."
+      ]
+    },
+    {
+      "name": "Hamburger Steak in Onion Broth",
+      "slug": "hamburger-steak-in-onion-broth",
+      "description": "Seasoned ground beef patties seared to a dark crust in cast iron, then simmered covered in a thin onion and beef broth until tender.",
+      "serves": 5,
+      "timing": {
+        "prep_time_min": 15,
+        "cook_time_min": 30,
+        "total_time_min": 50,
+        "rest_time_min": 5
+      },
+      "equipment": [
+        "cast-iron-skillet",
+        "stovetop",
+        "meat-thermometer"
+      ],
+      "cuisine": "southern",
+      "meal_type": [
+        "dinner"
+      ],
+      "proteins": [
+        "ground-beef"
+      ],
+      "main_veg": [
+        "onion"
+      ],
+      "tags": [
+        "freezer-friendly",
+        "lunch",
+        "guest-friendly"
+      ],
+      "classification": {
+        "difficulty": "easy",
+        "one_pot": true,
+        "sheet_pan": false,
+        "prep_ahead": true,
+        "season": "all"
+      },
+      "ingredients": [
+        {
+          "item": "ground beef",
+          "qty": "2 lb",
+          "prep": "thawed; 88/12 stays tender thanks to the bread crumb paste",
+          "display": "2 lb ground beef, thawed; 88/12 stays tender thanks to the bread crumb paste",
+          "qty_num": 2.0,
+          "qty_unit": "lb",
+          "scalable": true
+        },
+        {
+          "item": "bread crumbs",
+          "qty": "1/3 cup",
+          "prep": "plain or Italian",
+          "display": "1/3 cup bread crumbs, plain or Italian",
+          "qty_num": 0.3333,
+          "qty_unit": "cup",
+          "scalable": true
+        },
+        {
+          "item": "milk",
+          "qty": "3 tbsp",
+          "prep": "to soak the bread crumbs",
+          "display": "3 tbsp milk, to soak the bread crumbs",
+          "qty_num": 3.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "eggs",
+          "qty": "1",
+          "display": "1 eggs",
+          "qty_num": 1.0,
+          "qty_unit": "count",
+          "scalable": true
+        },
+        {
+          "item": "worcestershire sauce",
+          "qty": "2 tbsp",
+          "prep": "divided: 1 tbsp in the patties, 1 tbsp in the broth",
+          "display": "2 tbsp worcestershire sauce, divided: 1 tbsp in the patties, 1 tbsp in the broth",
+          "qty_num": 2.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "salt",
+          "qty": "1 1/2 tsp",
+          "display": "1 1/2 tsp salt",
+          "qty_num": 1.5,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "garlic powder",
+          "qty": "1 tsp",
+          "display": "1 tsp garlic powder",
+          "qty_num": 1.0,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "onion powder",
+          "qty": "1 tsp",
+          "display": "1 tsp onion powder",
+          "qty_num": 1.0,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "black pepper",
+          "qty": "3/4 tsp",
+          "display": "3/4 tsp black pepper",
+          "qty_num": 0.75,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "avocado oil",
+          "qty": "1 tbsp",
+          "prep": "or another oil for high heat; not olive oil",
+          "display": "1 tbsp avocado oil, or another oil for high heat; not olive oil",
+          "qty_num": 1.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "yellow onion",
+          "qty": "1 large",
+          "prep": "white works too; halved and sliced into thin half-moons",
+          "display": "1 large yellow onion, white works too; halved and sliced into thin half-moons",
+          "qty_num": 1.0,
+          "qty_unit": "count",
+          "scalable": true
+        },
+        {
+          "item": "garlic",
+          "qty": "2 cloves",
+          "prep": "minced",
+          "display": "2 cloves garlic, minced",
+          "qty_num": 2.0,
+          "qty_unit": "cloves",
+          "scalable": true
+        },
+        {
+          "item": "beef broth",
+          "qty": "2 1/2 cups",
+          "display": "2 1/2 cups beef broth",
+          "qty_num": 2.5,
+          "qty_unit": "cups",
+          "scalable": true
+        },
+        {
+          "item": "soy sauce",
+          "qty": "1 tsp",
+          "display": "1 tsp soy sauce",
+          "qty_num": 1.0,
+          "qty_unit": "tsp",
+          "scalable": true
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "text": "Stir the bread crumbs and milk together in a large bowl and let them stand 2 minutes, until they form a paste. Stir in the egg, 1 tbsp Worcestershire, the salt, garlic powder, onion powder and pepper."
+        },
+        {
+          "step": 2,
+          "text": "Add the beef and mix by hand only until it holds together; overmixing makes tough patties. Form 5 oval patties about ¾ inch thick and press a shallow dimple into the center of each with your thumb so they stay flat as they cook."
+        },
+        {
+          "step": 3,
+          "text": "Slice the onion into thin half-moons and mince the garlic. Heat the oil in a cast-iron skillet over medium-high until it shimmers and just begins to smoke, about 4 minutes. Turn on the vent fan."
+        },
+        {
+          "step": 4,
+          "text": "Sear the patties in two batches, 3 then 2, so the pan stays hot. Leave each side undisturbed for 3 minutes, until a dark brown crust forms with some black at the edges. The centers will still be raw. Set them on a plate."
+        },
+        {
+          "step": 5,
+          "text": "Lower the heat to medium. Cook the onion in the fat left in the pan, stirring now and then, until soft and golden at the edges, 5 to 6 minutes. Add the garlic and stir 30 seconds."
+        },
+        {
+          "step": 6,
+          "text": "Add the broth, the remaining 1 tbsp Worcestershire and the soy sauce. Deglaze: scrape the browned bits from the bottom of the pan into the liquid with a wooden spoon, since that is where the flavor is. Leave out flour; this stays a thin broth, not a gravy."
+        },
+        {
+          "step": 7,
+          "text": "Return the patties and any juices from the plate; the broth should reach about halfway up their sides. Bring to a simmer, cover, turn the heat to low and cook 10 to 12 minutes, turning the patties once halfway."
+        },
+        {
+          "step": 8,
+          "text": "From 10 minutes on, check the center of a patty: it is done at 160°F (71°C). Take the pan off the heat and let the patties stand in the broth, covered, 5 minutes. Serve with the onions and a ladle of broth over each."
+        }
+      ],
+      "cook_card": {
+        "headline": "Cast iron, medium-high · Sear 3 min a side · Simmer covered on low 10–12 min · Rest 5 min",
+        "done_when": "160°F (71°C) in the middle of a patty; dark crust, tender enough to cut with a fork",
+        "gear": "12-inch cast iron skillet with a lid (or a sheet pan as a lid) + meat thermometer"
+      },
+      "cook_stages": [
+        {
+          "stage": "Sear patties",
+          "heat": "Cast iron, medium-high",
+          "time": "3 min a side, two batches",
+          "done_when": "Dark brown crust; still raw in the middle"
+        },
+        {
+          "stage": "Cook onion",
+          "heat": "Cast iron, medium",
+          "time": "5–6 min",
+          "done_when": "Soft, golden at the edges"
+        },
+        {
+          "stage": "Simmer in broth",
+          "heat": "Cast iron, low, covered",
+          "time": "10–12 min",
+          "done_when": "160°F (71°C) in the middle"
+        },
+        {
+          "stage": "Rest",
+          "heat": "—",
+          "time": "5 min, covered",
+          "done_when": "Juices settled; serve with broth"
+        }
+      ],
+      "tips": [
+        "The crust needs a hot, uncrowded pan and patties left alone. If they steam instead of sizzle, the pan is too full or not hot enough.",
+        "The covered simmer is what makes them tender, so give it the full time.",
+        "To pack ahead, put one patty in each container with onions and ¼ cup broth over it so it reheats moist. Keeps 4 days in the fridge; microwave covered about 2 minutes.",
+        "If the skillet has no lid, lay a sheet pan over the top."
+      ],
+      "variations": [
+        "For a thicker gravy, stir 2 tsp cornstarch into 2 tbsp cold water and add it for the last 2 minutes of the simmer.",
+        "Add 8 oz sliced mushrooms with the onion.",
+        "80/20 ground beef gives a richer broth; spoon off some of the fat before adding the broth."
+      ],
+      "provenance": {
+        "credit": "none",
+        "created": "2026-11-15",
+        "updated": "2026-12-06"
+      },
+      "export_version": 1,
+      "url": "https://recipes.keithcrawford.me/recipes/hamburger-steak-in-onion-broth/",
+      "license": "CC BY-SA 4.0",
+      "credit_line": null,
+      "total_text": "50 min",
+      "time_bucket": "30 to 60 min",
+      "contains": [
+        "milk",
+        "eggs",
+        "fish",
+        "wheat",
+        "soybeans"
+      ],
+      "safety": [
+        "Cook ground meat to 160°F (71°C).",
         "Cook egg dishes to 160°F (71°C)."
       ]
     },
@@ -20187,6 +21168,213 @@
       ]
     },
     {
+      "name": "Easy Mexican Street Corn (Elote)",
+      "slug": "mexican-street-corn-elote",
+      "description": "Mexican-style corn on the cob, boiled or grilled, then coated in a lime-chili sauce of mayonnaise and sour cream and finished with cotija.",
+      "serves": 4,
+      "timing": {
+        "prep_time_min": 5,
+        "cook_time_min": 10,
+        "total_time_min": 20,
+        "active_time_min": 10
+      },
+      "equipment": [
+        "stockpot",
+        "stovetop",
+        "grill",
+        "tongs"
+      ],
+      "cuisine": "mexican",
+      "meal_type": [
+        "side"
+      ],
+      "main_veg": [
+        "corn"
+      ],
+      "classification": {
+        "difficulty": "easy",
+        "one_pot": true,
+        "sheet_pan": false,
+        "prep_ahead": false,
+        "season": "summer"
+      },
+      "ingredients": [
+        {
+          "item": "corn on the cob",
+          "qty": "4 ears",
+          "group": "Corn",
+          "display": "4 ears corn on the cob",
+          "qty_num": 4.0,
+          "qty_unit": "ears",
+          "scalable": true
+        },
+        {
+          "item": "mayonnaise",
+          "qty": "2 tbsp",
+          "group": "Sauce",
+          "display": "2 tbsp mayonnaise",
+          "qty_num": 2.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "sour cream",
+          "qty": "2 tbsp",
+          "group": "Sauce",
+          "display": "2 tbsp sour cream",
+          "qty_num": 2.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "lime juice",
+          "qty": "1 tbsp",
+          "group": "Sauce",
+          "prep": "from about ½ lime",
+          "display": "1 tbsp lime juice, from about ½ lime",
+          "qty_num": 1.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "chili powder",
+          "qty": "1/2 tsp",
+          "group": "Sauce",
+          "display": "1/2 tsp chili powder",
+          "qty_num": 0.5,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "smoked paprika",
+          "qty": "1/2 tsp",
+          "group": "Sauce",
+          "display": "1/2 tsp smoked paprika",
+          "qty_num": 0.5,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "garlic powder",
+          "qty": "1/4 tsp",
+          "group": "Sauce",
+          "display": "1/4 tsp garlic powder",
+          "qty_num": 0.25,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "kosher salt",
+          "qty": "1/4 tsp",
+          "group": "Sauce",
+          "display": "1/4 tsp kosher salt",
+          "qty_num": 0.25,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "cotija cheese",
+          "qty": "1/4 cup",
+          "group": "Topping",
+          "prep": "crumbled; or finely grated Parmesan",
+          "display": "1/4 cup cotija cheese, crumbled; or finely grated Parmesan",
+          "qty_num": 0.25,
+          "qty_unit": "cup",
+          "scalable": true
+        },
+        {
+          "item": "cilantro",
+          "qty": "chopped, to taste",
+          "group": "Topping",
+          "optional": true,
+          "display": "chopped, to taste cilantro (optional)",
+          "scalable": false
+        },
+        {
+          "item": "lime wedges",
+          "qty": "1 lime",
+          "group": "Topping",
+          "prep": "for serving",
+          "display": "1 lime lime wedges, for serving",
+          "qty_num": 1.0,
+          "qty_unit": "lime",
+          "scalable": true
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "text": "Boil the corn in a stockpot of water until the kernels are bright and tender, 8 to 10 minutes. Or grill it over medium-high heat, turning, until lightly charred all over, about 10 minutes."
+        },
+        {
+          "step": 2,
+          "text": "While the corn cooks, stir the mayonnaise, sour cream, lime juice, chili powder, smoked paprika, garlic powder and salt together in a small bowl."
+        },
+        {
+          "step": 3,
+          "text": "Brush or spread the sauce over each ear while the corn is still hot."
+        },
+        {
+          "step": 4,
+          "text": "Sprinkle the cotija generously over the sauce."
+        },
+        {
+          "step": 5,
+          "text": "Scatter the cilantro over the top, if using, and serve with lime wedges."
+        }
+      ],
+      "cook_card": {
+        "headline": "Boil 8–10 min — or grill, medium-high, until lightly charred",
+        "done_when": "Kernels bright and tender; sauce while still hot",
+        "gear": "stockpot or grill, small bowl, brush",
+        "total_text": "15–20 min"
+      },
+      "cook_stages": [
+        {
+          "stage": "Boil corn",
+          "heat": "Stockpot, rolling boil",
+          "time": "8–10 min",
+          "done_when": "Kernels bright yellow, tender"
+        },
+        {
+          "stage": "or Grill corn",
+          "heat": "Grill, medium-high",
+          "time": "~10 min, turning",
+          "done_when": "Lightly charred all around"
+        },
+        {
+          "stage": "Sauce and top",
+          "heat": "—",
+          "time": "Immediately",
+          "done_when": "Corn still hot so the coating clings"
+        }
+      ],
+      "tips": [
+        "Sauce the corn while it is hot so the coating clings.",
+        "If you use Parmesan in place of cotija, grate it finely so it sticks."
+      ],
+      "variations": [
+        "Add a pinch of cayenne to the sauce for more heat.",
+        "Grill rather than boil for a charred, smoky version."
+      ],
+      "provenance": {
+        "credit": "none",
+        "created": "2026-09-25",
+        "updated": "2026-12-06"
+      },
+      "export_version": 1,
+      "url": "https://recipes.keithcrawford.me/recipes/mexican-street-corn-elote/",
+      "license": "CC BY-SA 4.0",
+      "credit_line": null,
+      "total_text": "20 min",
+      "time_bucket": "30 min or less",
+      "contains": [
+        "milk",
+        "eggs"
+      ],
+      "safety": []
+    },
+    {
       "name": "Mexican-Style Steak Burrito Bowls",
       "slug": "mexican-style-steak-burrito-bowls",
       "description": "Lime rice topped with chipotle-seasoned seared steak strips and a fresh tomato and scallion salsa.",
@@ -22268,6 +23456,217 @@
       ]
     },
     {
+      "name": "Pan-Seared Pork Chops",
+      "slug": "pan-sear-pork-chops",
+      "description": "Seasoned center-cut pork chops seared in a cast-iron skillet and basted with butter, garlic and herbs.",
+      "serves": 3,
+      "timing": {
+        "prep_time_min": 15,
+        "cook_time_min": 10,
+        "total_time_min": 30,
+        "rest_time_min": 5
+      },
+      "equipment": [
+        "cast-iron-skillet",
+        "stovetop"
+      ],
+      "cuisine": "american",
+      "meal_type": [
+        "dinner"
+      ],
+      "proteins": [
+        "pork-chops"
+      ],
+      "classification": {
+        "difficulty": "easy",
+        "one_pot": true,
+        "sheet_pan": false,
+        "prep_ahead": false,
+        "season": "all"
+      },
+      "ingredients": [
+        {
+          "item": "center-cut pork chops",
+          "qty": "2–4",
+          "prep": "¾ to 1 inch thick",
+          "display": "2–4 center-cut pork chops, ¾ to 1 inch thick",
+          "scalable": false
+        },
+        {
+          "item": "olive oil or neutral cooking oil",
+          "qty": "1 tbsp",
+          "display": "1 tbsp olive oil or neutral cooking oil",
+          "qty_num": 1.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "kosher salt",
+          "qty": "1 tsp",
+          "display": "1 tsp kosher salt",
+          "qty_num": 1.0,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "black pepper",
+          "qty": "½ tsp",
+          "display": "½ tsp black pepper",
+          "qty_num": 0.5,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "garlic powder",
+          "qty": "½ tsp",
+          "display": "½ tsp garlic powder",
+          "qty_num": 0.5,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "paprika",
+          "qty": "½ tsp",
+          "display": "½ tsp paprika",
+          "qty_num": 0.5,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "butter",
+          "qty": "1 tbsp",
+          "display": "1 tbsp butter",
+          "qty_num": 1.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "garlic cloves",
+          "qty": "2",
+          "optional": true,
+          "prep": "smashed",
+          "display": "2 garlic cloves, smashed (optional)",
+          "qty_num": 2.0,
+          "qty_unit": "count",
+          "scalable": true
+        },
+        {
+          "item": "fresh rosemary or thyme",
+          "qty": "as desired",
+          "optional": true,
+          "display": "as desired fresh rosemary or thyme (optional)",
+          "scalable": false
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "text": "Pat the chops dry with paper towels."
+        },
+        {
+          "step": 2,
+          "text": "Season both sides with the salt, pepper, garlic powder and paprika."
+        },
+        {
+          "step": 3,
+          "text": "Let them stand at room temperature 10 to 15 minutes while the skillet heats."
+        },
+        {
+          "step": 4,
+          "text": "Heat a cast-iron skillet over medium-high heat until very hot, 4 to 5 minutes."
+        },
+        {
+          "step": 5,
+          "text": "Add the oil and swirl to coat the pan."
+        },
+        {
+          "step": 6,
+          "text": "Lay the chops in the skillet and leave them untouched until a golden crust forms, 3 to 4 minutes."
+        },
+        {
+          "step": 7,
+          "text": "Turn the chops and lower the heat to medium."
+        },
+        {
+          "step": 8,
+          "text": "Add the butter, plus the garlic and herbs if using."
+        },
+        {
+          "step": 9,
+          "text": "Tilt the pan and spoon the melted butter over the chops for 1 to 2 minutes as they finish."
+        },
+        {
+          "step": 10,
+          "text": "Cook until the thickest part reads 145°F (63°C), then rest at least 3 minutes."
+        },
+        {
+          "step": 11,
+          "text": "Move the chops to a plate and rest them 5 minutes, and at least 3, before serving."
+        }
+      ],
+      "cook_card": {
+        "headline": "Skillet, medium-high then medium · 3–4 min, flip, baste 1–2 min · Rest 5 min",
+        "done_when": "145°F (63°C) internal, then rest at least 3 min",
+        "gear": "cast-iron skillet"
+      },
+      "cook_stages": [
+        {
+          "stage": "Stand at room temp",
+          "heat": "—",
+          "time": "10–15 min",
+          "done_when": "Skillet heated"
+        },
+        {
+          "stage": "Heat skillet",
+          "heat": "Skillet, medium-high",
+          "time": "4–5 min",
+          "done_when": "Pan hot; add oil"
+        },
+        {
+          "stage": "Sear side 1",
+          "heat": "Skillet, medium-high",
+          "time": "3–4 min, undisturbed",
+          "done_when": "Golden crust forms"
+        },
+        {
+          "stage": "Side 2 + butter baste",
+          "heat": "Skillet, medium",
+          "time": "1–2 min basting, then until done",
+          "done_when": "145°F (63°C) internal"
+        },
+        {
+          "stage": "Rest",
+          "heat": "—",
+          "time": "5 min",
+          "done_when": "Rested at least 3 min"
+        }
+      ],
+      "tips": [
+        "Cook in batches rather than crowding the skillet, which steams the chops instead of searing them.",
+        "Chops are juiciest taken to 145°F (63°C) and rested 3 minutes; a faint blush of pink inside is safe."
+      ],
+      "variations": [
+        "For a quick pan sauce, add a splash of chicken broth to the skillet after the chops come out and scrape up the browned bits."
+      ],
+      "provenance": {
+        "credit": "none",
+        "created": "2026-09-25",
+        "updated": "2026-12-06"
+      },
+      "export_version": 1,
+      "url": "https://recipes.keithcrawford.me/recipes/pan-sear-pork-chops/",
+      "license": "CC BY-SA 4.0",
+      "credit_line": null,
+      "total_text": "30 min",
+      "time_bucket": "30 min or less",
+      "contains": [
+        "milk"
+      ],
+      "safety": [
+        "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+      ]
+    },
+    {
       "name": "Peach Crumble",
       "slug": "peach-crumble",
       "description": "Sliced fresh peaches with brown sugar and cinnamon under a crisp sugar-and-egg crumb topping, baked in a Dutch oven.",
@@ -23815,6 +25214,175 @@
       "safety": [
         "Cook poultry to 165°F (74°C)."
       ]
+    },
+    {
+      "name": "Puppy Chow",
+      "slug": "puppy-chow",
+      "description": "A no-bake snack mix: crisp rice-and-corn cereal coated in melted chocolate and peanut butter, then shaken in powdered sugar.",
+      "serves": 24,
+      "timing": {
+        "prep_time_min": 10,
+        "cook_time_min": 5,
+        "total_time_min": 30,
+        "active_time_min": 15,
+        "rest_time_min": 15
+      },
+      "equipment": [
+        "microwave",
+        "sheet-pan"
+      ],
+      "cuisine": "american",
+      "meal_type": [
+        "snack",
+        "dessert"
+      ],
+      "tags": [
+        "guest-friendly"
+      ],
+      "classification": {
+        "difficulty": "easy",
+        "one_pot": false,
+        "sheet_pan": false,
+        "prep_ahead": true,
+        "season": "all"
+      },
+      "ingredients": [
+        {
+          "item": "semisweet chocolate chips",
+          "qty": "1 bag (12 oz)",
+          "group": "Coating",
+          "display": "1 bag (12 oz) semisweet chocolate chips",
+          "qty_num": 1.0,
+          "qty_unit": "bag",
+          "scalable": false
+        },
+        {
+          "item": "butter",
+          "qty": "1/2 cup",
+          "group": "Coating",
+          "prep": "1 stick; or margarine",
+          "display": "1/2 cup butter, 1 stick; or margarine",
+          "qty_num": 0.5,
+          "qty_unit": "cup",
+          "scalable": true
+        },
+        {
+          "item": "peanut butter",
+          "qty": "1 cup",
+          "group": "Coating",
+          "prep": "creamy, not natural",
+          "display": "1 cup peanut butter, creamy, not natural",
+          "qty_num": 1.0,
+          "qty_unit": "cup",
+          "scalable": true
+        },
+        {
+          "item": "Crispix cereal",
+          "qty": "1 box (12 oz)",
+          "prep": "rice-and-corn square cereal, about 12 cups",
+          "display": "1 box (12 oz) Crispix cereal, rice-and-corn square cereal, about 12 cups",
+          "qty_num": 1.0,
+          "qty_unit": "box",
+          "scalable": false
+        },
+        {
+          "item": "powdered sugar",
+          "qty": "1 lb",
+          "prep": "about 3¾ cups",
+          "display": "1 lb powdered sugar, about 3¾ cups",
+          "qty_num": 1.0,
+          "qty_unit": "lb",
+          "scalable": true
+        },
+        {
+          "item": "vanilla extract",
+          "qty": "1 tsp",
+          "group": "Coating",
+          "optional": true,
+          "display": "1 tsp vanilla extract (optional)",
+          "qty_num": 1.0,
+          "qty_unit": "tsp",
+          "scalable": true
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "text": "Tip all the cereal into your largest mixing bowl. Pour the powdered sugar into a large paper bag or a 2-gallon zip-top bag and set it beside the bowl."
+        },
+        {
+          "step": 2,
+          "text": "Combine the chocolate chips, butter and peanut butter in a large microwave-safe bowl. Microwave in 30-second bursts, stirring between each, until completely smooth, 2 to 3 minutes in all; stop as soon as it is smooth, because overheated chocolate scorches. Stir in the vanilla, if using."
+        },
+        {
+          "step": 3,
+          "text": "Pour the chocolate mixture over the cereal and fold with a rubber spatula until every piece is coated. To fold, lift from the bottom of the bowl and turn it over the top rather than stirring in circles, which breaks the cereal."
+        },
+        {
+          "step": 4,
+          "text": "While the coating is still warm and slightly tacky, tip the cereal into the sugar bag, hold it closed and shake gently until every piece is white. Work in two batches if the bag is crowded."
+        },
+        {
+          "step": 5,
+          "text": "Spread it on a sheet pan and cool until dry to the touch, about 15 minutes. Store airtight."
+        }
+      ],
+      "cook_card": {
+        "headline": "Microwave · Melt in 30-sec bursts, 2–3 min · Cool 15 min",
+        "done_when": "Coating smooth with no lumps; every piece white and dry after the shake",
+        "gear": "Microwave-safe bowl + largest mixing bowl + large paper bag + sheet pan"
+      },
+      "cook_stages": [
+        {
+          "stage": "Melt",
+          "heat": "Microwave, 30-sec bursts",
+          "time": "2–3 min",
+          "done_when": "Smooth, no lumps"
+        },
+        {
+          "stage": "Cool",
+          "heat": "—",
+          "time": "15 min",
+          "done_when": "Dry to the touch, not tacky"
+        }
+      ],
+      "tips": [
+        "No microwave? Melt the chocolate, butter and peanut butter in a pan over low heat, stirring constantly.",
+        "Shake the cereal in the sugar while the coating is still warm: sugar sticks to a tacky coating and slides off a cold one.",
+        "Use regular creamy peanut butter. Natural peanut butter separates and makes the coating greasy.",
+        "A full pound of sugar gives a heavy white coat; hold back the last ¾ cup for a lighter one.",
+        "Keeps about a week airtight at room temperature, or 2 months in the freezer.",
+        "It is a big, very sweet batch; pack it in small bags or a gift tin rather than leaving the bowl out."
+      ],
+      "variations": [
+        "Rice or corn square cereal of any kind replaces the cereal one for one.",
+        "Milk chocolate chips make it sweeter.",
+        "Half batch: 6 oz chocolate chips, ¼ cup butter, ½ cup peanut butter, 6 cups cereal and about 1¾ cups powdered sugar.",
+        "Peanut-free: use sunflower seed butter in place of the peanut butter."
+      ],
+      "provenance": {
+        "credit": "none",
+        "source_name": "Frugal Hausfrau, The Seasoned Mom, Two Peas & Their Pod and Bless This Mess",
+        "source_urls": [
+          "https://frugalhausfrau.com/2025/09/20/the-best-puppy-chow/print/108434/",
+          "https://theseasonedmom.com/",
+          "https://www.twopeasandtheirpod.com/",
+          "https://www.blessthismessplease.com/puppy-chow-recipe"
+        ],
+        "created": "2026-11-17",
+        "updated": "2026-12-06"
+      },
+      "export_version": 1,
+      "url": "https://recipes.keithcrawford.me/recipes/puppy-chow/",
+      "license": "CC BY-SA 4.0",
+      "credit_line": null,
+      "total_text": "30 min",
+      "time_bucket": "30 min or less",
+      "contains": [
+        "milk",
+        "peanuts"
+      ],
+      "safety": []
     },
     {
       "name": "Quick Chicken Korma",
@@ -30959,6 +32527,202 @@
       ]
     },
     {
+      "name": "Tart BBQ Baked Beans with Ground Beef",
+      "slug": "tart-bbq-baked-beans",
+      "description": "Canned baked beans baked with browned ground beef, a vinegar-forward barbecue sauce, mustard and Worcestershire for a tart, savory side rather than a sweet one.",
+      "serves": 12,
+      "cook_temp_f": 350,
+      "timing": {
+        "prep_time_min": 15,
+        "cook_time_min": 50,
+        "total_time_min": 65,
+        "rest_time_min": 0
+      },
+      "equipment": [
+        "oven-standard",
+        "baking-dish",
+        "sheet-pan",
+        "cast-iron-skillet",
+        "stovetop"
+      ],
+      "cuisine": "bbq",
+      "meal_type": [
+        "side"
+      ],
+      "proteins": [
+        "ground-beef"
+      ],
+      "tags": [
+        "guest-friendly"
+      ],
+      "classification": {
+        "difficulty": "easy",
+        "one_pot": false,
+        "sheet_pan": false,
+        "prep_ahead": true,
+        "season": "all"
+      },
+      "ingredients": [
+        {
+          "item": "ground beef",
+          "qty": "1/2 lb",
+          "prep": "thawed; or ½ lb already browned",
+          "display": "1/2 lb ground beef, thawed; or ½ lb already browned",
+          "qty_num": 0.5,
+          "qty_unit": "lb",
+          "scalable": true
+        },
+        {
+          "item": "baked beans",
+          "qty": "3 cans (28 oz)",
+          "prep": "original style, undrained",
+          "display": "3 cans (28 oz) baked beans, original style, undrained",
+          "qty_num": 3.0,
+          "qty_unit": "can",
+          "scalable": false
+        },
+        {
+          "item": "BBQ sauce",
+          "qty": "1/2 cup",
+          "prep": "tart and vinegar-forward, not a sweet one",
+          "display": "1/2 cup BBQ sauce, tart and vinegar-forward, not a sweet one",
+          "qty_num": 0.5,
+          "qty_unit": "cup",
+          "scalable": true
+        },
+        {
+          "item": "yellow mustard",
+          "qty": "2 tbsp",
+          "display": "2 tbsp yellow mustard",
+          "qty_num": 2.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "worcestershire sauce",
+          "qty": "1 tbsp",
+          "display": "1 tbsp worcestershire sauce",
+          "qty_num": 1.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "cider vinegar",
+          "qty": "1 tbsp",
+          "prep": "stirred in at the end so the tang doesn't bake off",
+          "display": "1 tbsp cider vinegar, stirred in at the end so the tang doesn't bake off",
+          "qty_num": 1.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "salt",
+          "qty": "1/4 tsp",
+          "prep": "for the beef",
+          "display": "1/4 tsp salt, for the beef",
+          "qty_num": 0.25,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "black pepper",
+          "qty": "1/4 tsp",
+          "prep": "for the beef",
+          "display": "1/4 tsp black pepper, for the beef",
+          "qty_num": 0.25,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "brown sugar",
+          "qty": "1 tbsp",
+          "optional": true,
+          "prep": "only if the beans taste too sharp near the end",
+          "display": "1 tbsp brown sugar, only if the beans taste too sharp near the end (optional)",
+          "qty_num": 1.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "text": "Heat the oven to 350°F (175°C) with a rack in the middle. Set a disposable 9x13 foil pan on a sheet pan so it doesn't buckle when lifted."
+        },
+        {
+          "step": 2,
+          "text": "Brown the beef with the salt and pepper in a skillet over medium-high, breaking it into small crumbles, until no pink remains, 160°F (71°C), 5 to 6 minutes. Tilt the pan and spoon off the fat. Skip this step if the beef is already cooked."
+        },
+        {
+          "step": 3,
+          "text": "Empty the beans and their sauce into the 9x13 pan. Stir in the barbecue sauce, mustard, Worcestershire and beef until evenly colored. Hold back the vinegar and brown sugar for now."
+        },
+        {
+          "step": 4,
+          "text": "Bake uncovered 40 minutes while the sauce reduces. Check at 30 minutes: if it is already as thick as you like, lay foil loosely over the top for the remaining time to stop the reduction."
+        },
+        {
+          "step": 5,
+          "text": "Stir in the vinegar and taste; add the brown sugar only if it is too sharp. Bake 10 minutes more, until bubbling across the top with a thick, darker sauce at the edges. Rest 5 to 10 minutes before serving; it thickens as it stands."
+        }
+      ],
+      "cook_card": {
+        "headline": "Oven 350°F (175°C) · Bake uncovered 40 min · Stir in vinegar and taste · Bake 10 min more",
+        "done_when": "Bubbling across the top; sauce thick and darker at the edges",
+        "gear": "9x13 baking dish or foil pan on a sheet pan + skillet for the beef"
+      },
+      "cook_stages": [
+        {
+          "stage": "Brown beef",
+          "heat": "Skillet, medium-high",
+          "time": "5–6 min",
+          "done_when": "No pink left; fat spooned off"
+        },
+        {
+          "stage": "Bake",
+          "heat": "Oven 350°F (175°C), uncovered",
+          "time": "40 min; check at 30",
+          "done_when": "Sauce starting to thicken; foil over the top if it is already thick"
+        },
+        {
+          "stage": "Finish",
+          "heat": "Oven 350°F (175°C), uncovered",
+          "time": "10 min",
+          "done_when": "Bubbling across the top; thick at the edges"
+        }
+      ],
+      "tips": [
+        "Canned baked beans already carry plenty of sugar, so the mustard and vinegar balance them and the brown sugar stays out unless the taste test calls for it.",
+        "Added sugar and too long uncovered are what turn baked beans syrupy. The foil at 30 minutes stops the reduction once the sauce is thick enough.",
+        "Three 28 oz cans fill a 9x13 pan about 1½ inches deep, enough for a cookout. For a small batch, use 1 can with 3 tbsp barbecue sauce, 2 tsp mustard and 1 tsp vinegar in a small baking dish and bake 30 minutes.",
+        "To carry it somewhere, bake in a foil pan, let it stand 10 minutes, then add the lid. A cardboard lid goes on after baking, never in the oven.",
+        "Keeps 4 days in the fridge and reheats well in the microwave."
+      ],
+      "variations": [
+        "Bacon: stir in ½ cup bacon pieces with the beef, or in place of it.",
+        "Slow cooker: stir everything together and cook on low 3 to 4 hours, with the lid tilted for the last hour so it thickens.",
+        "Sweeter: add ¼ cup brown sugar at the start and use any barbecue sauce.",
+        "Smokier: add 1 tsp smoked paprika or a Memphis-style dry rub."
+      ],
+      "provenance": {
+        "credit": "none",
+        "created": "2026-11-17",
+        "updated": "2026-12-06"
+      },
+      "export_version": 1,
+      "url": "https://recipes.keithcrawford.me/recipes/tart-bbq-baked-beans/",
+      "license": "CC BY-SA 4.0",
+      "credit_line": null,
+      "total_text": "1 hr 5 min",
+      "time_bucket": "over 60 min",
+      "contains": [
+        "fish"
+      ],
+      "safety": [
+        "Cook ground meat to 160°F (71°C)."
+      ]
+    },
+    {
       "name": "Teriyaki Beef Noodle Stir-Fry",
       "slug": "teriyaki-beef-noodle-stir-fry",
       "description": "Thin strips of sirloin and green beans stir-fried with fresh ginger and tossed with egg noodles in teriyaki sauce.",
@@ -32610,6 +34374,219 @@
       "safety": []
     },
     {
+      "name": "Tomato Cucumber Salad",
+      "slug": "tomato-cucumber-salad",
+      "description": "A quick no-cook salad of tomatoes, cucumber and red onion in a simple oil-and-vinegar dressing, with optional herbs, feta or avocado.",
+      "serves": 4,
+      "timing": {
+        "prep_time_min": 10,
+        "cook_time_min": 0,
+        "total_time_min": 10,
+        "rest_time_min": 15
+      },
+      "cuisine": "american",
+      "meal_type": [
+        "side"
+      ],
+      "main_veg": [
+        "tomatoes",
+        "cucumber",
+        "red-onion"
+      ],
+      "classification": {
+        "difficulty": "easy",
+        "one_pot": false,
+        "sheet_pan": false,
+        "prep_ahead": true,
+        "season": "summer"
+      },
+      "ingredients": [
+        {
+          "item": "tomatoes",
+          "qty": "2-3 medium",
+          "group": "Salad",
+          "prep": "diced or cut into wedges",
+          "display": "2-3 medium tomatoes, diced or cut into wedges",
+          "scalable": false
+        },
+        {
+          "item": "cucumber",
+          "qty": "1 large",
+          "group": "Salad",
+          "prep": "sliced or diced; English cucumbers work best",
+          "display": "1 large cucumber, sliced or diced; English cucumbers work best",
+          "qty_num": 1.0,
+          "qty_unit": "count",
+          "scalable": true
+        },
+        {
+          "item": "red onion",
+          "qty": "1/4",
+          "group": "Salad",
+          "prep": "thinly sliced",
+          "display": "1/4 red onion, thinly sliced",
+          "qty_num": 0.25,
+          "qty_unit": "count",
+          "scalable": true
+        },
+        {
+          "item": "olive oil",
+          "qty": "2 tbsp",
+          "group": "Dressing",
+          "display": "2 tbsp olive oil",
+          "qty_num": 2.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "red wine vinegar",
+          "qty": "1 tbsp",
+          "group": "Dressing",
+          "prep": "or apple cider vinegar",
+          "display": "1 tbsp red wine vinegar, or apple cider vinegar",
+          "qty_num": 1.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "kosher salt",
+          "qty": "1/2 tsp",
+          "group": "Dressing",
+          "display": "1/2 tsp kosher salt",
+          "qty_num": 0.5,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "black pepper",
+          "qty": "1/4 tsp",
+          "group": "Dressing",
+          "display": "1/4 tsp black pepper",
+          "qty_num": 0.25,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "sugar",
+          "qty": "1/2 tsp",
+          "group": "Dressing",
+          "optional": true,
+          "prep": "balances the acidity",
+          "display": "1/2 tsp sugar, balances the acidity (optional)",
+          "qty_num": 0.5,
+          "qty_unit": "tsp",
+          "scalable": true
+        },
+        {
+          "item": "fresh parsley",
+          "qty": "1 tbsp",
+          "group": "Optional add-ins",
+          "optional": true,
+          "prep": "chopped",
+          "display": "1 tbsp fresh parsley, chopped (optional)",
+          "qty_num": 1.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "fresh dill",
+          "qty": "1 tbsp",
+          "group": "Optional add-ins",
+          "optional": true,
+          "prep": "chopped",
+          "display": "1 tbsp fresh dill, chopped (optional)",
+          "qty_num": 1.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "feta cheese",
+          "qty": "1/2 cup",
+          "group": "Optional add-ins",
+          "optional": true,
+          "prep": "crumbled",
+          "display": "1/2 cup feta cheese, crumbled (optional)",
+          "qty_num": 0.5,
+          "qty_unit": "cup",
+          "scalable": true
+        },
+        {
+          "item": "avocado",
+          "qty": "1",
+          "group": "Optional add-ins",
+          "optional": true,
+          "display": "1 avocado (optional)",
+          "qty_num": 1.0,
+          "qty_unit": "count",
+          "scalable": true
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "text": "Rinse the tomatoes and cucumber, then cut them and the onion as listed."
+        },
+        {
+          "step": 2,
+          "text": "Put the vegetables in a large bowl."
+        },
+        {
+          "step": 3,
+          "text": "Whisk the oil, vinegar, salt, pepper and sugar together in a small bowl."
+        },
+        {
+          "step": 4,
+          "text": "Pour the dressing over the vegetables and toss gently."
+        },
+        {
+          "step": 5,
+          "text": "Taste and adjust the seasoning."
+        },
+        {
+          "step": 6,
+          "text": "Serve right away, or refrigerate 15 to 30 minutes first."
+        }
+      ],
+      "cook_card": {
+        "headline": "No-cook · Optional chill 15–30 min",
+        "done_when": "Vegetables evenly dressed; seasoning tastes right",
+        "gear": "cutting board + knife, bowl"
+      },
+      "cook_stages": [
+        {
+          "stage": "Chill (optional)",
+          "heat": "—",
+          "time": "15–30 min",
+          "done_when": "Cold; dressing soaked in"
+        }
+      ],
+      "tips": [
+        "English cucumbers have fewer seeds and less water, so the salad stays crisper.",
+        "The salad gives off liquid as it stands; drain leftovers before serving them again.",
+        "A little crumbled feta gives it a Mediterranean feel."
+      ],
+      "variations": [
+        "Mediterranean: add crumbled feta and kalamata olives.",
+        "Main-dish salad: use a lemon-oregano dressing in place of the vinegar dressing and add chopped romaine and grilled chicken.",
+        "Add diced avocado for a richer, heartier side."
+      ],
+      "provenance": {
+        "credit": "none",
+        "created": "2026-09-25",
+        "updated": "2026-12-06"
+      },
+      "export_version": 1,
+      "url": "https://recipes.keithcrawford.me/recipes/tomato-cucumber-salad/",
+      "license": "CC BY-SA 4.0",
+      "credit_line": null,
+      "total_text": "10 min",
+      "time_bucket": "30 min or less",
+      "contains": [
+        "milk"
+      ],
+      "safety": []
+    },
+    {
       "name": "Turkey Bolognese with Shell Pasta",
       "slug": "turkey-bolognese-with-shell-pasta",
       "description": "Lean ground turkey seasoned with anise seed and simmered with vegetables and tomato paste, tossed with shell pasta and topped with Parmesan; red wine and porcini are optional.",
@@ -34258,6 +36235,128 @@
       "safety": [
         "Cook poultry to 165°F (74°C)."
       ]
+    },
+    {
+      "name": "Whipped Honey Feta Spread",
+      "slug": "whipped-honey-feta-spread",
+      "description": "Feta blended with Greek yogurt, olive oil and lemon into a fluffy spread, drizzled with honey and black pepper and served with warm pita.",
+      "yield": "~1.5 cups",
+      "timing": {
+        "prep_time_min": 5,
+        "cook_time_min": 0,
+        "total_time_min": 5
+      },
+      "equipment": [
+        "blender"
+      ],
+      "cuisine": "mediterranean",
+      "meal_type": [
+        "condiment",
+        "snack"
+      ],
+      "classification": {
+        "difficulty": "easy",
+        "one_pot": false,
+        "sheet_pan": false,
+        "prep_ahead": true,
+        "season": "all"
+      },
+      "ingredients": [
+        {
+          "item": "feta",
+          "qty": "8 oz (~1.5 cups)",
+          "prep": "crumbled",
+          "display": "8 oz (~1.5 cups) feta, crumbled",
+          "qty_num": 8.0,
+          "qty_unit": "oz",
+          "scalable": true
+        },
+        {
+          "item": "plain Greek yogurt",
+          "qty": "1/4 cup",
+          "prep": "plain, not vanilla; or 3 oz cream cheese, softened",
+          "display": "1/4 cup plain Greek yogurt, plain, not vanilla; or 3 oz cream cheese, softened",
+          "qty_num": 0.25,
+          "qty_unit": "cup",
+          "scalable": true
+        },
+        {
+          "item": "olive oil",
+          "qty": "2 tbsp",
+          "display": "2 tbsp olive oil",
+          "qty_num": 2.0,
+          "qty_unit": "tbsp",
+          "scalable": true
+        },
+        {
+          "item": "honey",
+          "qty": "1-2 tbsp",
+          "prep": "plus more to drizzle",
+          "display": "1-2 tbsp honey, plus more to drizzle",
+          "scalable": false
+        },
+        {
+          "item": "lemon",
+          "qty": "squeeze",
+          "prep": "juice",
+          "display": "squeeze lemon, juice",
+          "scalable": false
+        },
+        {
+          "item": "black pepper",
+          "qty": "several grinds",
+          "prep": "freshly ground",
+          "display": "several grinds black pepper, freshly ground",
+          "scalable": false
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "text": "Put the feta, yogurt or cream cheese, olive oil, lemon juice and 1 tbsp honey in a blender."
+        },
+        {
+          "step": 2,
+          "text": "Blend until smooth and fluffy, 1 to 2 minutes, scraping down the sides once or twice. If the blades spin without catching, loosen it with a splash more oil."
+        },
+        {
+          "step": 3,
+          "text": "Spread it on a plate with the back of a spoon, drizzle with honey and grind pepper over the top."
+        },
+        {
+          "step": 4,
+          "text": "Serve with warm pita wedges."
+        }
+      ],
+      "cook_card": {
+        "headline": "No-cook · Blend 1–2 min",
+        "done_when": "Smooth and fluffy",
+        "gear": "blender (or a fork for a rustic version)"
+      },
+      "tips": [
+        "Crumbled feta blends faster than a block and needs no grating.",
+        "A blender does the job without a food processor: keep the mixture loose with a little extra oil and scrape it down often. For a very small batch, mash it with a fork for a rustic spread.",
+        "It holds well while the rest of the meal comes together, and the flavor settles as it stands."
+      ],
+      "variations": [
+        "Add a pinch of red pepper flakes or some chopped fresh dill.",
+        "Serve banana peppers alongside to play against the sweet honey."
+      ],
+      "provenance": {
+        "credit": "none",
+        "created": "2026-09-25",
+        "updated": "2026-12-06"
+      },
+      "export_version": 1,
+      "url": "https://recipes.keithcrawford.me/recipes/whipped-honey-feta-spread/",
+      "license": "CC BY-SA 4.0",
+      "credit_line": null,
+      "total_text": "5 min",
+      "time_bucket": "30 min or less",
+      "contains": [
+        "milk"
+      ],
+      "safety": []
     },
     {
       "name": "White Chicken Chili",

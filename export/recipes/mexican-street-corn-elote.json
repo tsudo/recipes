@@ -1,0 +1,207 @@
+{
+  "name": "Easy Mexican Street Corn (Elote)",
+  "slug": "mexican-street-corn-elote",
+  "description": "Mexican-style corn on the cob, boiled or grilled, then coated in a lime-chili sauce of mayonnaise and sour cream and finished with cotija.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 10,
+    "total_time_min": 20,
+    "active_time_min": 10
+  },
+  "equipment": [
+    "stockpot",
+    "stovetop",
+    "grill",
+    "tongs"
+  ],
+  "cuisine": "mexican",
+  "meal_type": [
+    "side"
+  ],
+  "main_veg": [
+    "corn"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "summer"
+  },
+  "ingredients": [
+    {
+      "item": "corn on the cob",
+      "qty": "4 ears",
+      "group": "Corn",
+      "display": "4 ears corn on the cob",
+      "qty_num": 4.0,
+      "qty_unit": "ears",
+      "scalable": true
+    },
+    {
+      "item": "mayonnaise",
+      "qty": "2 tbsp",
+      "group": "Sauce",
+      "display": "2 tbsp mayonnaise",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "sour cream",
+      "qty": "2 tbsp",
+      "group": "Sauce",
+      "display": "2 tbsp sour cream",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "lime juice",
+      "qty": "1 tbsp",
+      "group": "Sauce",
+      "prep": "from about ½ lime",
+      "display": "1 tbsp lime juice, from about ½ lime",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "chili powder",
+      "qty": "1/2 tsp",
+      "group": "Sauce",
+      "display": "1/2 tsp chili powder",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "smoked paprika",
+      "qty": "1/2 tsp",
+      "group": "Sauce",
+      "display": "1/2 tsp smoked paprika",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "1/4 tsp",
+      "group": "Sauce",
+      "display": "1/4 tsp garlic powder",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "1/4 tsp",
+      "group": "Sauce",
+      "display": "1/4 tsp kosher salt",
+      "qty_num": 0.25,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "cotija cheese",
+      "qty": "1/4 cup",
+      "group": "Topping",
+      "prep": "crumbled; or finely grated Parmesan",
+      "display": "1/4 cup cotija cheese, crumbled; or finely grated Parmesan",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "cilantro",
+      "qty": "chopped, to taste",
+      "group": "Topping",
+      "optional": true,
+      "display": "chopped, to taste cilantro (optional)",
+      "scalable": false
+    },
+    {
+      "item": "lime wedges",
+      "qty": "1 lime",
+      "group": "Topping",
+      "prep": "for serving",
+      "display": "1 lime lime wedges, for serving",
+      "qty_num": 1.0,
+      "qty_unit": "lime",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Boil the corn in a stockpot of water until the kernels are bright and tender, 8 to 10 minutes. Or grill it over medium-high heat, turning, until lightly charred all over, about 10 minutes."
+    },
+    {
+      "step": 2,
+      "text": "While the corn cooks, stir the mayonnaise, sour cream, lime juice, chili powder, smoked paprika, garlic powder and salt together in a small bowl."
+    },
+    {
+      "step": 3,
+      "text": "Brush or spread the sauce over each ear while the corn is still hot."
+    },
+    {
+      "step": 4,
+      "text": "Sprinkle the cotija generously over the sauce."
+    },
+    {
+      "step": 5,
+      "text": "Scatter the cilantro over the top, if using, and serve with lime wedges."
+    }
+  ],
+  "cook_card": {
+    "headline": "Boil 8–10 min — or grill, medium-high, until lightly charred",
+    "done_when": "Kernels bright and tender; sauce while still hot",
+    "gear": "stockpot or grill, small bowl, brush",
+    "total_text": "15–20 min"
+  },
+  "cook_stages": [
+    {
+      "stage": "Boil corn",
+      "heat": "Stockpot, rolling boil",
+      "time": "8–10 min",
+      "done_when": "Kernels bright yellow, tender"
+    },
+    {
+      "stage": "or Grill corn",
+      "heat": "Grill, medium-high",
+      "time": "~10 min, turning",
+      "done_when": "Lightly charred all around"
+    },
+    {
+      "stage": "Sauce and top",
+      "heat": "—",
+      "time": "Immediately",
+      "done_when": "Corn still hot so the coating clings"
+    }
+  ],
+  "tips": [
+    "Sauce the corn while it is hot so the coating clings.",
+    "If you use Parmesan in place of cotija, grate it finely so it sticks."
+  ],
+  "variations": [
+    "Add a pinch of cayenne to the sauce for more heat.",
+    "Grill rather than boil for a charred, smoky version."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/mexican-street-corn-elote/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "20 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "eggs"
+  ],
+  "safety": []
+}

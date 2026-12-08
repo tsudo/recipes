@@ -1,0 +1,122 @@
+{
+  "name": "Whipped Honey Feta Spread",
+  "slug": "whipped-honey-feta-spread",
+  "description": "Feta blended with Greek yogurt, olive oil and lemon into a fluffy spread, drizzled with honey and black pepper and served with warm pita.",
+  "yield": "~1.5 cups",
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 0,
+    "total_time_min": 5
+  },
+  "equipment": [
+    "blender"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "condiment",
+    "snack"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "feta",
+      "qty": "8 oz (~1.5 cups)",
+      "prep": "crumbled",
+      "display": "8 oz (~1.5 cups) feta, crumbled",
+      "qty_num": 8.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "plain Greek yogurt",
+      "qty": "1/4 cup",
+      "prep": "plain, not vanilla; or 3 oz cream cheese, softened",
+      "display": "1/4 cup plain Greek yogurt, plain, not vanilla; or 3 oz cream cheese, softened",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "2 tbsp",
+      "display": "2 tbsp olive oil",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "honey",
+      "qty": "1-2 tbsp",
+      "prep": "plus more to drizzle",
+      "display": "1-2 tbsp honey, plus more to drizzle",
+      "scalable": false
+    },
+    {
+      "item": "lemon",
+      "qty": "squeeze",
+      "prep": "juice",
+      "display": "squeeze lemon, juice",
+      "scalable": false
+    },
+    {
+      "item": "black pepper",
+      "qty": "several grinds",
+      "prep": "freshly ground",
+      "display": "several grinds black pepper, freshly ground",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Put the feta, yogurt or cream cheese, olive oil, lemon juice and 1 tbsp honey in a blender."
+    },
+    {
+      "step": 2,
+      "text": "Blend until smooth and fluffy, 1 to 2 minutes, scraping down the sides once or twice. If the blades spin without catching, loosen it with a splash more oil."
+    },
+    {
+      "step": 3,
+      "text": "Spread it on a plate with the back of a spoon, drizzle with honey and grind pepper over the top."
+    },
+    {
+      "step": 4,
+      "text": "Serve with warm pita wedges."
+    }
+  ],
+  "cook_card": {
+    "headline": "No-cook · Blend 1–2 min",
+    "done_when": "Smooth and fluffy",
+    "gear": "blender (or a fork for a rustic version)"
+  },
+  "tips": [
+    "Crumbled feta blends faster than a block and needs no grating.",
+    "A blender does the job without a food processor: keep the mixture loose with a little extra oil and scrape it down often. For a very small batch, mash it with a fork for a rustic spread.",
+    "It holds well while the rest of the meal comes together, and the flavor settles as it stands."
+  ],
+  "variations": [
+    "Add a pinch of red pepper flakes or some chopped fresh dill.",
+    "Serve banana peppers alongside to play against the sweet honey."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/whipped-honey-feta-spread/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "5 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk"
+  ],
+  "safety": []
+}

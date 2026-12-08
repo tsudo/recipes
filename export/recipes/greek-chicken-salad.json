@@ -1,0 +1,223 @@
+{
+  "name": "Greek Chicken Salad",
+  "slug": "greek-chicken-salad",
+  "description": "A chopped romaine salad with tomatoes, cucumber, red onion, kalamata olives, feta and sliced grilled chicken, tossed in a lemon-oregano dressing.",
+  "serves": 4,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 0,
+    "total_time_min": 15
+  },
+  "equipment": [
+    "air-fryer"
+  ],
+  "cuisine": "mediterranean",
+  "meal_type": [
+    "dinner",
+    "lunch"
+  ],
+  "proteins": [
+    "chicken"
+  ],
+  "main_veg": [
+    "romaine",
+    "cucumber",
+    "tomatoes"
+  ],
+  "tags": [
+    "lunch"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "summer"
+  },
+  "ingredients": [
+    {
+      "item": "romaine",
+      "qty": "1 head",
+      "group": "Salad",
+      "prep": "chopped",
+      "display": "1 head romaine, chopped",
+      "qty_num": 1.0,
+      "qty_unit": "head",
+      "scalable": false
+    },
+    {
+      "item": "grape tomatoes",
+      "qty": "~1 cup",
+      "group": "Salad",
+      "prep": "halved",
+      "display": "~1 cup grape tomatoes, halved",
+      "scalable": false
+    },
+    {
+      "item": "red (purple) onion",
+      "qty": "1/3",
+      "group": "Salad",
+      "prep": "thinly sliced",
+      "display": "1/3 red (purple) onion, thinly sliced",
+      "qty_num": 0.3333,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "cucumber",
+      "qty": "1",
+      "group": "Salad",
+      "prep": "sliced or diced",
+      "display": "1 cucumber, sliced or diced",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "kalamata olives",
+      "qty": "1/2 cup",
+      "group": "Salad",
+      "prep": "the salad depends on them; don't skip",
+      "display": "1/2 cup kalamata olives, the salad depends on them; don't skip",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "feta",
+      "qty": "4 oz",
+      "group": "Salad",
+      "prep": "crumbled",
+      "display": "4 oz feta, crumbled",
+      "qty_num": 4.0,
+      "qty_unit": "oz",
+      "scalable": true
+    },
+    {
+      "item": "pre-cooked grilled chicken",
+      "qty": "1 lb (about ⅓ of a 3 lb frozen bag, or one 16 oz package of refrigerated strips)",
+      "group": "Salad",
+      "prep": "fully cooked, sliced or pulled",
+      "display": "1 lb (about ⅓ of a 3 lb frozen bag, or one 16 oz package of refrigerated strips) pre-cooked grilled chicken, fully cooked, sliced or pulled",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "olive oil",
+      "qty": "1/3 cup",
+      "group": "Dressing",
+      "display": "1/3 cup olive oil",
+      "qty_num": 0.3333,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "lemon juice",
+      "qty": "2 tbsp",
+      "group": "Dressing",
+      "prep": "about ½ lemon",
+      "display": "2 tbsp lemon juice, about ½ lemon",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "dried oregano",
+      "qty": "1 tsp",
+      "group": "Dressing",
+      "display": "1 tsp dried oregano",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic clove",
+      "qty": "1 small",
+      "group": "Dressing",
+      "prep": "grated, or ¼ tsp garlic powder",
+      "display": "1 small garlic clove, grated, or ¼ tsp garlic powder",
+      "qty_num": 1.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "salt and black pepper",
+      "qty": "1/2 tsp salt, several grinds pepper",
+      "group": "Dressing",
+      "display": "1/2 tsp salt, several grinds pepper salt and black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "banana peppers",
+      "qty": "to serve",
+      "group": "To serve",
+      "optional": true,
+      "prep": "on the side",
+      "display": "to serve banana peppers, on the side (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat or thaw the cooked chicken as the package directs; if serving it warm, heat until it reaches 165°F (74°C). Slice or pull it into bite-size pieces."
+    },
+    {
+      "step": 2,
+      "text": "Layer the romaine, tomatoes, onion, cucumber and olives in a large bowl."
+    },
+    {
+      "step": 3,
+      "text": "Shake or whisk the dressing ingredients in a jar until the oil and lemon come together and look cloudy."
+    },
+    {
+      "step": 4,
+      "text": "Scatter the chicken and feta over the greens."
+    },
+    {
+      "step": 5,
+      "text": "Pour on the dressing just before serving, or pass it at the table, and toss gently until the leaves are coated."
+    }
+  ],
+  "cook_card": {
+    "headline": "No cook · Assemble ~15 min · Dress just before serving",
+    "done_when": "Dressing emulsified; salad dressed and tossed gently just before serving",
+    "gear": "large bowl, jar, cutting board + knife; air fryer for the pita side"
+  },
+  "cook_stages": [
+    {
+      "stage": "Warm or thaw chicken",
+      "heat": "Per package",
+      "time": "Per package",
+      "done_when": "Warmed or thawed; slice or pull into bite-size pieces"
+    }
+  ],
+  "tips": [
+    "One batch of dressing looks small but coats the whole salad; there is no need to double it.",
+    "Warm pita goes well alongside: brush one side with olive oil, air-fry at 375°F (190°C) for 3 to 4 minutes and cut into triangles."
+  ],
+  "variations": [
+    "Add cooked orzo, couscous or quinoa for a heartier bowl that holds up as a next-day lunch.",
+    "Use a mixed olive medley in place of the kalamatas."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/greek-chicken-salad/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "15 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook poultry to 165°F (74°C)."
+  ]
+}

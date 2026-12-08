@@ -1,0 +1,169 @@
+{
+  "name": "Biscuits and Sausage Gravy",
+  "slug": "biscuits-and-sausage-gravy",
+  "description": "Crumbled breakfast sausage simmered into a country gravy made from a packaged mix, ladled over split baked buttermilk biscuits.",
+  "serves": 6,
+  "cook_temp_f": 350,
+  "timing": {
+    "prep_time_min": 3,
+    "cook_time_min": 22,
+    "total_time_min": 25,
+    "active_time_min": 20
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "sheet-pan",
+    "oven-standard",
+    "stovetop"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "breakfast",
+    "dinner"
+  ],
+  "proteins": [
+    "pork-sausage"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "breakfast sausage roll",
+      "qty": "1 roll (16 oz)",
+      "prep": "16 oz roll",
+      "display": "1 roll (16 oz) breakfast sausage roll, 16 oz roll",
+      "qty_num": 1.0,
+      "qty_unit": "roll",
+      "scalable": true
+    },
+    {
+      "item": "country sausage gravy mix",
+      "qty": "2 pouches (2.75 oz each)",
+      "prep": "2.75 oz pouches",
+      "display": "2 pouches (2.75 oz each) country sausage gravy mix, 2.75 oz pouches",
+      "qty_num": 2.0,
+      "qty_unit": "pouch",
+      "scalable": true
+    },
+    {
+      "item": "cold water",
+      "qty": "4 cups",
+      "prep": "2 cups per pouch",
+      "display": "4 cups cold water, 2 cups per pouch",
+      "qty_num": 4.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "refrigerated biscuits",
+      "qty": "2 cans (8 ct, 16.3 oz each)",
+      "prep": "8-count cans, Southern-style buttermilk",
+      "display": "2 cans (8 ct, 16.3 oz each) refrigerated biscuits, 8-count cans, Southern-style buttermilk",
+      "qty_num": 2.0,
+      "qty_unit": "can",
+      "scalable": false
+    },
+    {
+      "item": "black pepper",
+      "qty": "to taste",
+      "optional": true,
+      "display": "to taste black pepper (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 350°F (175°C). Set a cast-iron skillet over medium heat."
+    },
+    {
+      "step": 2,
+      "text": "Crumble the sausage into the skillet and cook, breaking it up, until browned with no pink left, 160°F (71°C), 8 to 10 minutes. Leave the fat in the pan; it flavors the gravy."
+    },
+    {
+      "step": 3,
+      "text": "Arrange the 16 biscuits on a sheet pan and bake until golden brown, 13 to 17 minutes."
+    },
+    {
+      "step": 4,
+      "text": "While they bake, whisk both pouches of gravy mix into 4 cups cold water until no lumps remain. Starting with cold water is what keeps it smooth."
+    },
+    {
+      "step": 5,
+      "text": "Pour the mixture over the sausage and bring it to a boil over medium-high, stirring often, about 5 minutes."
+    },
+    {
+      "step": 6,
+      "text": "Lower the heat and simmer 1 minute, until the gravy coats a spoon; it keeps thickening as it stands. Season with pepper."
+    },
+    {
+      "step": 7,
+      "text": "Split the biscuits, ladle the gravy over them and serve with hash browns."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium · Brown sausage 8–10 min · Gravy boil, then simmer 1 min",
+    "done_when": "Gravy coats a spoon; biscuits golden",
+    "gear": "Cast-iron skillet + sheet pan"
+  },
+  "cook_stages": [
+    {
+      "stage": "Brown sausage",
+      "heat": "Skillet, medium",
+      "time": "8–10 min",
+      "done_when": "No pink; 160°F (71°C)"
+    },
+    {
+      "stage": "Bake biscuits",
+      "heat": "Oven 350°F (175°C)",
+      "time": "13–17 min",
+      "done_when": "Golden brown"
+    },
+    {
+      "stage": "Boil gravy",
+      "heat": "Skillet, medium-high",
+      "time": "~5 min",
+      "done_when": "Boiling and thickening"
+    },
+    {
+      "stage": "Simmer",
+      "heat": "Skillet, low",
+      "time": "1 min",
+      "done_when": "Coats a spoon"
+    }
+  ],
+  "tips": [
+    "Put hash brown patties in the oven or air fryer alongside the biscuits so everything finishes together.",
+    "If the gravy turns too thick as it stands, loosen it with a splash of water."
+  ],
+  "variations": [
+    "Use a peppered country gravy mix for a peppery gravy.",
+    "Add a pinch of red pepper flakes to the sausage for heat."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "Pioneer Brand",
+    "source_urls": [
+      "https://pioneerbrand.com/portfolio-posts/country-sausage-gravy-mix/"
+    ],
+    "created": "2026-10-05",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/biscuits-and-sausage-gravy/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by Pioneer Brand",
+  "total_text": "25 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "wheat"
+  ],
+  "safety": [
+    "Cook ground meat to 160°F (71°C)."
+  ]
+}

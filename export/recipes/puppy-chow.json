@@ -1,0 +1,169 @@
+{
+  "name": "Puppy Chow",
+  "slug": "puppy-chow",
+  "description": "A no-bake snack mix: crisp rice-and-corn cereal coated in melted chocolate and peanut butter, then shaken in powdered sugar.",
+  "serves": 24,
+  "timing": {
+    "prep_time_min": 10,
+    "cook_time_min": 5,
+    "total_time_min": 30,
+    "active_time_min": 15,
+    "rest_time_min": 15
+  },
+  "equipment": [
+    "microwave",
+    "sheet-pan"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "snack",
+    "dessert"
+  ],
+  "tags": [
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "semisweet chocolate chips",
+      "qty": "1 bag (12 oz)",
+      "group": "Coating",
+      "display": "1 bag (12 oz) semisweet chocolate chips",
+      "qty_num": 1.0,
+      "qty_unit": "bag",
+      "scalable": false
+    },
+    {
+      "item": "butter",
+      "qty": "1/2 cup",
+      "group": "Coating",
+      "prep": "1 stick; or margarine",
+      "display": "1/2 cup butter, 1 stick; or margarine",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "peanut butter",
+      "qty": "1 cup",
+      "group": "Coating",
+      "prep": "creamy, not natural",
+      "display": "1 cup peanut butter, creamy, not natural",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "Crispix cereal",
+      "qty": "1 box (12 oz)",
+      "prep": "rice-and-corn square cereal, about 12 cups",
+      "display": "1 box (12 oz) Crispix cereal, rice-and-corn square cereal, about 12 cups",
+      "qty_num": 1.0,
+      "qty_unit": "box",
+      "scalable": false
+    },
+    {
+      "item": "powdered sugar",
+      "qty": "1 lb",
+      "prep": "about 3¾ cups",
+      "display": "1 lb powdered sugar, about 3¾ cups",
+      "qty_num": 1.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "vanilla extract",
+      "qty": "1 tsp",
+      "group": "Coating",
+      "optional": true,
+      "display": "1 tsp vanilla extract (optional)",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Tip all the cereal into your largest mixing bowl. Pour the powdered sugar into a large paper bag or a 2-gallon zip-top bag and set it beside the bowl."
+    },
+    {
+      "step": 2,
+      "text": "Combine the chocolate chips, butter and peanut butter in a large microwave-safe bowl. Microwave in 30-second bursts, stirring between each, until completely smooth, 2 to 3 minutes in all; stop as soon as it is smooth, because overheated chocolate scorches. Stir in the vanilla, if using."
+    },
+    {
+      "step": 3,
+      "text": "Pour the chocolate mixture over the cereal and fold with a rubber spatula until every piece is coated. To fold, lift from the bottom of the bowl and turn it over the top rather than stirring in circles, which breaks the cereal."
+    },
+    {
+      "step": 4,
+      "text": "While the coating is still warm and slightly tacky, tip the cereal into the sugar bag, hold it closed and shake gently until every piece is white. Work in two batches if the bag is crowded."
+    },
+    {
+      "step": 5,
+      "text": "Spread it on a sheet pan and cool until dry to the touch, about 15 minutes. Store airtight."
+    }
+  ],
+  "cook_card": {
+    "headline": "Microwave · Melt in 30-sec bursts, 2–3 min · Cool 15 min",
+    "done_when": "Coating smooth with no lumps; every piece white and dry after the shake",
+    "gear": "Microwave-safe bowl + largest mixing bowl + large paper bag + sheet pan"
+  },
+  "cook_stages": [
+    {
+      "stage": "Melt",
+      "heat": "Microwave, 30-sec bursts",
+      "time": "2–3 min",
+      "done_when": "Smooth, no lumps"
+    },
+    {
+      "stage": "Cool",
+      "heat": "—",
+      "time": "15 min",
+      "done_when": "Dry to the touch, not tacky"
+    }
+  ],
+  "tips": [
+    "No microwave? Melt the chocolate, butter and peanut butter in a pan over low heat, stirring constantly.",
+    "Shake the cereal in the sugar while the coating is still warm: sugar sticks to a tacky coating and slides off a cold one.",
+    "Use regular creamy peanut butter. Natural peanut butter separates and makes the coating greasy.",
+    "A full pound of sugar gives a heavy white coat; hold back the last ¾ cup for a lighter one.",
+    "Keeps about a week airtight at room temperature, or 2 months in the freezer.",
+    "It is a big, very sweet batch; pack it in small bags or a gift tin rather than leaving the bowl out."
+  ],
+  "variations": [
+    "Rice or corn square cereal of any kind replaces the cereal one for one.",
+    "Milk chocolate chips make it sweeter.",
+    "Half batch: 6 oz chocolate chips, ¼ cup butter, ½ cup peanut butter, 6 cups cereal and about 1¾ cups powdered sugar.",
+    "Peanut-free: use sunflower seed butter in place of the peanut butter."
+  ],
+  "provenance": {
+    "credit": "none",
+    "source_name": "Frugal Hausfrau, The Seasoned Mom, Two Peas & Their Pod and Bless This Mess",
+    "source_urls": [
+      "https://frugalhausfrau.com/2025/09/20/the-best-puppy-chow/print/108434/",
+      "https://theseasonedmom.com/",
+      "https://www.twopeasandtheirpod.com/",
+      "https://www.blessthismessplease.com/puppy-chow-recipe"
+    ],
+    "created": "2026-11-17",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/puppy-chow/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "peanuts"
+  ],
+  "safety": []
+}

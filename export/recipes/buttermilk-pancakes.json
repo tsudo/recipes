@@ -1,0 +1,144 @@
+{
+  "name": "Buttermilk Pancakes",
+  "slug": "buttermilk-pancakes",
+  "description": "Buttermilk pancakes from a complete just-add-water mix, cooked in a buttered skillet and held warm in a low oven.",
+  "serves": 3,
+  "timing": {
+    "prep_time_min": 5,
+    "cook_time_min": 25,
+    "total_time_min": 30,
+    "active_time_min": 30
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop",
+    "oven-standard"
+  ],
+  "cuisine": "breakfast",
+  "meal_type": [
+    "breakfast",
+    "dinner"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "buttermilk pancake mix",
+      "qty": "3 cups",
+      "prep": "complete mix (add water only)",
+      "display": "3 cups buttermilk pancake mix, complete mix (add water only)",
+      "qty_num": 3.0,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "2¼ cups",
+      "prep": "¾ cup per cup of mix",
+      "display": "2¼ cups water, ¾ cup per cup of mix",
+      "qty_num": 2.25,
+      "qty_unit": "cups",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1–2 tbsp",
+      "prep": "for the skillet",
+      "display": "1–2 tbsp butter, for the skillet",
+      "scalable": false
+    },
+    {
+      "item": "maple syrup",
+      "qty": "to serve",
+      "display": "to serve maple syrup",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat a cast-iron skillet over medium for 5 minutes, until a drop of water skitters across it. Set the oven to 200°F (95°C) to hold the finished pancakes."
+    },
+    {
+      "step": 2,
+      "text": "Whisk 3 cups mix with 2¼ cups water just until combined; a few small lumps are fine, and overmixing makes tough pancakes. Let the batter rest 2 minutes."
+    },
+    {
+      "step": 3,
+      "text": "Lightly butter the skillet and pour in ¼ cup batter per pancake, about 3 at a time."
+    },
+    {
+      "step": 4,
+      "text": "Cook until bubbles cover the top and the edges look dry, about 2 minutes. Flip and cook until golden underneath, 1 to 2 minutes more."
+    },
+    {
+      "step": 5,
+      "text": "Move the cooked pancakes to an ovenproof plate in the 200°F (95°C) oven. Cook the rest of the batter the same way, buttering the skillet before each batch."
+    },
+    {
+      "step": 6,
+      "text": "Serve warm with butter and maple syrup."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium · ~2 min, flip, 1–2 min",
+    "done_when": "Bubbles cover the top and edges look dry before the flip; golden both sides",
+    "gear": "Cast-iron skillet + oven at 200°F (95°C) to hold"
+  },
+  "cook_stages": [
+    {
+      "stage": "Preheat skillet",
+      "heat": "Skillet, medium",
+      "time": "5 min",
+      "done_when": "A drop of water skitters"
+    },
+    {
+      "stage": "Cook side 1",
+      "heat": "Skillet, medium",
+      "time": "~2 min",
+      "done_when": "Bubbles on top, edges dry"
+    },
+    {
+      "stage": "Cook side 2",
+      "heat": "Skillet, medium",
+      "time": "1–2 min",
+      "done_when": "Golden"
+    },
+    {
+      "stage": "Hold",
+      "heat": "Oven 200°F (95°C)",
+      "time": "until served",
+      "done_when": "All batches done"
+    }
+  ],
+  "tips": [
+    "Makes about 21 four-inch pancakes, 7 per person.",
+    "Treat the first batch as a test: if it browns before bubbles appear, lower the heat a little.",
+    "For waffles, most complete mixes call for 1 cup water per cup of mix; check the package."
+  ],
+  "variations": [
+    "Scatter blueberries or chocolate chips over each pancake right after pouring."
+  ],
+  "provenance": {
+    "credit": "inspired",
+    "source_name": "the pancake mix package directions",
+    "created": "2026-10-05",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/buttermilk-pancakes/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": "Inspired by the pancake mix package directions",
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk",
+    "wheat"
+  ],
+  "safety": []
+}

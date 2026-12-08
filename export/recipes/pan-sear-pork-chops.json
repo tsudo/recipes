@@ -1,0 +1,211 @@
+{
+  "name": "Pan-Seared Pork Chops",
+  "slug": "pan-sear-pork-chops",
+  "description": "Seasoned center-cut pork chops seared in a cast-iron skillet and basted with butter, garlic and herbs.",
+  "serves": 3,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 10,
+    "total_time_min": 30,
+    "rest_time_min": 5
+  },
+  "equipment": [
+    "cast-iron-skillet",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "meal_type": [
+    "dinner"
+  ],
+  "proteins": [
+    "pork-chops"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": true,
+    "sheet_pan": false,
+    "prep_ahead": false,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "center-cut pork chops",
+      "qty": "2–4",
+      "prep": "¾ to 1 inch thick",
+      "display": "2–4 center-cut pork chops, ¾ to 1 inch thick",
+      "scalable": false
+    },
+    {
+      "item": "olive oil or neutral cooking oil",
+      "qty": "1 tbsp",
+      "display": "1 tbsp olive oil or neutral cooking oil",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "kosher salt",
+      "qty": "1 tsp",
+      "display": "1 tsp kosher salt",
+      "qty_num": 1.0,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "black pepper",
+      "qty": "½ tsp",
+      "display": "½ tsp black pepper",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic powder",
+      "qty": "½ tsp",
+      "display": "½ tsp garlic powder",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "paprika",
+      "qty": "½ tsp",
+      "display": "½ tsp paprika",
+      "qty_num": 0.5,
+      "qty_unit": "tsp",
+      "scalable": true
+    },
+    {
+      "item": "butter",
+      "qty": "1 tbsp",
+      "display": "1 tbsp butter",
+      "qty_num": 1.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "garlic cloves",
+      "qty": "2",
+      "optional": true,
+      "prep": "smashed",
+      "display": "2 garlic cloves, smashed (optional)",
+      "qty_num": 2.0,
+      "qty_unit": "count",
+      "scalable": true
+    },
+    {
+      "item": "fresh rosemary or thyme",
+      "qty": "as desired",
+      "optional": true,
+      "display": "as desired fresh rosemary or thyme (optional)",
+      "scalable": false
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Pat the chops dry with paper towels."
+    },
+    {
+      "step": 2,
+      "text": "Season both sides with the salt, pepper, garlic powder and paprika."
+    },
+    {
+      "step": 3,
+      "text": "Let them stand at room temperature 10 to 15 minutes while the skillet heats."
+    },
+    {
+      "step": 4,
+      "text": "Heat a cast-iron skillet over medium-high heat until very hot, 4 to 5 minutes."
+    },
+    {
+      "step": 5,
+      "text": "Add the oil and swirl to coat the pan."
+    },
+    {
+      "step": 6,
+      "text": "Lay the chops in the skillet and leave them untouched until a golden crust forms, 3 to 4 minutes."
+    },
+    {
+      "step": 7,
+      "text": "Turn the chops and lower the heat to medium."
+    },
+    {
+      "step": 8,
+      "text": "Add the butter, plus the garlic and herbs if using."
+    },
+    {
+      "step": 9,
+      "text": "Tilt the pan and spoon the melted butter over the chops for 1 to 2 minutes as they finish."
+    },
+    {
+      "step": 10,
+      "text": "Cook until the thickest part reads 145°F (63°C), then rest at least 3 minutes."
+    },
+    {
+      "step": 11,
+      "text": "Move the chops to a plate and rest them 5 minutes, and at least 3, before serving."
+    }
+  ],
+  "cook_card": {
+    "headline": "Skillet, medium-high then medium · 3–4 min, flip, baste 1–2 min · Rest 5 min",
+    "done_when": "145°F (63°C) internal, then rest at least 3 min",
+    "gear": "cast-iron skillet"
+  },
+  "cook_stages": [
+    {
+      "stage": "Stand at room temp",
+      "heat": "—",
+      "time": "10–15 min",
+      "done_when": "Skillet heated"
+    },
+    {
+      "stage": "Heat skillet",
+      "heat": "Skillet, medium-high",
+      "time": "4–5 min",
+      "done_when": "Pan hot; add oil"
+    },
+    {
+      "stage": "Sear side 1",
+      "heat": "Skillet, medium-high",
+      "time": "3–4 min, undisturbed",
+      "done_when": "Golden crust forms"
+    },
+    {
+      "stage": "Side 2 + butter baste",
+      "heat": "Skillet, medium",
+      "time": "1–2 min basting, then until done",
+      "done_when": "145°F (63°C) internal"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "5 min",
+      "done_when": "Rested at least 3 min"
+    }
+  ],
+  "tips": [
+    "Cook in batches rather than crowding the skillet, which steams the chops instead of searing them.",
+    "Chops are juiciest taken to 145°F (63°C) and rested 3 minutes; a faint blush of pink inside is safe."
+  ],
+  "variations": [
+    "For a quick pan sauce, add a splash of chicken broth to the skillet after the chops come out and scrape up the browned bits."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-09-25",
+    "updated": "2026-12-06"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/pan-sear-pork-chops/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "30 min",
+  "time_bucket": "30 min or less",
+  "contains": [
+    "milk"
+  ],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}
