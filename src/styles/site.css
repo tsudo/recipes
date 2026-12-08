@@ -53,8 +53,17 @@
 .scale button { width: 34px; padding: 6px 0; font-weight: 700; }
 .scale output { min-width: 1.6em; text-align: center; font-weight: 700; color: var(--accent); }
 .scale .l { font-size: .78rem; color: var(--mute); }
-.share { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 18px; padding: 12px; background: var(--panel); border-radius: 8px; }
-.share[hidden] { display: none; }
+.share { margin: 0 0 18px; padding: 14px; background: var(--panel); border-radius: 10px; }
+.share[hidden], .share-to[hidden] { display: none; }
+.share-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.share-to { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; }
+.share-files { margin: 12px 0 0; padding: 10px 0 0; border-top: 1px solid var(--rule); display: grid; gap: 6px; }
+.share-files > div { display: grid; grid-template-columns: 4.5rem 1fr; align-items: baseline; gap: 8px; }
+.share-files dt { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); }
+.share-files dd { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.share .share-files a, .share .share-files .linkish { border: 0; padding: 0; background: none; border-radius: 0; color: var(--accent); font-size: .9rem; text-decoration: underline; text-underline-offset: 2px; text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+.share .share-files a:hover, .share .share-files .linkish:hover { text-decoration-color: currentColor; }
+.share .share-files .linkish:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .share .status { color: var(--soft); font-size: .85rem; }
 
 /* checkboxes and the scaler's marks */

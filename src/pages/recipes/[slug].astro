@@ -23,6 +23,9 @@ const cards = existsSync(rendered)
 const hasPdf = has(`${r.slug}.pdf`);
 const og = has(`${r.slug}-og.png`) ? `${SITE.url}${base}-og.png` : undefined;
 const f = facets(r);
+// Share links for browsers without a share sheet. encodeURIComponent leaves no `"`, `<` or `&`.
+const pageUrl = `${SITE.url}${base}/`;
+const enc = encodeURIComponent;
 
 const tools = `<div class="tools no-print" data-pagefind-ignore role="toolbar" aria-label="Recipe tools">
 ${r.serves ? `<div class="scale" aria-label="Servings"><button type="button" data-scale="-1" aria-label="Fewer servings">−</button><output id="serves" aria-live="polite">${Number(r.serves)}</output><span class="l">servings</span><button type="button" data-scale="1" aria-label="More servings">+</button></div>` : ""}
@@ -31,14 +34,22 @@ ${r.serves ? `<div class="scale" aria-label="Servings"><button type="button" dat
 <button type="button" data-act="share" aria-expanded="false" aria-controls="share">Share</button>
 </div>
 <div id="share" class="share no-print" data-pagefind-ignore hidden>
+<div class="share-actions">
+<button type="button" data-act="share-to" aria-expanded="false" aria-controls="share-to">Share to…</button>
 <button type="button" data-act="copy-link">Copy link</button>
-<button type="button" data-act="copy-text" data-src="${base}.txt">Copy text</button>
-${hasPdf ? `<a href="${base}.pdf" download>PDF</a>` : ""}
-${cards.map((c, i) => `<a href="/recipes/${c}" download>Card ${i + 1}</a>`).join("")}
-<a href="${base}.md">Markdown</a>
-<a href="${base}.json">JSON</a>
-<a href="/cook/${r.slug}.cook">Cooklang</a>
+<button type="button" data-act="print-share">Print</button>
 <span class="status" role="status" aria-live="polite"></span>
+</div>
+<div id="share-to" class="share-to" hidden>
+<a href="https://x.com/intent/post?url=${enc(pageUrl)}&amp;text=${enc(r.name)}" target="_blank" rel="noopener noreferrer">X</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=${enc(pageUrl)}" target="_blank" rel="noopener noreferrer">Facebook</a>
+<a href="mailto:?subject=${enc(r.name)}&amp;body=${enc(pageUrl)}">Email</a>
+</div>
+<dl class="share-files">
+${cards.length ? `<div><dt>Images</dt><dd>${cards.map((c, i) => `<a href="/recipes/${c}" download>Card ${i + 1}</a>`).join("")}</dd></div>` : ""}
+${hasPdf ? `<div><dt>Docs</dt><dd><a href="${base}.pdf" download>PDF</a></dd></div>` : ""}
+<div><dt>Code</dt><dd><a href="${base}.txt">Text</a><button type="button" class="linkish" data-act="copy-text" data-src="${base}.txt">Copy text</button><a href="${base}.md">Markdown</a><a href="${base}.json">JSON</a><a href="/cook/${r.slug}.cook">Cooklang</a></dd></div>
+</dl>
 </div>`;
 ---
 <Base

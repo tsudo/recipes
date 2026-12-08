@@ -100,15 +100,19 @@
   const status = panel?.querySelector(".status");
   const say = (t) => status && (status.textContent = t);
   const url = location.origin + location.pathname;
-  if (panel && navigator.share) {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.textContent = "Share…";
-    b.addEventListener("click", () =>
-      navigator.share({ title: document.title, url }).catch((e) => e.name !== "AbortError" && say("Sharing failed. Use Copy link.")),
-    );
-    panel.prepend(b);
-  }
+  // Share to…: the device's share sheet where there is one; otherwise the X, Facebook and Email links.
+  const shareTo = panel?.querySelector('[data-act="share-to"]');
+  const targets = document.getElementById("share-to");
+  shareTo?.addEventListener("click", () => {
+    if (navigator.share) {
+      navigator.share({ title: document.title, url }).catch((e) => e.name !== "AbortError" && say("Sharing failed. Use Copy link."));
+      return;
+    }
+    const open = targets.hidden;
+    targets.hidden = !open;
+    shareTo.setAttribute("aria-expanded", String(open));
+  });
+  panel?.querySelector('[data-act="print-share"]')?.addEventListener("click", () => window.print());
   shareBtn?.addEventListener("click", () => {
     const open = panel.hidden;
     panel.hidden = !open;
