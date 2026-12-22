@@ -39,7 +39,7 @@ export function recipeJsonLd(r) {
     recipeYield: r.serves ? `${r.serves} servings` : r.yield,
     recipeCategory: (r.meal_type ?? []).map(label),
     recipeCuisine: r.cuisine ? label(r.cuisine) : undefined,
-    keywords: [...(r.proteins ?? []), ...(r.main_veg ?? []), ...(r.tags ?? [])].map(label).join(", ") || undefined,
+    keywords: [...new Set([...(r.proteins ?? []), ...(r.main_veg ?? []), ...(r.tags ?? [])].map(label))].join(", ") || undefined,
     recipeIngredient: (r.ingredients ?? []).map((i) => fractions(i.display)),
     recipeInstructions: (r.instructions ?? []).map((s, n) => ({
       "@type": "HowToStep",

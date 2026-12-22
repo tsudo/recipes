@@ -23,7 +23,7 @@ export function GET() {
       image: `${SITE.url}/recipes/${r.slug}-og.png`,
       date_published: pubDate(r).toISOString(),
       date_modified: updatedDate(r).toISOString(),
-      tags: [...(r.meal_type ?? []), ...(r.cuisine ? [r.cuisine] : []), ...(r.tags ?? [])],
+      tags: [...new Set([...(r.meal_type ?? []), ...(r.cuisine ? [r.cuisine] : []), ...(r.tags ?? [])])],
     })),
   };
   return new Response(JSON.stringify(feed, null, 2) + "\n", { headers: { "Content-Type": "application/feed+json; charset=utf-8" } });
