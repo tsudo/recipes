@@ -72,7 +72,7 @@ export async function launch(browserPath) {
 }
 
 /** A page that refuses every network request and records what was asked for. */
-async function lockedPage(browser, width, height) {
+export async function lockedPage(browser, width, height) {
   const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, javaScriptEnabled: true, serviceWorkers: "block" });
   const blocked = [];
   await ctx.route("**/*", (route) => {
@@ -99,7 +99,7 @@ function assertNoRequests(blocked, what) {
   if (blocked.length) throw new RenderError(4, `${what}: blocked external requests: ${blocked.join(", ")}`);
 }
 
-async function setHtml(page, html, blocked, what) {
+export async function setHtml(page, html, blocked, what) {
   await page.setContent(html, { waitUntil: "load" });
   await page.evaluate(() => document.fonts.ready);
   assertNoRequests(blocked, what);

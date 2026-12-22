@@ -188,7 +188,7 @@ function siteText(f) {
   const raw = readFileSync(f, "utf8");
   if (MARKUP_EXT.has(ext)) return markupText(raw);
   if (PLAIN_EXT.has(ext)) return raw;
-  if (ext === ".json") {
+  if (ext === ".json" || ext === ".webmanifest") {
     try {
       return [...strings(JSON.parse(raw))].map(([, t]) => t).join("\n");
     } catch {
