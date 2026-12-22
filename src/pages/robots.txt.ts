@@ -1,5 +1,5 @@
-// Closed to crawlers until launch (ADR-0037 phase 5 opens it by setting OPEN to true).
-const OPEN = false;
+// Open to all crawlers, AI crawlers included, since 2026-12-22 (ADR-0037 phase 5, on Crawford's approval).
+const OPEN = true;
 
 export function GET() {
   const body = OPEN
