@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import { loadRecipes, facets } from "../lib/catalog.mjs";
+import { newestFirst } from "../lib/feeds.mjs";
 import { fractions } from "../lib/recipe-view.mjs";
 
 const recipes = loadRecipes();
@@ -63,7 +64,7 @@ const NEWEST = 12;
     <section id="newest" aria-labelledby="newest-h">
       <h2 id="newest-h">Newest</h2>
       <ol class="results">
-        {recipes.slice(0, NEWEST).map((r) => (
+        {newestFirst(recipes).slice(0, NEWEST).map((r) => (
           <li>
             <a href={`/recipes/${r.slug}/`}>{r.name}</a>
             {r.description && <p>{fractions(r.description)}</p>}

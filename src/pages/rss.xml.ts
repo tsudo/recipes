@@ -1,11 +1,11 @@
 import rss from "@astrojs/rss";
 import { loadRecipes } from "../lib/catalog.mjs";
 import { articleHtml } from "../lib/recipe-view.mjs";
-import { SITE, SITE_DESCRIPTION, pubDate } from "../lib/feeds.mjs";
+import { SITE, SITE_DESCRIPTION, newestFirst, pubDate } from "../lib/feeds.mjs";
 
 // RSS 2.0. The full recipe goes in content:encoded; the recipe URL is the permalink GUID.
 export function GET() {
-  const recipes = [...loadRecipes()].sort((a, b) => pubDate(b) - pubDate(a) || a.name.localeCompare(b.name));
+  const recipes = newestFirst(loadRecipes());
   return rss({
     title: SITE.name,
     description: SITE_DESCRIPTION,

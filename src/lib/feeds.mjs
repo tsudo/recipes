@@ -19,4 +19,10 @@ export function updatedDate(r) {
   return new Date(`${r.provenance?.updated ?? r.provenance?.created ?? "2026-01-01"}T00:00:00Z`);
 }
 
+/** Newest published first, then by name. The home page and both feeds share this order. A later
+ * edit does not make a recipe new, so the updated date is not used. */
+export function newestFirst(recipes) {
+  return [...recipes].sort((a, b) => pubDate(b) - pubDate(a) || a.name.localeCompare(b.name));
+}
+
 export { SITE };

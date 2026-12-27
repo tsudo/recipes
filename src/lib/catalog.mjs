@@ -44,7 +44,7 @@ function readJson(file, label) {
 
 let cache = null;
 
-/** Every exported record, newest first (updated, then created, then name). */
+/** Every exported record, most recently updated first, then by name. For newest, see newestFirst. */
 export function loadRecipes() {
   if (cache) return cache;
   const dir = recipesDir();
