@@ -6,6 +6,7 @@ import { cardSlug } from "./render.mjs";
 import { decodeEntities, hits } from "./household-check.mjs";
 import { digest } from "./keyed-norm.mjs";
 import { licenseUrl } from "../src/lib/jsonld.mjs";
+import { newestFirst } from "../src/lib/feeds.mjs";
 
 test("cardSlug matches only <slug>-card-<n>.png", () => {
   assert.equal(cardSlug("pie-card-1.png"), "pie");
@@ -38,4 +39,11 @@ test("hit paths show schema field names and indexes, never other keys", () => {
   assert.deepEqual(hits({ zebulon: "x" }, key, set), ["{key}"]);
   assert.deepEqual(hits({ timing: { zebulon: { quarry: "Zebulon" } } }, key, set), ["timing.{key}", "timing.{key}.{key}"]);
   for (const p of hits({ secretfamilykey: { other: "Zebulon" } }, key, set)) assert.ok(!/secretfamilykey|other/.test(p), p);
+});
+
+test("newestFirst goes by the created date, then name, and ignores a later update", () => {
+  const r = (name, created, updated) => ({ name, provenance: { created, updated } });
+  const list = [r("Apple pie", "2026-01-01", "2026-12-06"), r("Stew", "2026-12-05", "2026-12-06"), r("Beans", "2026-12-05")];
+  assert.deepEqual(newestFirst(list).map((x) => x.name), ["Beans", "Stew", "Apple pie"]);
+  assert.equal(list[0].name, "Apple pie");
 });

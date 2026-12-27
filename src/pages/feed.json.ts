@@ -1,10 +1,10 @@
 import { loadRecipes } from "../lib/catalog.mjs";
 import { articleHtml, shareText } from "../lib/recipe-view.mjs";
-import { SITE, SITE_DESCRIPTION, pubDate, updatedDate } from "../lib/feeds.mjs";
+import { SITE, SITE_DESCRIPTION, newestFirst, pubDate, updatedDate } from "../lib/feeds.mjs";
 
 // JSON Feed 1.1 (https://www.jsonfeed.org/version/1.1/). The recipe URL is the item id.
 export function GET() {
-  const recipes = [...loadRecipes()].sort((a, b) => pubDate(b) - pubDate(a) || a.name.localeCompare(b.name));
+  const recipes = newestFirst(loadRecipes());
   const feed = {
     version: "https://jsonfeed.org/version/1.1",
     title: SITE.name,
