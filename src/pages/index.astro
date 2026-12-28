@@ -40,8 +40,7 @@ const NEWEST = 12;
 <Base title="Recipes" description={description} path="/">
   <script slot="head" is:inline type="module" src="/js/search.js"></script>
   <main class="home wrap" data-pagefind-ignore="all">
-    <h1>From Keith Crawford's kitchen</h1>
-    <p class="lede">{recipes.length} recipes, free to print and share. Every one prints on two pages or fewer.</p>
+    <h1>{recipes.length} recipes from Keith Crawford's kitchen</h1>
     <form class="search" role="search" id="search">
       <label for="q" class="sr">Search recipes</label>
       <input id="q" name="q" type="search" placeholder="Search recipes, ingredients, methods" autocomplete="off" spellcheck="false">
