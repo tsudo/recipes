@@ -99,7 +99,7 @@
 
 /* ---------------------------------------------------------------- cook mode */
 body.cook { font-size: 20px; }
-body.cook .site-header, body.cook .after, body.cook .credit .notice { display: none; }
+body.cook .site-header, body.cook .after { display: none; }
 body.cook .method li { opacity: .72; cursor: pointer; padding-top: 6px; padding-bottom: 6px; }
 body.cook .method li.now { opacity: 1; font-size: 1.3em; line-height: 1.45; background: var(--panel); border-radius: 8px; padding: 12px 12px 12px 52px; }
 body.cook .method li.now::before { left: 12px; top: 14px; }
