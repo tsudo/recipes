@@ -132,4 +132,9 @@ for (const s of form.querySelectorAll("select[data-filter]")) {
     restored = true;
   }
 }
-if (restored) run();
+if (restored) {
+  // A restored filter with no button in view would be set but unseen, so open the filters.
+  const more = form.querySelector("details.filters");
+  if (more && Object.entries(chosen()).some(([k, v]) => !cats.some((b) => !more.contains(b) && b.dataset.facet === k && b.dataset.value === v))) more.open = true;
+  run();
+}

@@ -31,21 +31,28 @@ const CATEGORIES = [
   ["Cuisine", "Tex mex", "Tex-Mex"],
   ["Cuisine", "Italian", "Italian"],
 ].filter(([k, v]) => options[k]?.has(v));
+// The first few show; the rest open with the filters.
+const TOPICS = ["Quick", "One pot", "Chicken", "Breakfast", "Sides", "Desserts"];
+const shown = CATEGORIES.filter(([, , t]) => TOPICS.includes(t)).sort((a, b) => TOPICS.indexOf(a[2]) - TOPICS.indexOf(b[2]));
+const more = CATEGORIES.filter(([, , t]) => !TOPICS.includes(t));
 const NEWEST = 12;
 ---
 <Base title="Recipes" description={description} path="/">
   <script slot="head" is:inline type="module" src="/js/search.js"></script>
   <main class="home wrap" data-pagefind-ignore="all">
-    <h1>Recipes</h1>
-    <p class="lede">{recipes.length} recipes written as standard recipe text. Every one prints on two pages or fewer and is free to share under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+    <h1>From Keith Crawford's kitchen</h1>
+    <p class="lede">{recipes.length} recipes, free to print and share. Every one prints on two pages or fewer.</p>
     <form class="search" role="search" id="search">
       <label for="q" class="sr">Search recipes</label>
       <input id="q" name="q" type="search" placeholder="Search recipes, ingredients, methods" autocomplete="off" spellcheck="false">
       <div class="cats" role="group" aria-label="Browse by category">
-        {CATEGORIES.map(([k, v, text]) => <button type="button" data-facet={k} data-value={v} aria-pressed="false">{text}</button>)}
+        {shown.map(([k, v, text]) => <button type="button" data-facet={k} data-value={v} aria-pressed="false">{text}</button>)}
       </div>
       <details class="filters">
-        <summary>Filters</summary>
+        <summary>More topics and filters</summary>
+        <div class="cats" role="group" aria-label="More topics">
+          {more.map(([k, v, text]) => <button type="button" data-facet={k} data-value={v} aria-pressed="false">{text}</button>)}
+        </div>
         <div class="filter-grid">
           {filters.map(([k, vs]) => (
             <label>
