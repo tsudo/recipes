@@ -99,26 +99,30 @@ h1, h2, h3 { break-after: avoid; }
 }
 
 /* ---------------------------------------------------------------- share cards, 1080x1350 */
-.card { --fs: 30px; position: absolute; inset: 0; background: var(--paper); border: 14px solid var(--accent); padding: 56px 60px 40px; display: flex; flex-direction: column; font-size: var(--fs); line-height: 1.34; color: #2a211d; }
-.card h1 { font-family: var(--serif); font-weight: 600; font-size: calc(var(--fs) * 2.2); line-height: 1.05; color: #6b2a1a; margin: 0; }
-.card .kicker { font-family: var(--serif); font-size: calc(var(--fs) * 1.05); color: #786a62; margin: 0 0 14px; }
-.card .meta { display: flex; gap: 30px; flex-wrap: wrap; font-size: calc(var(--fs) * .85); color: #4a3f3a; margin: 18px 0 24px; padding: 12px 0; border-top: 4px solid #6b2a1a; border-bottom: 1px solid #d9cfc8; }
-.card .meta b { color: #6b2a1a; }
-.card h2 { font-size: calc(var(--fs) * .72); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #6b2a1a; margin: 0 0 10px; }
-.card h3 { font-size: calc(var(--fs) * .6); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #786a62; margin: 14px 0 2px; break-after: avoid; }
+.card { --accent: #a8321a; --fs: 30px; position: absolute; inset: 0; background: var(--paper); border: 14px solid var(--accent); padding: 56px 60px 40px; display: flex; flex-direction: column; font-size: var(--fs); line-height: 1.34; color: #2a211d; }
+.card h1 { font-family: var(--serif); font-weight: 600; font-size: calc(var(--fs) * 2.2); line-height: 1.05; color: #a8321a; margin: 0; }
+.card .kicker { font-family: var(--serif); font-size: calc(var(--fs) * 1.05); color: #6b5d55; margin: 0 0 14px; }
+.card .meta { display: flex; gap: 30px; flex-wrap: wrap; font-size: calc(var(--fs) * .85); color: #4a3f3a; margin: 18px 0 24px; padding: 12px 0; border-top: 4px solid #a8321a; border-bottom: 1px solid #d9cfc8; }
+.card .meta b { color: #a8321a; }
+.card h2 { font-size: calc(var(--fs) * .72); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #a8321a; margin: 0 0 10px; }
+.card h3 { font-size: calc(var(--fs) * .6); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #6b5d55; margin: 14px 0 2px; break-after: avoid; }
 .card .fill { flex: 1; min-height: 0; overflow: hidden; }
 .card .ing2 { columns: 2; column-gap: 40px; }
 .card .ing2 ul { list-style: none; margin: 0; padding: 0; }
 .card .ing2 li { padding: 5px 0; border-bottom: 1px dotted #d9cfc8; break-inside: avoid; }
 .card ol { margin: 0; padding-left: 1.6em; }
 .card ol li { margin-bottom: .45em; }
-.card ol li::marker { font-weight: 700; color: #6b2a1a; }
-.card .foot { font-size: calc(var(--fs) * .55); color: #786a62; border-top: 1px solid #d9cfc8; padding-top: 12px; margin-top: 14px; }
+.card ol li::marker { font-weight: 700; color: #a8321a; }
+.card .foot { font-size: calc(var(--fs) * .55); color: #6b5d55; border-top: 1px solid #d9cfc8; padding-top: 12px; margin-top: 14px; }
 
 /* ---------------------------------------------------------------- link preview, 1200x630 */
-.og { position: absolute; inset: 0; background: #faf6f2; border-left: 28px solid #6b2a1a; padding: 56px 72px; display: flex; flex-direction: column; justify-content: safe center; color: #2a211d; }
-.og .site { font-size: 26px; letter-spacing: .08em; text-transform: uppercase; color: #786a62; margin-bottom: 18px; }
-.og h1 { font-family: var(--serif); font-weight: 600; font-size: 76px; line-height: 1.04; color: #6b2a1a; margin: 0 0 18px; }
+.og { position: absolute; inset: 0; background: #faf7f2; padding: 44px 72px 70px; display: flex; flex-direction: column; justify-content: safe center; color: #2a211d; }
+.og::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30px; background: linear-gradient(90deg, #ffb31f 0 272px, #faf7f2 272px 292px, #a8321a 292px); }
+.og .site { display: flex; align-items: center; gap: 18px; font-size: 26px; color: #6b5d55; margin-bottom: 22px; }
+.og .site svg { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+.og .site b { font-size: 38px; color: #a8321a; }
+.og .site span { margin-left: auto; }
+.og h1 { font-family: var(--serif); font-weight: 600; font-size: 76px; line-height: 1.04; color: #a8321a; margin: 0 0 18px; }
 .og p { font-family: var(--serif); font-size: 30px; line-height: 1.3; color: #4a3f3a; margin: 0 0 22px; }
 .og .meta { display: flex; gap: 34px; font-size: 26px; color: #4a3f3a; }
-.og .meta b { color: #6b2a1a; }
+.og .meta b { color: #a8321a; }
