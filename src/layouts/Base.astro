@@ -49,13 +49,14 @@ const csp = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src
 <meta property="og:image" content={shareImage}>
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content={image ? `${title}: recipe card` : "Recipes, from Keith Crawford's kitchen"}>
+<meta property="og:image:alt" content={image ? `${title}: recipe card` : "Recipes: search, cook, print, share"}>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="Recipes (RSS)" href="/rss.xml">
 <link rel="alternate" type="application/feed+json" title="Recipes (JSON Feed)" href="/feed.json">
 <link rel="alternate" type="text/plain" title="llms.txt (for agents)" href="/llms.txt">
 <link rel="alternate" type="application/json" title="Full catalog (JSON)" href="/recipes.json">
 {alternates.map((a) => <link rel="alternate" type={a.type} href={a.href} title={a.title}>)}
+<link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">

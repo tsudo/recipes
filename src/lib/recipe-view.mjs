@@ -4,6 +4,10 @@
 
 export const SITE = { name: "Recipes", url: "https://recipes.keithcrawford.me", owner: "Keith Crawford" };
 
+/** The site's mark on a 64 by 64 grid (brand/small.svg), for the page header and the link preview. */
+export const MARK =
+  '<rect width="64" height="64" fill="#A8321A"/><g transform="translate(0 2)"><g fill="#fff"><circle cx="18.5" cy="24" r="10.5"/><circle cx="32" cy="20" r="12"/><circle cx="45.5" cy="24" r="10.5"/><path d="M16 24H48V40H16Z"/></g><path d="M24 32H28V40H24ZM36 32H40V40H36Z" fill="#A8321A"/><rect x="16" y="44" width="32" height="8" rx="2" fill="#FFB31F"/></g>';
+
 const FRAC = { "1/2": "½", "1/4": "¼", "3/4": "¾", "1/3": "⅓", "2/3": "⅔", "1/8": "⅛", "3/8": "⅜", "5/8": "⅝", "7/8": "⅞" };
 const FRAC_KEYS = Object.keys(FRAC).map((k) => k.replace("/", "\\/")).join("|");
 
@@ -204,7 +208,7 @@ export function stepsCardHtml(r, css, from, to, part, parts) {
 export function ogHtml(r, css) {
   const st = stats(r).map(([l, n]) => `<span><b>${esc(l)}</b> ${esc(fractions(n))}</span>`).join("");
   const body = `<div class="og" data-fit="card">
-<div class="site">${esc(SITE.url.replace("https://", ""))}</div>
+<div class="site"><svg viewBox="0 0 64 64">${MARK}</svg><b>${esc(SITE.name)}</b><span>${esc(SITE.url.replace("https://", ""))}</span></div>
 <h1 data-fit-block="title">${esc(r.name)}</h1>
 ${r.description ? `<p data-fit-block="description">${esc(fractions(r.description))}</p>` : ""}
 <div class="meta">${st}</div>
