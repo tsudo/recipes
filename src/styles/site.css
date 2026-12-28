@@ -147,7 +147,11 @@ body.cook .method li.now::before { left: 12px; top: 14px; }
   .recipe > .after { grid-area: 5 / 2; }
   .recipe > .credit { grid-area: 6 / 2; }
   .recipe .ing { columns: auto; }
+  /* Fades the lower edge while there is more below; at the end it rests under the last line. */
+  .recipe > .panel { padding-bottom: 0; }
+  .recipe > .panel::after { content: ""; display: block; position: sticky; bottom: 0; height: 36px; margin: -12px -20px 0; background: linear-gradient(transparent, var(--panel)); pointer-events: none; }
   body.cook .recipe > .method { padding-top: 0; }
+  body.cook .recipe > .panel { font-size: 17px; }
 }
 
 /* ---------------------------------------------------------------- footer */
