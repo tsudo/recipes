@@ -1,7 +1,7 @@
 import { loadRecipes } from "../lib/catalog.mjs";
 import { SITE, SITE_DESCRIPTION, LICENSE_TEXT, SAFETY_TEXT } from "../lib/feeds.mjs";
 
-// The full public catalog: every exported record, exactly as exported.
+// The full public catalog: every exported record, without the allergen list (see publicRecord).
 export function GET() {
   const recipes = loadRecipes();
   const body = {

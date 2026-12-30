@@ -80,11 +80,7 @@ export function creditHtml(r) {
 
 /** Site-wide notice (ADR-0037 rule 8); per-recipe temperatures come from the export's `safety`. */
 export const NOTICE =
-  "Ingredients and labels vary: check them for allergens. The Contains line covers the nine major allergens in the ingredients as written. Not medical or nutrition advice.";
-
-export function containsText(r) {
-  return r.contains?.length ? `Contains: ${r.contains.join(", ")}.` : "Contains none of the nine major allergens as written.";
-}
+  "Ingredients and labels vary: check them for allergens. Recipes do not list allergens. Not medical or nutrition advice.";
 
 function shell({ title, css, body, lang = "en", width, height }) {
   const size = width ? `html,body{width:${width}px;height:${height}px;overflow:hidden}` : "";
@@ -162,7 +158,6 @@ ${list("Tips", r.tips)}
 ${list("Variations", r.variations)}
 </div>
 <footer class="credit">
-<p class="contains">${esc(containsText(r))}</p>
 ${r.safety?.length ? `<p class="safety">${esc(r.safety.join(" "))}</p>` : ""}
 <p>${creditHtml(r)}</p>
 <p class="notice" data-pagefind-ignore>${esc(NOTICE)}</p>
@@ -199,7 +194,7 @@ export function stepsCardHtml(r, css, from, to, part, parts) {
 <section class="fill" data-fit-block="steps ${from}-${to}"><h2>${esc(label)}</h2><ol start="${from}">${steps
     .map((s) => `<li>${rich(s.text)}</li>`)
     .join("")}</ol></section>
-<div class="foot">${esc(containsText(r))} · ${esc(SITE.url.replace("https://", ""))}</div>
+<div class="foot">${esc(SITE.url.replace("https://", ""))}</div>
 </div>`;
   return shell({ title: `${r.name} — method`, css, body, width: 1080, height: 1350 });
 }
@@ -231,7 +226,7 @@ export function shareText(r) {
   (r.instructions ?? []).forEach((s, n) => lines.push(`${n + 1}. ${fractions(s.text)}`));
   if (r.tips?.length) lines.push("", "TIPS", ...r.tips.map((t) => `- ${fractions(t)}`));
   if (r.variations?.length) lines.push("", "VARIATIONS", ...r.variations.map((t) => `- ${fractions(t)}`));
-  lines.push("", containsText(r));
+  lines.push("");
   if (r.safety?.length) lines.push(r.safety.join(" "));
   if (r.credit_line) lines.push(r.credit_line + ((r.provenance?.source_urls ?? [])[0] ? ` (${r.provenance.source_urls[0]})` : ""));
   lines.push(`Text ${r.license}. ${r.url}`, "", NOTICE);
