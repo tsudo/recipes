@@ -37,7 +37,7 @@ Copy, print, adapt and republish any recipe under CC BY-SA 4.0. Credit it with t
 
 A recipe adapted from a published source names that source on the page. Keep that credit in your copy too.
 
-Each page carries a Contains line for the nine major allergens in the ingredients as written. Check your own labels: brands differ. Safe internal temperatures follow USDA guidance. Nothing here is medical or nutrition advice.
+Recipes do not list allergens. Check the ingredients and your own labels: brands differ. The files in `export/` still have an old `contains` field; it leaves allergens out, so do not use it. Safe internal temperatures follow USDA guidance. Nothing here is medical or nutrition advice.
 
 ## Building it
 

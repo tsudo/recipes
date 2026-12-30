@@ -12,6 +12,14 @@ export function recipesDir() {
   return resolve(process.cwd(), process.env.RECIPES_DIR || "export/recipes");
 }
 
+/**
+ * A record as the site shows it. The export still has a `contains` list of allergens. It leaves some
+ * out, so nothing the site serves may carry it.
+ */
+export function publicRecord({ contains, ...r }) {
+  return r;
+}
+
 function check(r, file) {
   const fail = (why) => {
     throw new Error(`catalog: ${file}: ${why}`);
@@ -50,7 +58,7 @@ export function loadRecipes() {
   const dir = recipesDir();
   if (!existsSync(dir)) throw new Error(`catalog: recipes folder not found: ${dir} (set RECIPES_DIR for a preview export)`);
   const files = readdirSync(dir).filter((f) => f.endsWith(".json"));
-  const out = files.map((f) => check(readJson(join(dir, f), f), f));
+  const out = files.map((f) => publicRecord(check(readJson(join(dir, f), f), f)));
   const when = (r) => r.provenance?.updated ?? r.provenance?.created ?? "";
   out.sort((a, b) => when(b).localeCompare(when(a)) || a.name.localeCompare(b.name));
   cache = out;

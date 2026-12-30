@@ -63,7 +63,6 @@ h1, h2, h3 { break-after: avoid; }
 .dots li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
 .credit { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--rule); font-size: .82rem; color: var(--mute); }
 .credit p { margin: 0 0 6px; }
-.credit .contains { color: var(--ink); font-weight: 700; }
 .credit a { color: var(--mute); }
 
 @media print {

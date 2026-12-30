@@ -5,7 +5,7 @@
   "description": "One recipe as published at recipes.keithcrawford.me, export_version 1. Every object is closed: a field not listed here is never published.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["name", "slug", "ingredients", "instructions", "provenance", "export_version", "url", "license", "contains", "safety"],
+  "required": ["name", "slug", "ingredients", "instructions", "provenance", "export_version", "url", "license", "safety"],
   "properties": {
     "name": { "type": "string", "minLength": 1 },
     "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
@@ -123,11 +123,6 @@
     "credit_line": { "type": ["string", "null"] },
     "total_text": { "type": "string" },
     "time_bucket": { "enum": ["30 min or less", "30 to 60 min", "over 60 min"] },
-    "contains": {
-      "type": "array",
-      "description": "The nine major US allergens present in the ingredients as written",
-      "items": { "enum": ["milk", "eggs", "fish", "shellfish", "tree nuts", "peanuts", "wheat", "soybeans", "sesame"] }
-    },
     "safety": { "$ref": "#/$defs/strings" }
   },
   "$defs": {

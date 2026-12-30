@@ -12,7 +12,6 @@ const r = {
   total_text: "45 min",
   license: "CC BY-SA 4.0",
   credit_line: "Adapted from Example Kitchen",
-  contains: ["milk"],
   provenance: { source_urls: ["https://example.com/stew"] },
   ingredients: [
     { item: "butter", qty: "1 1/2 tbsp", group: "Base", display: "1 1/2 tbsp butter" },
@@ -34,11 +33,11 @@ test("groups keep first-appearance order", () => {
   assert.deepEqual(groups(r).map((g) => [g.name, g.items.length]), [["Base", 2], ["Liquid", 1]]);
 });
 
-test("share text carries the contains line, credit, license and link", () => {
+test("share text carries the notice, credit, license and link", () => {
   const t = shareText(r);
   assert.match(t, /^Test <Stew>\nServes 4 · Total 45 min/);
   assert.match(t, /- 1½ tbsp butter/);
-  assert.match(t, /Contains: milk\./);
+  assert.match(t, /check them for allergens/);
   assert.match(t, /Adapted from Example Kitchen \(https:\/\/example\.com\/stew\)/);
   assert.match(t, /Text CC BY-SA 4\.0\. https:\/\/recipes\.keithcrawford\.me\/recipes\/test-stew\//);
 });

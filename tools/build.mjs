@@ -19,6 +19,7 @@ import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { spawnSync } from "node:child_process";
+import { publicRecord } from "../src/lib/catalog.mjs";
 import { render, launch, writeOut, cardSlug, RenderError, CSS } from "./render.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -73,7 +74,7 @@ function readRecord(dir, f) {
   if (typeof r?.slug !== "string" || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(r.slug) || f !== `${r.slug}.json`) {
     throw new RenderError(2, `${f}: slug must be lowercase kebab-case and match the file name`);
   }
-  return r;
+  return publicRecord(r);
 }
 
 async function renderAll(dir, browserPath) {

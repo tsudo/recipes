@@ -1,6 +1,6 @@
 // formats.mjs — one exported record as Markdown and as Cooklang. Pure functions.
 
-import { fractions, groups, containsText, NOTICE, SITE } from "./recipe-view.mjs";
+import { fractions, groups, NOTICE, SITE } from "./recipe-view.mjs";
 
 /** Backslash-escape Markdown punctuation so recipe text never turns into markup. */
 export function mdEsc(s) {
@@ -34,11 +34,10 @@ export function markdown(r, level = 1) {
   L.push("");
   if (r.tips?.length) L.push(`${h(1)}Tips`, "", ...r.tips.map((t) => `- ${mdEsc(t)}`), "");
   if (r.variations?.length) L.push(`${h(1)}Variations`, "", ...r.variations.map((t) => `- ${mdEsc(t)}`), "");
-  L.push(mdEsc(containsText(r)));
-  if (r.safety?.length) L.push("", mdEsc(r.safety.join(" ")));
+  if (r.safety?.length) L.push(mdEsc(r.safety.join(" ")), "");
   const src = (r.provenance?.source_urls ?? [])[0];
-  if (r.credit_line) L.push("", `${mdEsc(r.credit_line)}${src ? ` (<${src}>)` : ""}.`);
-  L.push("", `Text ${r.license}. <${r.url}>`, "", mdEsc(NOTICE), "");
+  if (r.credit_line) L.push(`${mdEsc(r.credit_line)}${src ? ` (<${src}>)` : ""}.`, "");
+  L.push(`Text ${r.license}. <${r.url}>`, "", mdEsc(NOTICE), "");
   return L.join("\n");
 }
 
@@ -73,8 +72,8 @@ export function cooklang(r) {
   }
   L.push("= Method", "");
   for (const s of r.instructions ?? []) L.push(cookText(s.text), "");
-  L.push(`-- ${cookText(containsText(r))}`);
   if (r.safety?.length) L.push(`-- ${cookText(r.safety.join(" "))}`);
+  L.push(`-- ${cookText(NOTICE)}`);
   L.push(`-- ${SITE.url.replace("https://", "")} · Text ${r.license}`, "");
   return L.join("\n");
 }

@@ -7,7 +7,7 @@ Instructions for coding agents working in this repository.
 - Use the published data, not the HTML: `/recipes.json` holds every recipe; `/recipes/<slug>.json` and `/recipes/<slug>.md` hold one. `/llms.txt` lists them all.
 - The record format is `schema/recipe.public.schema.json`. Times are minutes in `timing`. A scalable ingredient has `qty_num`, `qty_unit` and `scalable: true`; multiply `qty_num` and leave the others as written.
 - Recipe text is CC BY-SA 4.0. When you quote or adapt a recipe, give its title and URL and keep the license. Keep any `credit_line`.
-- Repeat the `safety` lines and the `contains` allergens when you pass a recipe on. Do not invent a doneness temperature the recipe does not give.
+- Repeat the `safety` lines when you pass a recipe on. Recipes do not list allergens: say so, and tell people to check their labels. The files in `export/` still have an old `contains` field; it leaves allergens out, so never use it. Do not invent a doneness temperature the recipe does not give.
 
 ## Changing the repository
 
