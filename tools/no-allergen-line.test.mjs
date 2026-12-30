@@ -14,6 +14,9 @@ import { SCHEMA } from "./schema.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const CLAIM = /contains line|contains:|contains none|nine major|class="contains"|"contains"/i;
+// The same promise written by hand in a tip or a variation: "nut-free", "gluten free", "contains peanuts".
+const FOOD = "gluten|wheat|dairy|milk|lactose|eggs?|(?:tree )?nuts?|peanuts?|soy(?:beans?)?|sesame|fish|(?:crustacean )?shellfish|allergens?";
+const PROMISE = new RegExp(`\\b(?:${FOOD})[- ]free\\b|\\bfree (?:of|from) (?:${FOOD})\\b|\\bcontains? (?:no )?(?:${FOOD})\\b`, "i");
 const LABELS = /check them for allergens/;
 
 // A made-up record that still has the list, as the export files do.
@@ -56,6 +59,16 @@ test("page, print, text, Markdown and Cooklang tell the reader to check labels",
   for (const text of [NOTICE, SAFETY_TEXT]) {
     assert.match(text, LABELS);
     assert.doesNotMatch(text, CLAIM);
+  }
+});
+
+test("no sentence of a recipe promises that it is free of an allergen, or names one it contains", () => {
+  const wrong = ["Gluten-free: use only corn", "for a nut-free batch", "Peanut-free: use", "Contains peanuts; check", "free of dairy", "contains no eggs"];
+  for (const line of wrong) assert.match(line, PROMISE);
+  for (const line of ["free-form", "fat-free sour cream", "salt-free blend", "a pea-free portion", "free of runny egg"]) assert.doesNotMatch(line, PROMISE);
+  for (const r of loadRecipes()) {
+    const text = JSON.stringify(publicRecord(r));
+    assert.ok(!PROMISE.test(text), `${r.slug}: ${PROMISE.exec(text)?.[0]}`);
   }
 });
 
