@@ -1,0 +1,183 @@
+{
+  "name": "Brown Sugar-Dijon Glazed Ham",
+  "slug": "brown-sugar-dijon-glazed-ham",
+  "description": "A fully cooked bone-in ham warmed gently under foil, then finished in a hot oven with a brown sugar, Dijon and honey glaze.",
+  "serves": 12,
+  "cook_temp_f": 325,
+  "timing": {
+    "prep_time_min": 15,
+    "cook_time_min": 150,
+    "total_time_min": 185,
+    "active_time_min": 30,
+    "rest_time_min": 20
+  },
+  "equipment": [
+    "baking-dish",
+    "saucepan",
+    "oven-standard",
+    "stovetop",
+    "meat-thermometer"
+  ],
+  "cuisine": "southern",
+  "meal_type": [
+    "lunch",
+    "dinner"
+  ],
+  "proteins": [
+    "ham"
+  ],
+  "tags": [
+    "guest-friendly"
+  ],
+  "classification": {
+    "difficulty": "easy",
+    "one_pot": false,
+    "sheet_pan": false,
+    "prep_ahead": true,
+    "season": "all"
+  },
+  "ingredients": [
+    {
+      "item": "bone-in ham",
+      "qty": "9 lb",
+      "group": "Ham",
+      "prep": "fully cooked, thawed if frozen",
+      "display": "9 lb bone-in ham, fully cooked, thawed if frozen",
+      "qty_num": 9.0,
+      "qty_unit": "lb",
+      "scalable": true
+    },
+    {
+      "item": "water",
+      "qty": "1 cup",
+      "group": "Ham",
+      "display": "1 cup water",
+      "qty_num": 1.0,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "brown sugar",
+      "qty": "1/2 cup",
+      "group": "Glaze",
+      "prep": "packed",
+      "display": "1/2 cup brown sugar, packed",
+      "qty_num": 0.5,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "dijon mustard",
+      "qty": "1/4 cup",
+      "group": "Glaze",
+      "display": "1/4 cup dijon mustard",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "honey",
+      "qty": "1/4 cup",
+      "group": "Glaze",
+      "display": "1/4 cup honey",
+      "qty_num": 0.25,
+      "qty_unit": "cup",
+      "scalable": true
+    },
+    {
+      "item": "cider vinegar",
+      "qty": "2 tbsp",
+      "group": "Glaze",
+      "display": "2 tbsp cider vinegar",
+      "qty_num": 2.0,
+      "qty_unit": "tbsp",
+      "scalable": true
+    },
+    {
+      "item": "ground cloves",
+      "qty": "1/8 tsp",
+      "group": "Glaze",
+      "display": "1/8 tsp ground cloves",
+      "qty_num": 0.125,
+      "qty_unit": "tsp",
+      "scalable": true
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "text": "Heat the oven to 325°F (165°C). Unwrap the ham and discard any plastic disk on the bone and any glaze packet. Set the ham cut side down in a roasting pan or deep baking dish, pour in the water and cover tightly with foil."
+    },
+    {
+      "step": 2,
+      "text": "Bake 12 to 15 minutes per pound, about 1 3/4 to 2 1/4 hours for 9 lb, until a thermometer in the center, away from the bone, reads 130°F (54°C)."
+    },
+    {
+      "step": 3,
+      "text": "In the last 20 minutes of baking, stir the brown sugar, mustard, honey, vinegar and cloves together in a small saucepan. Simmer over medium-low heat, stirring, until syrupy, 3 to 4 minutes."
+    },
+    {
+      "step": 4,
+      "text": "Take the ham out and raise the oven to 400°F (205°C). Uncover the ham and brush on half the glaze. Bake uncovered for 10 to 15 minutes, brushing with more glaze halfway, until the center reads 140°F (60°C). If the sugar darkens too fast, lay foil over the top."
+    },
+    {
+      "step": 5,
+      "text": "Tent the ham, covering it loosely with foil, and let rest 15 to 20 minutes. Carve and serve with any remaining glaze."
+    }
+  ],
+  "cook_card": {
+    "headline": "Oven 325°F (165°C) covered, 12–15 min per lb · 400°F (205°C) glazed, 10–15 min · Rest 15–20 min",
+    "done_when": "Center reads 140°F (60°C), glaze browned and sticky",
+    "gear": "Roasting pan + foil + small saucepan + thermometer"
+  },
+  "cook_stages": [
+    {
+      "stage": "Bake covered",
+      "heat": "Oven 325°F (165°C)",
+      "time": "12–15 min per lb",
+      "done_when": "Center 130°F (54°C)"
+    },
+    {
+      "stage": "Simmer glaze",
+      "heat": "Saucepan, medium-low",
+      "time": "3–4 min",
+      "done_when": "Syrupy"
+    },
+    {
+      "stage": "Glaze and brown",
+      "heat": "Oven 400°F (205°C)",
+      "time": "10–15 min",
+      "done_when": "Center 140°F (60°C)"
+    },
+    {
+      "stage": "Rest",
+      "heat": "—",
+      "time": "15–20 min",
+      "done_when": "Juices settled"
+    }
+  ],
+  "tips": [
+    "Read the label. A ham marked \"cook before eating\" needs about 20 minutes per pound, to 145°F (63°C) with a 3-minute rest. A cooked ham repackaged at a store counter should be heated to 165°F (74°C).",
+    "To thaw a frozen ham the day before, keep it wrapped and submerge it in cold water for 30 minutes per pound, changing the water every 30 minutes. Cook it soon after.",
+    "Refrigerate leftovers within 2 hours and use them within 3 to 4 days. Freeze the bone for soup or beans."
+  ],
+  "variations": [
+    "Apple cider: use it in place of the water in the pan.",
+    "Less sugar: brush the glaze on lightly and serve the rest on the side."
+  ],
+  "provenance": {
+    "credit": "none",
+    "created": "2026-12-31",
+    "updated": "2026-12-31"
+  },
+  "export_version": 1,
+  "url": "https://recipes.keithcrawford.me/recipes/brown-sugar-dijon-glazed-ham/",
+  "license": "CC BY-SA 4.0",
+  "credit_line": null,
+  "total_text": "3 hr 5 min",
+  "time_bucket": "over 60 min",
+  "contains": [],
+  "safety": [
+    "Cook whole cuts of beef, pork, veal and lamb to 145°F (63°C), then rest 3 minutes."
+  ]
+}
