@@ -1,0 +1,16 @@
+---
+// The privacy page. Its words stand in src/privacy-text.js.
+import Base from "../layouts/Base.astro";
+import { privacyPage } from "../lib/privacy.mjs";
+import text from "../privacy-text.js";
+
+const { title, day, lead, summary, html } = privacyPage(text, "recipes");
+---
+<Base title={title} description={summary} path="/privacy/">
+  <main class="wrap privacy">
+    <h1>{title}</h1>
+    <p class="effective">{day}</p>
+    <p class="lead" set:html={lead} />
+    <Fragment set:html={html} />
+  </main>
+</Base>
