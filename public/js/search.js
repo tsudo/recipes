@@ -40,14 +40,15 @@ function chosen() {
 const cats = [...document.querySelectorAll(".cats button[data-facet]")];
 const selectFor = (facet) => form.querySelector(`select[data-filter="${CSS.escape(facet)}"]`);
 
-/** Category buttons mirror the filter selects; the URL carries both, so a filtered view can be shared. */
+/** Category buttons mirror the filter selects; the URL carries both, so a filtered view can be shared.
+    They stand after a #, which a browser never sends, so the host does not learn the words. */
 function sync(q, filters) {
   for (const b of cats) b.setAttribute("aria-pressed", String(filters[b.dataset.facet] === b.dataset.value));
   const p = new URLSearchParams();
   if (q) p.set("q", q);
   for (const [k, v] of Object.entries(filters)) p.set(k, v);
   const s = p.toString();
-  history.replaceState(null, "", s ? `?${s}` : location.pathname);
+  history.replaceState(null, "", location.pathname + (s ? `#${s}` : ""));
 }
 
 for (const b of cats) {
@@ -118,23 +119,29 @@ form.addEventListener("submit", (e) => {
   e.preventDefault();
   run();
 });
-// A shared link restores its search and filters; values not offered by a select are ignored.
-const params = new URLSearchParams(location.search);
-let restored = false;
-if (params.get("q")) {
-  input.value = params.get("q");
-  restored = true;
-}
-for (const s of form.querySelectorAll("select[data-filter]")) {
-  const v = params.get(s.dataset.filter);
-  if (v && [...s.options].some((o) => o.value === v)) {
-    s.value = v;
-    restored = true;
+/** A shared link restores its search and filters; values not offered by a select are ignored.
+    Links made before the words moved after the # have them after a ?, and still work. */
+function restore() {
+  const params = new URLSearchParams(location.hash.slice(1));
+  for (const [k, v] of new URLSearchParams(location.search)) if (!params.has(k)) params.set(k, v);
+  input.value = params.get("q") ?? "";
+  let restored = Boolean(input.value);
+  for (const s of form.querySelectorAll("select[data-filter]")) {
+    const v = params.get(s.dataset.filter);
+    s.value = v && [...s.options].some((o) => o.value === v) ? v : "";
+    if (s.value) restored = true;
   }
-}
-if (restored) {
+  if (!restored) return false;
   // A restored filter with no button in view would be set but unseen, so open the filters.
   const more = form.querySelector("details.filters");
   if (more && Object.entries(chosen()).some(([k, v]) => !cats.some((b) => !more.contains(b) && b.dataset.facet === k && b.dataset.value === v))) more.open = true;
   run();
+  return true;
 }
+restore();
+// A shared link opened in a tab that already shows this page changes only the part after the #.
+// "#content" from the skip link is a place on the page, not a search.
+window.addEventListener("hashchange", () => {
+  if (location.hash && !location.hash.includes("=")) return;
+  if (!restore()) run();
+});

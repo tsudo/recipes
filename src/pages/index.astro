@@ -43,7 +43,7 @@ const NEWEST = 12;
     <h1>{recipes.length} recipes from Keith Crawford's kitchen</h1>
     <form class="search" role="search" id="search">
       <label for="q" class="sr">Search recipes</label>
-      <input id="q" name="q" type="search" placeholder="Search recipes, ingredients, methods" autocomplete="off" spellcheck="false">
+      <input id="q" type="search" placeholder="Search recipes, ingredients, methods" autocomplete="off" spellcheck="false">
       <div class="cats" role="group" aria-label="Browse by category">
         {shown.map(([k, v, text]) => <button type="button" data-facet={k} data-value={v} aria-pressed="false">{text}</button>)}
       </div>
